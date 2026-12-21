@@ -7,8 +7,9 @@ Live demo: [biblequiz.samuel-adekunle.software](https://biblequiz.samuel-adekunl
 ## Configuration
 
 1. Copy `.env.example` to `.env.local` and supply your Firebase web app config (`VITE_FIREBASE_*`).
-2. Optionally set `VITE_FONT_CSS_URL` to an `https://` stylesheet URL to load custom web fonts (`Outfit` and `Inter`); otherwise the app falls back to system fonts.
-3. Copy `wrangler.example.jsonc` to `wrangler.jsonc` to deploy static assets to your Cloudflare account (`wrangler.jsonc` and `.env.local` are gitignored).
+2. In the Firebase Console for your project, enable **Authentication -> Sign-in method -> Anonymous** and add your production domain (plus `localhost`) under **Authentication -> Settings -> Authorized domains**.
+3. Optionally set `VITE_FONT_CSS_URL` to an `https://` stylesheet URL to load custom web fonts (`Outfit` and `Inter`); otherwise the app falls back to system fonts.
+4. Copy `wrangler.example.jsonc` to `wrangler.jsonc` to deploy static assets to your Cloudflare account (`wrangler.jsonc` and `.env.local` are gitignored).
 
 ## Development
 

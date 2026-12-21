@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { ref, set, get, child } from 'firebase/database';
+import { ref, get, child, runTransaction } from 'firebase/database';
 import { database } from '@/lib/firebase';
 import {
   DEFAULT_QUESTION_COUNT,
@@ -13,26 +13,48 @@ import { Users, Play, HelpCircle, X, BookOpen, Clock, Award } from 'lucide-react
 import questionsData from '@/data/questions.json';
 import styles from './page.module.css';
 
-export default function Home() {
+const MAX_CREATE_ATTEMPTS = 5;
+
+export interface HomeProps {
+  uid: string;
+}
+
+export default function Home({ uid }: HomeProps) {
   const [joinCode, setJoinCode] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
   const [showRules, setShowRules] = useState(false);
 
   const createGame = async (): Promise<void> => {
+    if (!database) {
+      setError('Firebase database is not configured.');
+      return;
+    }
     setIsLoading(true);
     setError('');
 
-    const code = generateRoomCode();
-
     try {
-      await set(ref(database, `games/${code}`), {
-        status: 'lobby',
-        currentQuestionIndex: 0,
-        questions: selectRandomQuestionIndices(questionsData.length, DEFAULT_QUESTION_COUNT),
-        createdAt: Date.now(),
-      });
-      navigate(`/game/${code}?host=true`);
+      for (let attempt = 0; attempt < MAX_CREATE_ATTEMPTS; attempt++) {
+        const code = generateRoomCode();
+        const result = await runTransaction(ref(database, `games/${code}`), (curr) => {
+          if (curr !== null) {
+            return;
+          }
+          return {
+            status: 'lobby',
+            hostUid: uid,
+            currentQuestionIndex: 0,
+            questions: selectRandomQuestionIndices(questionsData.length, DEFAULT_QUESTION_COUNT),
+            createdAt: Date.now(),
+          };
+        });
+        if (result.committed) {
+          navigate(`/game/${code}`);
+          return;
+        }
+      }
+      setError('Could not allocate a unique room code. Try again.');
+      setIsLoading(false);
     } catch (err) {
       console.error(err);
       setError('Failed to create game. Check connection.');
@@ -42,6 +64,10 @@ export default function Home() {
 
   const joinGame = async (e: FormEvent<HTMLFormElement>): Promise<void> => {
     e.preventDefault();
+    if (!database) {
+      setError('Firebase database is not configured.');
+      return;
+    }
     const code = joinCode.trim().toUpperCase();
     if (!isValidRoomCode(code)) {
       setError('Enter a valid 4-character room code (A-Z, 0-9).');

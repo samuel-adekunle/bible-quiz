@@ -43,6 +43,7 @@ export interface AnswerSubmission {
 
 export interface GameState {
   status: GameStatus;
+  hostUid?: string;
   currentQuestionIndex: number;
   questions?: number[];
   createdAt?: number;
@@ -50,6 +51,13 @@ export interface GameState {
   players?: Record<string, Player>;
   spectators?: Record<string, Spectator>;
   answers?: Record<string, AnswerSubmission>;
+}
+
+export function isGameHost(
+  state: Pick<GameState, 'hostUid'> | null | undefined,
+  uid: string,
+): boolean {
+  return Boolean(state && uid && state.hostUid === uid);
 }
 
 export interface RankedPlayer {

@@ -5,7 +5,7 @@ import {
   buildTimeUpUpdates,
   calculatePoints,
   DEFAULT_QUESTION_COUNT,
-  generatePlayerId,
+  isGameHost,
   QUESTION_COUNT_PRESETS,
   rankPlayers,
   resolveQuestionIndex,
@@ -23,15 +23,13 @@ const questions: readonly Question[] = questionsData;
 
 export interface GameRoomProps {
   code: string;
-  isHost: boolean;
+  uid: string;
 }
 
-export default function GameRoom({ code, isHost }: GameRoomProps) {
+export default function GameRoom({ code, uid }: GameRoomProps) {
   const [gameState, setGameState] = useState<GameState | null>(null);
   const [isGameNotFound, setIsGameNotFound] = useState(false);
-  const [playerId, setPlayerId] = useState('');
   const [playerName, setPlayerName] = useState('');
-  const [hasJoined, setHasJoined] = useState(false);
   const [timeLeft, setTimeLeft] = useState(TIMER_DURATION);
   const [lockedAnswer, setLockedAnswer] = useState<number | null>(null);
   const [earnedPoints, setEarnedPoints] = useState(0);
@@ -43,52 +41,36 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   const timeUpInFlightRef = useRef(false);
   const timeUpCompletedIndexRef = useRef<number | null>(null);
   const leavingRef = useRef(false);
-  const joiningRef = useRef(false);
   const hasJoinedRef = useRef(false);
-  const playerIdRef = useRef('');
+
+  const isHost = isGameHost(gameState, uid);
+  const hasJoined = Boolean(
+    gameState &&
+      (gameState.players?.[uid] !== undefined || gameState.spectators?.[uid] !== undefined),
+  );
 
   useEffect(() => {
     hasJoinedRef.current = hasJoined;
   }, [hasJoined]);
 
   useEffect(() => {
-    playerIdRef.current = playerId;
-  }, [playerId]);
-
-  useEffect(() => {
-    const storedId = localStorage.getItem(`player_id_${code}`);
-    if (storedId) {
-      setPlayerId(storedId);
-      setHasJoined(true);
-    } else {
-      setPlayerId(generatePlayerId());
+    if (!database) {
+      setActionError('Firebase database is not configured.');
+      return;
     }
-  }, [code]);
-
-  useEffect(() => {
     const gameRef = ref(database, `games/${code}`);
     const unsubscribe = onValue(
       gameRef,
       (snapshot) => {
         const data = snapshot.val() as GameState | null;
         if (data) {
-          const currentPlayerId = playerIdRef.current;
-          if (
-            joiningRef.current &&
-            currentPlayerId &&
-            (data.players?.[currentPlayerId] !== undefined ||
-              data.spectators?.[currentPlayerId] !== undefined)
-          ) {
-            joiningRef.current = false;
-          }
           setGameState(data);
           setIsGameNotFound(false);
         } else {
+          setGameState(null);
           setIsGameNotFound(true);
           if (hasJoinedRef.current && !leavingRef.current) {
             alert('This game session has been closed.');
-            localStorage.removeItem(`player_id_${code}`);
-            setHasJoined(false);
             navigate('/');
           }
         }
@@ -101,16 +83,6 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
 
     return () => unsubscribe();
   }, [code]);
-
-  useEffect(() => {
-    if (gameState && hasJoined && playerId && !joiningRef.current && !leavingRef.current) {
-      const isPlayer = gameState.players?.[playerId] !== undefined;
-      const isSpec = gameState.spectators?.[playerId] !== undefined;
-      if (!isPlayer && !isSpec) {
-        setHasJoined(false);
-      }
-    }
-  }, [gameState, hasJoined, playerId]);
 
   useEffect(() => {
     timeUpCompletedIndexRef.current = null;
@@ -130,6 +102,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   };
 
   const setQuestionCount = async (count: number): Promise<void> => {
+    if (!database || !isHost) return;
     setActionError('');
     try {
       const selected = selectRandomQuestionIndices(questions.length, count);
@@ -143,7 +116,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   };
 
   const handleTimeUp = useCallback(async (questionIndex: number): Promise<void> => {
-    if (!isHost || timeUpInFlightRef.current || timeUpCompletedIndexRef.current === questionIndex) {
+    if (!database || !isHost || timeUpInFlightRef.current || timeUpCompletedIndexRef.current === questionIndex) {
       return;
     }
 
@@ -185,27 +158,22 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
 
   const joinGameAsPlayer = async (e: FormEvent<HTMLFormElement>): Promise<void> => {
     e.preventDefault();
-    if (!gameState || !playerName.trim()) return;
+    if (!database || !gameState || !playerName.trim()) return;
 
     setActionError('');
-    joiningRef.current = true;
     try {
       const isLobby = gameState.status === 'lobby';
       if (isLobby) {
-        await set(ref(database, `games/${code}/players/${playerId}`), {
+        await set(ref(database, `games/${code}/players/${uid}`), {
           name: playerName.trim(),
           score: 0,
         });
       } else {
-        await set(ref(database, `games/${code}/spectators/${playerId}`), {
+        await set(ref(database, `games/${code}/spectators/${uid}`), {
           name: playerName.trim(),
         });
       }
-
-      localStorage.setItem(`player_id_${code}`, playerId);
-      setHasJoined(true);
     } catch (err) {
-      joiningRef.current = false;
       console.error(err);
       setActionError('Failed to join game. Check connection.');
     }
@@ -213,83 +181,81 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
 
   const joinAsHost = async (e: FormEvent<HTMLFormElement>): Promise<void> => {
     e.preventDefault();
-    if (!playerName.trim()) return;
+    if (!database || !playerName.trim()) return;
 
     setActionError('');
-    joiningRef.current = true;
     try {
-      await set(ref(database, `games/${code}/players/${playerId}`), {
+      await set(ref(database, `games/${code}/players/${uid}`), {
         name: playerName.trim(),
         score: 0,
       });
-
-      localStorage.setItem(`player_id_${code}`, playerId);
-      setHasJoined(true);
     } catch (err) {
-      joiningRef.current = false;
       console.error(err);
       setActionError('Failed to join room as host. Check connection.');
     }
   };
 
   const leaveGame = async (): Promise<void> => {
+    if (!database) return;
     setActionError('');
-    const prevJoined = hasJoined;
     leavingRef.current = true;
-    setHasJoined(false);
     try {
       if (isHost) {
         await set(ref(database, `games/${code}`), null);
-      } else if (playerId) {
+      } else {
         await update(ref(database), {
-          [`games/${code}/players/${playerId}`]: null,
-          [`games/${code}/spectators/${playerId}`]: null,
-          [`games/${code}/answers/${playerId}`]: null,
+          [`games/${code}/players/${uid}`]: null,
+          [`games/${code}/spectators/${uid}`]: null,
+          [`games/${code}/answers/${uid}`]: null,
         });
       }
-      localStorage.removeItem(`player_id_${code}`);
       navigate('/');
     } catch (err) {
       leavingRef.current = false;
-      setHasJoined(prevJoined);
       console.error(err);
       setActionError('Failed to leave game. Check connection.');
     }
   };
 
   const restartGame = async (): Promise<void> => {
-    if (!gameState) return;
+    if (!database || !isHost) return;
     setActionError('');
 
-    const updates: Record<string, unknown> = {
-      [`games/${code}/status`]: 'lobby',
-      [`games/${code}/currentQuestionIndex`]: 0,
-      [`games/${code}/answers`]: null,
-      [`games/${code}/questions`]: selectRandomQuestionIndices(
-        questions.length,
-        gameState.questions?.length || DEFAULT_QUESTION_COUNT,
-      ),
-    };
-
-    if (gameState.players) {
-      for (const pId of Object.keys(gameState.players)) {
-        updates[`games/${code}/players/${pId}/score`] = 0;
-        updates[`games/${code}/players/${pId}/previousScore`] = 0;
-      }
-    }
-
-    if (gameState.spectators) {
-      for (const [sId, sData] of Object.entries(gameState.spectators)) {
-        updates[`games/${code}/players/${sId}`] = {
-          name: sData.name,
-          score: 0,
-          previousScore: 0,
-        };
-      }
-      updates[`games/${code}/spectators`] = null;
-    }
-
     try {
+      const snap = await get(ref(database, `games/${code}`));
+      const latestState = snap.val() as GameState | null;
+      if (!latestState) {
+        return;
+      }
+
+      const updates: Record<string, unknown> = {
+        [`games/${code}/status`]: 'lobby',
+        [`games/${code}/currentQuestionIndex`]: 0,
+        [`games/${code}/answers`]: null,
+        [`games/${code}/questions`]: selectRandomQuestionIndices(
+          questions.length,
+          latestState.questions?.length || DEFAULT_QUESTION_COUNT,
+        ),
+      };
+
+      if (latestState.players) {
+        for (const pId of Object.keys(latestState.players)) {
+          updates[`games/${code}/players/${pId}/score`] = 0;
+          updates[`games/${code}/players/${pId}/previousScore`] = 0;
+        }
+      }
+
+      if (latestState.spectators) {
+        for (const [sId, sData] of Object.entries(latestState.spectators)) {
+          updates[`games/${code}/players/${sId}`] = {
+            name: sData.name,
+            score: 0,
+            previousScore: 0,
+          };
+        }
+        updates[`games/${code}/spectators`] = null;
+      }
+
       await update(ref(database), updates);
     } catch (err) {
       console.error(err);
@@ -299,17 +265,17 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
 
   const handleRename = async (e: FormEvent<HTMLFormElement>): Promise<void> => {
     e.preventDefault();
-    if (!gameState || !editNameVal.trim()) return;
+    if (!database || !gameState || !editNameVal.trim()) return;
     setActionError('');
 
-    const isSpectator = gameState.spectators?.[playerId] !== undefined;
+    const isSpectator = gameState.spectators?.[uid] !== undefined;
     try {
       if (isSpectator) {
-        await update(ref(database, `games/${code}/spectators/${playerId}`), {
+        await update(ref(database, `games/${code}/spectators/${uid}`), {
           name: editNameVal.trim(),
         });
       } else {
-        await update(ref(database, `games/${code}/players/${playerId}`), {
+        await update(ref(database, `games/${code}/players/${uid}`), {
           name: editNameVal.trim(),
         });
       }
@@ -322,6 +288,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   };
 
   const startGame = async (): Promise<void> => {
+    if (!database || !isHost) return;
     setActionError('');
     try {
       await update(ref(database, `games/${code}`), {
@@ -337,7 +304,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   };
 
   const nextQuestion = async (): Promise<void> => {
-    if (!gameState) return;
+    if (!database || !isHost || !gameState) return;
     setActionError('');
 
     try {
@@ -370,7 +337,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   };
 
   const submitAnswer = async (index: number): Promise<void> => {
-    if (!gameState || gameState.status !== 'question' || timeLeft === 0 || localQuestionStart === null) {
+    if (!database || !gameState || gameState.status !== 'question' || timeLeft === 0 || localQuestionStart === null) {
       return;
     }
     if (index === lockedAnswer) return;
@@ -390,7 +357,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
     }
 
     try {
-      await set(ref(database, `games/${code}/answers/${playerId}`), {
+      await set(ref(database, `games/${code}/answers/${uid}`), {
         answer: index,
         lockedInAt: lockTime,
         elapsed,
@@ -426,7 +393,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
   const players = Object.entries(gameState.players ?? {}).map(([id, p]) => ({ id, ...p }));
   const rankedPlayers = rankPlayers(gameState.players);
   const spectators = Object.values(gameState.spectators ?? {});
-  const isSpectator = !isHost && gameState.spectators?.[playerId] !== undefined;
+  const isSpectator = !isHost && gameState.spectators?.[uid] !== undefined;
 
   const questionsList = gameState.questions ?? [];
   const totalQuestions = questionsList.length || DEFAULT_QUESTION_COUNT;
@@ -484,7 +451,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
               <Eye size={16} /> Spectator
             </span>
           ) : (
-            `Score: ${gameState.players?.[playerId]?.score || 0}`
+            `Score: ${gameState.players?.[uid]?.score || 0}`
           )}
         </div>
       </header>
@@ -565,7 +532,7 @@ export default function GameRoom({ code, isHost }: GameRoomProps) {
             </h3>
             <div className={styles.playersGrid}>
               {players.map((p) => {
-                const isMe = p.id === playerId;
+                const isMe = p.id === uid;
                 return (
                   <div key={p.id} className={`${styles.playerCard} ${isMe ? styles.currentPlayerCard : ''}`}>
                     {isMe && isEditingName ? (

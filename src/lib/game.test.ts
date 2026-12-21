@@ -4,6 +4,7 @@ import {
   calculatePoints,
   generatePlayerId,
   generateRoomCode,
+  isGameHost,
   isValidRoomCode,
   rankPlayers,
   resolveQuestionIndex,
@@ -112,6 +113,7 @@ describe('buildTimeUpUpdates', () => {
   test('skips answers from departed players missing from playersMap', () => {
     const state: GameState = {
       status: 'question',
+      hostUid: 'host-uid-1',
       currentQuestionIndex: 0,
       questions: [0],
       players: { p1: { name: 'Alice', score: 200 } },
@@ -123,7 +125,16 @@ describe('buildTimeUpUpdates', () => {
 
     const updates = buildTimeUpUpdates('ROOM', state, sampleQuestions);
     expect(updates['games/ROOM/players/ghost/score']).toBeUndefined();
+    expect(updates['games/ROOM/hostUid']).toBeUndefined();
     expect(updates['games/ROOM/players/p1/score']).toBe(1200);
+  });
+
+  test('isGameHost matches only the exact room hostUid', () => {
+    expect(isGameHost({ hostUid: 'uid_host' }, 'uid_host')).toBe(true);
+    expect(isGameHost({ hostUid: 'uid_host' }, 'uid_guest')).toBe(false);
+    expect(isGameHost({ hostUid: 'uid_host' }, '')).toBe(false);
+    expect(isGameHost({}, 'uid_host')).toBe(false);
+    expect(isGameHost(null, 'uid_host')).toBe(false);
   });
 });
 
