@@ -1,0 +1,1265 @@
+[
+  {
+    "question": "What did John the Baptist eat while preaching in the Judean wilderness?",
+    "options": [
+      "Bread and water",
+      "Figs and wild berries",
+      "Locusts and wild honey",
+      "Manna and quail"
+    ],
+    "answer": 2,
+    "categories": [
+      "new_testament",
+      "gospels"
+    ],
+    "source": "Matthew 3:4"
+  },
+  {
+    "question": "Name the mountain from which Moses viewed Canaan and on which he died.",
+    "options": [
+      "Sinai",
+      "Nebo",
+      "Ararat",
+      "Carmel"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Deuteronomy 32: 49-50"
+  },
+  {
+    "question": "For refusing to worship a false god, Shadrach, Meshach, and Abednego were cast into a fiery furnace by King Nebuchadnezzar. How many times hotter than normal did the king order the furnace fire to be?",
+    "options": [
+      "3",
+      "10",
+      "7",
+      "12"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "prophets",
+      "miracles"
+    ],
+    "source": "Daniel 3:19"
+  },
+  {
+    "question": "Who is the only Gentile in the Bible to be identified as the Lord’s anointed?",
+    "options": [
+      "Nebuchadnezzar",
+      "Darius",
+      "Cyrus",
+      "Artaxerxes"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "kings_judges"
+    ],
+    "source": "Isaiah 45:1 [King of Persia 580 BC – 529 BC]"
+  },
+  {
+    "question": "What is the shortest verse in the Bible?",
+    "options": [
+      "Jesus wept",
+      "God is love",
+      "Rejoice evermore",
+      "He is risen"
+    ],
+    "answer": 0,
+    "source": "John 11:35",
+    "categories": [
+      "new_testament",
+      "gospels"
+    ]
+  },
+  {
+    "question": "In Genesis two men are identified as having walked with God. Who are they? (____ and ____, alphabetical order)",
+    "options": [
+      "Abraham and Isaac",
+      "Adam and Eve",
+      "Enoch and Noah",
+      "Moses and Aaron"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Genesis 5:24 and Genesis 6:9"
+  },
+  {
+    "question": "Jacob and Esau were twin brothers. Name their father and mother respectively. (____ and _____)",
+    "options": [
+      "Isaac and Rebecca",
+      "Abraham and Sarah",
+      "Jacob and Rachel",
+      "Elkanah and Hannah"
+    ],
+    "answer": 0,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Genesis 25:19"
+  },
+  {
+    "question": "Who negotiated with God to not destroy Sodom if but 10 righteous people could be found there?",
+    "options": [
+      "Lot",
+      "Abraham",
+      "Moses",
+      "Noah"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Genesis 18: 23-32"
+  },
+  {
+    "question": "What was the 1st plague God inflicted on Egypt?",
+    "options": [
+      "Frogs cover the land",
+      "Water turned to blood",
+      "Lice infest the people",
+      "Flies swarm the country"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 2nd plague God inflicted on Egypt?",
+    "options": [
+      "Lice",
+      "Flies",
+      "River waters turned to blood",
+      "Frogs"
+    ],
+    "answer": 3,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 3rd plague God inflicted on Egypt?",
+    "options": [
+      "Frogs",
+      "Lice",
+      "Flies",
+      "Boils"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 4th plague God inflicted on Egypt?",
+    "options": [
+      "Flies",
+      "Lice",
+      "Boils",
+      "Locusts"
+    ],
+    "answer": 0,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 5th plague God inflicted on Egypt?",
+    "options": [
+      "Festering boils on skin",
+      "Severe hail and fire",
+      "Death of all livestock",
+      "Swarms of locusts"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 6th plague God inflicted on Egypt?",
+    "options": [
+      "Lice",
+      "Boils",
+      "Hail",
+      "Darkness"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 7th plague God inflicted on Egypt?",
+    "options": [
+      "Locusts",
+      "Darkness",
+      "Hail",
+      "Boils"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 8th plague God inflicted on Egypt?",
+    "options": [
+      "Flies",
+      "Darkness",
+      "Locusts",
+      "Frogs"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 9th plague God inflicted on Egypt?",
+    "options": [
+      "Darkness",
+      "Hail",
+      "Death of first-born son",
+      "Boils"
+    ],
+    "answer": 0,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "What was the 10th plague God inflicted on Egypt?",
+    "options": [
+      "Death of all livestock",
+      "Three days of darkness",
+      "Severe swarms of locusts",
+      "Death of the firstborn"
+    ],
+    "answer": 3,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "How many plagues did God inflict on Egypt?",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "40"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "exodus",
+      "miracles"
+    ],
+    "source": "Exodus 7-12"
+  },
+  {
+    "question": "How many books are in the New Testament?",
+    "options": [
+      "39",
+      "27",
+      "66",
+      "12"
+    ],
+    "answer": 1,
+    "categories": [
+      "new_testament"
+    ],
+    "source": "-nil-"
+  },
+  {
+    "question": "Which city was Jesus entering when Zacchaeus climbed a sycamore tree to see him?",
+    "options": [
+      "Bethlehem",
+      "Nazareth",
+      "Jericho",
+      "Jerusalem"
+    ],
+    "answer": 2,
+    "categories": [
+      "new_testament",
+      "gospels"
+    ],
+    "source": "Luke 19:1-4"
+  },
+  {
+    "question": "What is the longest chapter in the Bible?",
+    "options": [
+      "Psalm 23",
+      "Psalm 119",
+      "Psalm 150",
+      "Genesis 1"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Psalm 119 (176 verses)"
+  },
+  {
+    "question": "Where did Cain go when he left Eden?",
+    "options": [
+      "Nod",
+      "Ur",
+      "Egypt",
+      "Moab"
+    ],
+    "answer": 0,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Genesis 4:16"
+  },
+  {
+    "question": "Who replaced Judas as the twelfth apostle?",
+    "options": [
+      "Barnabas",
+      "Stephen",
+      "Paul",
+      "Matthias"
+    ],
+    "answer": 3,
+    "categories": [
+      "new_testament"
+    ],
+    "source": "Acts 1:15-26"
+  },
+  {
+    "question": "What is the most common name in the Bible?",
+    "options": [
+      "John",
+      "Zechariah",
+      "Joseph",
+      "David"
+    ],
+    "answer": 1,
+    "categories": [
+      "new_testament",
+      "gospels"
+    ],
+    "source": "-nil-"
+  },
+  {
+    "question": "Of what were the 12 gates of New Jerusalem made?",
+    "options": [
+      "Gold",
+      "Jasper",
+      "Silver",
+      "Pearls"
+    ],
+    "answer": 3,
+    "categories": [
+      "new_testament"
+    ],
+    "source": "Revelations 21:21"
+  },
+  {
+    "question": "Name Jezebel’s husband.",
+    "options": [
+      "Ahab",
+      "Jehu",
+      "Joram",
+      "Jeroboam"
+    ],
+    "answer": 0,
+    "source": "1 Kings 16:31",
+    "categories": [
+      "old_testament",
+      "kings_judges"
+    ]
+  },
+  {
+    "question": "Which timber was used to construct the Ark of Noah",
+    "options": [
+      "Cedar",
+      "Acacia",
+      "Gopher",
+      "Olive"
+    ],
+    "answer": 2,
+    "source": "Genesis 6:14",
+    "categories": [
+      "old_testament"
+    ]
+  },
+  {
+    "question": "Name Moses’ brother",
+    "options": [
+      "Joshua",
+      "Caleb",
+      "Eleazar",
+      "Aaron"
+    ],
+    "answer": 3,
+    "source": "Exodus 7:1",
+    "categories": [
+      "old_testament"
+    ]
+  },
+  {
+    "question": "What was the age of Moses (years) at the time of his demise?",
+    "options": [
+      "110",
+      "120",
+      "130",
+      "100"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Deuteronomy 34:7"
+  },
+  {
+    "question": "In the book of Daniel, during King Belshazzar's feast, a mysterious hand appeared and wrote on what surface?",
+    "options": [
+      "Dust",
+      "Stone tablets",
+      "Wall",
+      "Scroll"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "miracles",
+      "prophets"
+    ],
+    "source": "Daniel 5:5"
+  },
+  {
+    "question": "Balaam was spoken to by which animal?",
+    "options": [
+      "Sheep",
+      "Lion",
+      "Donkey",
+      "Serpent"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "miracles"
+    ],
+    "source": "Numbers 22:22-35"
+  },
+  {
+    "question": "What prophet issued ominous warning against people who took advantage of widows and the fatherless?",
+    "options": [
+      "Micah",
+      "Amos",
+      "Malachi",
+      "Hosea"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "prophets"
+    ],
+    "source": "Malachi 3:5"
+  },
+  {
+    "question": "Who did Mordecai refuse to bow down to?",
+    "options": [
+      "Ahasuerus",
+      "Xerxes",
+      "Cyrus",
+      "Haman"
+    ],
+    "answer": 3,
+    "categories": [
+      "old_testament"
+    ],
+    "source": "Esther"
+  },
+  {
+    "question": "How old in years was Moses when he died?",
+    "options": [
+      "120",
+      "100",
+      "110",
+      "130"
+    ],
+    "answer": 0,
+    "categories": [
+      "old_testament",
+      "exodus"
+    ],
+    "source": "Deuteronomy 34:7"
+  },
+  {
+    "question": "How long was Daniel in the den of the lions?",
+    "options": [
+      "3 days and 3 nights",
+      "1 day",
+      "7 days",
+      "1 night"
+    ],
+    "answer": 3,
+    "categories": [
+      "old_testament",
+      "prophets",
+      "miracles"
+    ],
+    "source": "Daniel 6"
+  },
+  {
+    "question": "What animal is mentioned most frequently in both the New and Old Testaments?",
+    "options": [
+      "Donkey",
+      "Sheep",
+      "Dove",
+      "Lion"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "new_testament"
+    ],
+    "source": "-nil-"
+  },
+  {
+    "question": "How much time did Jonah spend in the belly of the whale?",
+    "options": [
+      "40 days and 40 nights",
+      "1 night",
+      "3 days and 3 nights",
+      "7 days"
+    ],
+    "answer": 2,
+    "categories": [
+      "old_testament",
+      "prophets"
+    ],
+    "source": "Jonah 1:17"
+  },
+  {
+    "question": "What biblical king cast Daniel into the lion’s den for praying to God in defiance of a royal decree?",
+    "options": [
+      "King Nebuchadnezzar",
+      "King Darius the Mede",
+      "King Belshazzar",
+      "King Cyrus the Great"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "prophets",
+      "kings_judges",
+      "miracles"
+    ],
+    "source": "Daniel 6:16"
+  },
+  {
+    "question": "According to the Bible, what weapons was the Philistine giant, Goliath carrying when he was slain by David? (_____ and _____)",
+    "options": [
+      "Bow and arrow",
+      "Sword and spear",
+      "Sling and stone",
+      "Shield and mace"
+    ],
+    "answer": 1,
+    "categories": [
+      "old_testament",
+      "kings_judges"
+    ],
+    "source": "1 Samuel 17:45"
+  },
+  {
+    "question": "What is the longest name in the Bible? (no need to type in the dashes)",
+    "source": "Isaiah 8:1",
+    "options": [
+      "Tilgath-pilneser",
+      "Maher-shalal-bash-baz",
+      "Chushan-rishathaim",
+      "Chephar-haammonai"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who came to Zechariah to tell him that his wife would soon be having a baby?",
+    "source": "Luke 1:19",
+    "options": [
+      "Angel Gabriel",
+      "Angel Michael",
+      "Angel Raphael",
+      "Angel Uriel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to the Bible, how many pearly gates are there?",
+    "source": "Revelation 21:12-21",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "In the Bible, which of the 4 horsemen of the Apocalypse rides a red horse?",
+    "source": "Revelation 6:1-8",
+    "options": [
+      "Death",
+      "Famine",
+      "War",
+      "Pestilence"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What is the colour of the horse which the 'War' horseman of the Apocalypse rides?",
+    "source": "Revelation 6:1-8",
+    "options": [
+      "Black",
+      "Red",
+      "White",
+      "Pale"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In the Bible, which of the 4 horsemen of the Apocalypse rides a pale/ashen horse?",
+    "source": "Revelation 6:1-8",
+    "options": [
+      "War",
+      "Famine",
+      "Death",
+      "Pestilence"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who tells the disciples that Jesus had risen from the dead?",
+    "source": "Matthew 28:1-10, John 20:1-10",
+    "options": [
+      "Mary Magdalene",
+      "Mary of Bethany",
+      "Salome the disciple",
+      "Lydia of Thyatira"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many times did Peter deny Jesus?",
+    "source": "Matthew 26:33-35, Mark 14:29-31, Luke 22:33-34, John 13:36-38",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who fled from Iconium when they heard of a plot to stone them? (___ and ____, alphabetical order)",
+    "source": "Acts 14:5-6",
+    "options": [
+      "Barnabas and Paul",
+      "Paul and Silas",
+      "Barnabas and Silas",
+      "Peter and John"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the first king of Israel?",
+    "source": "1 Samuel 10:1",
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Jeroboam"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What kind of tree did Zacchaeus climb to see Jesus enter Jericho?",
+    "source": "Luke 19:1-4",
+    "options": [
+      "Oak",
+      "Fig",
+      "Sycamore",
+      "Olive"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was able to decipher Nebuchadnezzar’s dreams?",
+    "source": "Daniel 2",
+    "options": [
+      "Joseph",
+      "Ezekiel",
+      "Daniel",
+      "Jeremiah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was Joseph’s master in Egypt as stated in Genesis 37:36?",
+    "source": "Genesis 37:36",
+    "options": [
+      "Potiphar",
+      "Pharaoh",
+      "Abimelech",
+      "Sihon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Name the disciple who was a tax collector.",
+    "source": "Matthew 10:3, Mark 2:14, Luke 5:27",
+    "options": [
+      "Peter",
+      "Matthew",
+      "Andrew",
+      "Thomas"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What king of Judah was stricken with leprosy?",
+    "source": "2 Kings 15:5 (also known as Azariah)",
+    "options": [
+      "Hezekiah",
+      "Uzziah",
+      "Josiah",
+      "Ahaz"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What king of Israel had a reputation as a fast and furious chariot driver?",
+    "source": "2 Kings 9:20",
+    "options": [
+      "Jehu",
+      "Ahab",
+      "Jeroboam",
+      "Omri"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What occurred when Jonathan and his armor-bearer attacked the Philistines?",
+    "source": "1 Samuel 14:11-15",
+    "options": [
+      "Thunderstorm",
+      "Eclipse",
+      "Plague of locusts",
+      "Earthquake"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who built the first altar?",
+    "source": "Genesis 8:20",
+    "options": [
+      "Adam",
+      "Abel",
+      "Abraham",
+      "Noah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many shekels did Abraham pay to buy the field of Machpelah?",
+    "source": "Genesis 23:16",
+    "options": [
+      "400",
+      "200",
+      "300",
+      "100"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "After he fled for his life, which tree did Elijah sleep under?",
+    "source": "1 Kings 19:5",
+    "options": [
+      "Oak",
+      "Cedar",
+      "Juniper",
+      "Myrtle"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Judas betrayed Jesus for exactly how many coins of silver?",
+    "source": "Matthew 26:15",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "10"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Name David’s father",
+    "source": "1 Samuel 17:12",
+    "options": [
+      "Jesse",
+      "Saul",
+      "Samuel",
+      "Eliab"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which of the following books of the Bible does not explicitly mention the name of God?",
+    "source": "Esther",
+    "options": [
+      "Ruth",
+      "Jonah",
+      "Esther",
+      "Ecclesiastes"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "For how many pieces of silver was Joseph sold by his brothers to the Ishmeelites?",
+    "source": "Genesis 37:28",
+    "options": [
+      "15",
+      "25",
+      "20",
+      "30"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many apostles did Jesus choose?",
+    "source": "Luke 6:13",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "70"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "The angel said to Mary that Jesus would 'reign over the house' of which Old Testament character?",
+    "source": "Luke 1:33",
+    "options": [
+      "Abraham",
+      "Jacob",
+      "David",
+      "Isaac"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which prophet said, 'Out of Egypt have I called my son'?",
+    "source": "Hosea 11:1",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Micah",
+      "Hosea"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What type of tree did Jesus curse?",
+    "source": "Mark 11:12-14",
+    "options": [
+      "Fig",
+      "Olive",
+      "Sycamore",
+      "Mustard"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who did Saul request a medium bring up for him?",
+    "source": "1 Samuel 28:11",
+    "options": [
+      "David",
+      "Samuel",
+      "Moses",
+      "Eli"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Psalm is the verse “He makes me lie down in green pastures, he leads me beside quiet waters,” from?",
+    "source": "Psalm 23:2",
+    "options": [
+      "46",
+      "91",
+      "121",
+      "23"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "The fear of the Lord is the beginning of...?",
+    "source": "Psalm 111:10, Proverbs 9:10",
+    "options": [
+      "Knowledge",
+      "Understanding",
+      "Wisdom",
+      "Life"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What city did the Lord tell Jonah to preach against?",
+    "source": "Jonah 1:2",
+    "options": [
+      "Nineveh",
+      "Babylon",
+      "Tarshish",
+      "Damascus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which of these books (Philippians, Colossians, Galatians or Ephesians) come first in the Bible?",
+    "source": "Contents page",
+    "options": [
+      "Ephesians",
+      "Galatians",
+      "Philippians",
+      "Colossians"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many chapters does the book Hebrews have?",
+    "source": "Hebrews 1-13",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "13"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is the name of the storm winds which can hit Crete?",
+    "source": "Acts 27:14",
+    "options": [
+      "Sirocco",
+      "Euroklydon",
+      "Zephyr",
+      "Boreas"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many baskets were left over from the feeding of the 4,000?",
+    "source": "Matthew 15:37",
+    "options": [
+      "12",
+      "7",
+      "5",
+      "3"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which disciple found a coin in the mouth of a fish?",
+    "source": "Matthew 17:24-27",
+    "options": [
+      "John",
+      "Andrew",
+      "Peter",
+      "Thomas"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Peter find in a fish's mouth?",
+    "source": "Matthew 17:24–27",
+    "options": [
+      "Stone",
+      "Hook",
+      "Pearl",
+      "Coin"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "In which book of the Bible do we read about Haman?",
+    "source": "Esther 3",
+    "options": [
+      "Ruth",
+      "Daniel",
+      "Nehemiah",
+      "Esther"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Name the only female judge mentioned in the Bible",
+    "source": "Judges 4:4",
+    "options": [
+      "Jael",
+      "Deborah",
+      "Ruth",
+      "Delilah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Name the sister of King Agrippa II, before whom Paul stood on trial.",
+    "source": "Acts 25:23",
+    "options": [
+      "Drusilla",
+      "Herodias",
+      "Bernice",
+      "Salome"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How old did Enoch become?",
+    "source": "Genesis 5:23",
+    "options": [
+      "120",
+      "365",
+      "500",
+      "969"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the oldest person recorded in the Bible?",
+    "source": "Genesis 5:27",
+    "options": [
+      "Noah",
+      "Jared",
+      "Enoch",
+      "Methuselah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How old was the oldest person recorded in the Bible?",
+    "source": "Genesis 5:27",
+    "options": [
+      "962",
+      "910",
+      "969",
+      "950"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What does Jehovah-Shammah mean?",
+    "source": "Ezekiel 48:35",
+    "options": [
+      "The Lord is there",
+      "The Lord provides",
+      "The Lord is peace",
+      "The Lord our Righteousness"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many more years did God add to King Hezekiah's life in response to the dying king's prayer?",
+    "source": "2 Kings 20:6",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "7"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What prophetess of the Lord did King Josiah of Judah consult?",
+    "source": "2 Kings 22:14-16",
+    "options": [
+      "Deborah",
+      "Huldah",
+      "Miriam",
+      "Anna"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What ceremony did King Josiah reinstate that had not been celebrated by any of the previous kings of Israel or Judah?",
+    "source": "2 Kings 23:21",
+    "options": [
+      "Feast of Tabernacles",
+      "Passover",
+      "Yom Kippur",
+      "Feast of Weeks"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Upon the return of the ark to Israel, what sacrifice did Samuel offer to the Lord?",
+    "source": "1 Samuel 7:9",
+    "options": [
+      "Two turtledoves",
+      "Young bull",
+      "Suckling lamb",
+      "Red heifer"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Name Samuel's firstborn son",
+    "source": "1 Samuel 8:2",
+    "options": [
+      "Hophni",
+      "Joel",
+      "Abijah",
+      "Phinehas"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Of what tribe of Israel was King Saul?",
+    "source": "1 Samuel 9:21",
+    "options": [
+      "Judah",
+      "Benjamin",
+      "Ephraim",
+      "Levi"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of king Saul's wife?",
+    "source": "1 Samuel 14:50",
+    "options": [
+      "Michal",
+      "Ahinoam",
+      "Merab",
+      "Rizpah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is required for anyone to understand God's Word?",
+    "source": "1 Corinthians 2:11",
+    "options": [
+      "Human wisdom",
+      "A prophet",
+      "Theological degree",
+      "Holy Spirit"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who did Paul say judged him?",
+    "source": "1 Corinthians 4:4",
+    "options": [
+      "Caesar",
+      "The Sanhedrin",
+      "God",
+      "The Corinthians"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "___ deferred makes the heart sick?",
+    "source": "Proverbs 13:12",
+    "options": [
+      "Love",
+      "Hope",
+      "Faith",
+      "Joy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "On the Day of Pentecost there came a sound from Heaven of a rushing mighty _____?",
+    "source": "Acts 2:2",
+    "options": [
+      "Thunder",
+      "Wind",
+      "Water",
+      "Chariot"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who offered to pay money for the power to give the Holy Spirit?",
+    "source": "Acts 8 (Simon the Sorcerer)",
+    "options": [
+      "Elymas",
+      "Simon",
+      "Ananias",
+      "Bar-Jesus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "When Jesus turned water into wine, he converted water that was in stone jars. What were these stone jars normally used for?",
+    "source": "John 2:6",
+    "options": [
+      "Drinking water",
+      "Ceremonial washing",
+      "Storing grain",
+      "Olive oil preservation"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many books in the Bible have the name “John” in the title?",
+    "source": "John, 1 John, 2 John, 3 John",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book in the Bible has the shortest title?",
+    "source": "Job",
+    "options": [
+      "Ruth",
+      "Joel",
+      "Amos",
+      "Job"
+    ],
+    "answer": 3
+  }
+]

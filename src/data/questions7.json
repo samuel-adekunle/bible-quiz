@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What does the word 'Revelation' (Apocalypse) mean?",
+    "source": "Revelation 1:1",
+    "options": [
+      "A dream of judgment",
+      "An uncovering or unveiling",
+      "The end of the world",
+      "A secret prophecy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the street of the New Jerusalem made of?",
+    "source": "Revelation 21:21",
+    "options": [
+      "Silver",
+      "Jasper",
+      "Pearls",
+      "Pure gold"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many gates are in the wall of the New Jerusalem?",
+    "source": "Revelation 21:12-21",
+    "options": [
+      "12 gates, each made of a single pearl",
+      "7 gates, each made of a single sapphire",
+      "14 gates, each made of a single emerald",
+      "10 gates, each made of a single diamond"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What flows from the throne of God and of the Lamb in the New Jerusalem?",
+    "source": "Revelation 22:1",
+    "options": [
+      "A flowing stream of holy oil",
+      "A bubbling fountain of wine",
+      "A consuming river of hot fire",
+      "The River of the Water of Life"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is on each side of the River of the Water of Life in the New Jerusalem?",
+    "source": "Revelation 22:2",
+    "options": [
+      "Twelve stone pillars representing the tribes of Israel",
+      "The golden lampstands burning with perpetual oil lamps",
+      "The Tree of Life, bearing twelve crops of fresh fruit",
+      "The cherubim standing guard with their wings outstretched"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was famously known as the Apostle to the Gentiles for his extensive missionary journeys?",
+    "source": "Acts 13:46-48",
+    "options": [
+      "Paul",
+      "Philip",
+      "Barnabas",
+      "Peter"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which city was Paul's home base and the starting point for his three missionary journeys?",
+    "source": "Acts 13:1-3, 14:26",
+    "options": [
+      "Rome",
+      "Ephesus",
+      "Jerusalem",
+      "Antioch"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the Roman proconsul of Cyprus who believed after hearing Paul preach?",
+    "source": "Acts 13:7-12",
+    "options": [
+      "Junius Gallio",
+      "Porcius Festus",
+      "Antonius Felix",
+      "Sergius Paulus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the name of Barnabas' cousin who left Paul and Barnabas during their first missionary journey?",
+    "source": "Acts 13:13, Colossians 4:10",
+    "options": [
+      "Timothy",
+      "John Mark",
+      "Silas",
+      "Titus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In which city did the people try to sacrifice to Paul and Barnabas as gods, calling Barnabas Zeus and Paul Hermes?",
+    "source": "Acts 14:11-12",
+    "options": [
+      "Iconium",
+      "Ephesus",
+      "Derbe",
+      "Lystra"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why did the people of Lystra call Barnabas Zeus and Paul Hermes?",
+    "source": "Acts 14:12",
+    "options": [
+      "Because of their clothes",
+      "Because of their names",
+      "Because Paul was the chief speaker",
+      "Because they came from Greece"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the people of Lystra do to Paul after first trying to worship him?",
+    "source": "Acts 14:19",
+    "options": [
+      "They put him in prison and guarded the gates until the next morning",
+      "They threw him down a well and sealed the top with a heavy stone",
+      "They stoned him and dragged him out of the city, thinking he was dead",
+      "They bound his hands and sent him to Rome under military escort"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the council in Acts 15 that decided Gentile converts did not need to be circumcised?",
+    "source": "Acts 15",
+    "options": [
+      "The Jerusalem Council",
+      "The Council of Nicaea",
+      "The Antioch Council",
+      "The Rome Council"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who presided over the Jerusalem Council and announced the final decision?",
+    "source": "Acts 15:13",
+    "options": [
+      "John",
+      "James",
+      "Paul",
+      "Peter"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was Timothy's grandmother, who was praised by Paul for her sincere faith?",
+    "source": "2 Timothy 1:5",
+    "options": [
+      "Eunice",
+      "Elizabeth",
+      "Lois",
+      "Lydia"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was Timothy's mother, who was also praised for her faith?",
+    "source": "2 Timothy 1:5",
+    "options": [
+      "Lydia",
+      "Priscilla",
+      "Eunice",
+      "Lois"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "In which city did Paul preach for eighteen months, working as a tentmaker with Aquila and Priscilla?",
+    "source": "Acts 18:1-11",
+    "options": [
+      "Philippi",
+      "Ephesus",
+      "Athens",
+      "Corinth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the eloquent Jewish speaker from Alexandria who was instructed in the way of God more accurately by Aquila and Priscilla?",
+    "source": "Acts 18:24-26",
+    "options": [
+      "Silas",
+      "Apollos",
+      "Titus",
+      "Timothy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In which city did the silversmith Demetrius start a riot because Paul's preaching was ruining the business of making shrines of Artemis?",
+    "source": "Acts 19:23-29",
+    "options": [
+      "Ephesus",
+      "Corinth",
+      "Philippi",
+      "Athens"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many years did Paul spend teaching in Ephesus, both in the synagogue and in the hall of Tyrannus?",
+    "source": "Acts 19:8-10, 20:31",
+    "options": [
+      "5 years",
+      "3 years",
+      "1 year",
+      "2 years"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the governor of Achaia who refused to judge the Jews' case against Paul in Corinth, saying it was a matter of words and names?",
+    "source": "Acts 18:12-15",
+    "options": [
+      "Felix",
+      "Gallio",
+      "Festus",
+      "Pilate"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which helper of Paul did Paul leave behind in Crete to put things in order and appoint elders in every town?",
+    "source": "Titus 1:5",
+    "options": [
+      "Silas",
+      "Timothy",
+      "Barnabas",
+      "Titus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the New Testament contains the verse: 'For God so loved the world, that he gave his only Son'?",
+    "source": "John 3:16",
+    "options": [
+      "Mark",
+      "John",
+      "Luke",
+      "Matthew"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was converted after an earthquake opened the prison doors while Paul and Silas were praying and singing?",
+    "source": "Acts 16:27-34",
+    "options": [
+      "Cornelius of Caesarea",
+      "Malchus the servant",
+      "Julius the centurion",
+      "The Philippian Jailer"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which gospel was written specifically to show Jesus as the fulfillment of Old Testament prophecies for a Jewish audience?",
+    "source": "Gospel Introductions",
+    "options": [
+      "John",
+      "Luke",
+      "Matthew",
+      "Mark"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which gospel was written primarily to a Gentile audience, emphasizing Jesus' compassion for the poor, women, and outcasts?",
+    "source": "Gospel Introductions",
+    "options": [
+      "Matthew",
+      "Mark",
+      "John",
+      "Luke"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which gospel begins with: 'In the beginning was the Word, and the Word was with God, and the Word was God'?",
+    "source": "John 1:1",
+    "options": [
+      "Matthew",
+      "Luke",
+      "Mark",
+      "John"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the cousin of Barnabas who wrote one of the four Gospels?",
+    "source": "Colossians 4:10, Gospel Introductions",
+    "options": [
+      "Mark",
+      "John",
+      "Matthew",
+      "Luke"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to the Gospels, which disciple was the brother of Simon Peter?",
+    "source": "Matthew 4:18",
+    "options": [
+      "Philip",
+      "John",
+      "James",
+      "Andrew"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which two disciples were known as the 'Sons of Thunder'?",
+    "source": "Mark 3:17",
+    "options": [
+      "Philip and Thomas",
+      "Simon and Jude",
+      "James and John",
+      "Peter and Andrew"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the father of James and John?",
+    "source": "Matthew 4:21",
+    "options": [
+      "Zebulun",
+      "Jonah",
+      "Zebedee",
+      "Alpheus"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which disciple was also known as Levi?",
+    "source": "Mark 2:14",
+    "options": [
+      "Matthew",
+      "Luke",
+      "John",
+      "Mark"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the disciple who was also called Nathanael?",
+    "source": "John 1:45, Matthew 10:3",
+    "options": [
+      "Thaddaeus",
+      "Philip",
+      "Thomas",
+      "Bartholomew"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which disciple was a member of a political group that advocated for the violent overthrow of Roman rule?",
+    "source": "Luke 6:15",
+    "options": [
+      "Simon the Zealot",
+      "Judas Iscariot",
+      "Simon Peter",
+      "Thomas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the father of Judas Iscariot?",
+    "source": "John 6:71",
+    "options": [
+      "Zebedee",
+      "Alpheus",
+      "Simon",
+      "Jonah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many chapters are in the Gospel of Matthew?",
+    "source": "Matthew 1-28",
+    "options": [
+      "24",
+      "21",
+      "28",
+      "16"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many chapters are in the Gospel of Mark?",
+    "source": "Mark 1-16",
+    "options": [
+      "28",
+      "16",
+      "21",
+      "24"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many chapters are in the Gospel of Luke?",
+    "source": "Luke 1-24",
+    "options": [
+      "28",
+      "16",
+      "21",
+      "24"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many chapters are in the Gospel of John?",
+    "source": "John 1-21",
+    "options": [
+      "24",
+      "21",
+      "16",
+      "28"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In which book of the Bible do we find the story of the Tower of Babel?",
+    "source": "Genesis 11",
+    "options": [
+      "Leviticus",
+      "Numbers",
+      "Exodus",
+      "Genesis"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "In which book of the Bible do we find the Ten Commandments listed for the first time?",
+    "source": "Exodus 20",
+    "options": [
+      "Deuteronomy",
+      "Exodus",
+      "Genesis",
+      "Leviticus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In which book of the Bible do we find the Ten Commandments repeated for the second time?",
+    "source": "Deuteronomy 5",
+    "options": [
+      "Exodus",
+      "Deuteronomy",
+      "Leviticus",
+      "Numbers"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament contains the story of Balaam and his talking donkey?",
+    "source": "Numbers 22",
+    "options": [
+      "Genesis",
+      "Numbers",
+      "Exodus",
+      "Deuteronomy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament details the laws of sacrifices, festivals, and holiness?",
+    "source": "Leviticus 1-27",
+    "options": [
+      "Numbers",
+      "Leviticus",
+      "Exodus",
+      "Deuteronomy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament is named after the census of the tribes of Israel?",
+    "source": "Numbers 1, 26",
+    "options": [
+      "Deuteronomy",
+      "Leviticus",
+      "Joshua",
+      "Numbers"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Old Testament contains the famous sermon of Moses reviewing the law before Israel enters Canaan?",
+    "source": "Deuteronomy 1-34",
+    "options": [
+      "Numbers",
+      "Deuteronomy",
+      "Exodus",
+      "Leviticus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament records the conquering of the Promised Land under Moses' successor?",
+    "source": "Joshua 1-24",
+    "options": [
+      "Joshua",
+      "Samuel",
+      "Judges",
+      "Ruth"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which book of the Old Testament describes the cycle of Israel's rebellion, oppression, and rescue by military leaders?",
+    "source": "Judges 1-21",
+    "options": [
+      "Kings",
+      "Judges",
+      "Ruth",
+      "Joshua"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament tells the story of a Moabite woman who remained loyal to her mother-in-law?",
+    "source": "Ruth 1-4",
+    "options": [
+      "Judith",
+      "Ruth",
+      "Song of Solomon",
+      "Esther"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the great-grandmother of King David?",
+    "source": "Ruth 4:21-22",
+    "options": [
+      "Hannah",
+      "Bathsheba",
+      "Naomi",
+      "Ruth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Old Testament details the transition of Israel from judges to its first kings?",
+    "source": "1 Samuel 1-31",
+    "options": [
+      "Kings",
+      "1 Samuel",
+      "Chronicles",
+      "Judges"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament details the reign of King David?",
+    "source": "2 Samuel 1-24",
+    "options": [
+      "Leviticus",
+      "2 Samuel",
+      "1 Kings",
+      "1 Samuel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament describes the building of the Temple and the split of the kingdom?",
+    "source": "1 Kings 1-22",
+    "options": [
+      "Exodus",
+      "1 Kings",
+      "2 Kings",
+      "Judges"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Old Testament describes the ministries of Elijah and Elisha and the fall of Samaria and Jerusalem?",
+    "source": "2 Kings 1-25",
+    "options": [
+      "Isaiah",
+      "1 Kings",
+      "2 Chronicles",
+      "2 Kings"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Old Testament begins with long genealogies from Adam to David?",
+    "source": "1 Chronicles 1-9",
+    "options": [
+      "Ezra",
+      "Nehemiah",
+      "1 Chronicles",
+      "2 Chronicles"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book of the Old Testament ends with the decree of Cyrus allowing the Jews to return?",
+    "source": "2 Chronicles 36:22-23",
+    "options": [
+      "1 Chronicles",
+      "Ezra",
+      "2 Chronicles",
+      "Nehemiah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book of the Old Testament details the rebuilding of the walls of Jerusalem under the king's cupbearer?",
+    "source": "Nehemiah 1-13",
+    "options": [
+      "Ezra",
+      "Haggai",
+      "Esther",
+      "Nehemiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Old Testament tells the story of a Jewish orphan who became Queen of Persia and saved her people?",
+    "source": "Esther 1-10",
+    "options": [
+      "Esther",
+      "Song of Solomon",
+      "Proverbs",
+      "Ruth"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "In which book of the Old Testament does the author debate the problem of suffering with three friends?",
+    "source": "Job 1-42",
+    "options": [
+      "Ecclesiastes",
+      "Proverbs",
+      "Job",
+      "Psalms"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the king of Persia who authorized Nehemiah to return and rebuild the walls of Jerusalem?",
+    "source": "Nehemiah 2:1",
+    "options": [
+      "Artaxerxes",
+      "Darius",
+      "Xerxes",
+      "Cyrus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the Ammonite official who mocked and opposed Nehemiah's efforts to rebuild the walls of Jerusalem, alongside Sanballat?",
+    "source": "Nehemiah 2:19, 4:3",
+    "options": [
+      "Tattenai",
+      "Tobiah",
+      "Haman",
+      "Geshem"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the governor of Samaria who opposed Nehemiah's rebuilding of the walls of Jerusalem?",
+    "source": "Nehemiah 2:19",
+    "options": [
+      "Sanballat",
+      "Geshem",
+      "Haman",
+      "Tobiah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which book of the Bible has the most chapters?",
+    "source": "Bible Structure",
+    "options": [
+      "Genesis",
+      "Isaiah",
+      "Jeremiah",
+      "Psalms"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many chapters (psalms) are in the Book of Psalms?",
+    "source": "Psalms 1-150",
+    "options": [
+      "119",
+      "200",
+      "100",
+      "150"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who is credited with writing the majority of the Psalms?",
+    "source": "Psalms Introductions",
+    "options": [
+      "Moses",
+      "Solomon",
+      "David",
+      "Asaph"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which group of musicians was appointed by David to lead the worship in the Tabernacle and wrote several Psalms?",
+    "source": "Psalms 42, 44-49 Introductions",
+    "options": [
+      "Pharisees",
+      "Sons of Aaron",
+      "Sons of Korah",
+      "Sons of Zadok"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Psalm begins with: 'God is our refuge and strength, an ever-present help in trouble'?",
+    "source": "Psalm 46:1",
+    "options": [
+      "Psalm 23",
+      "Psalm 91",
+      "Psalm 46",
+      "Psalm 121"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Psalm is a prayer of repentance written by David after his sin with Bathsheba?",
+    "source": "Psalm 51 Introduction",
+    "options": [
+      "Psalm 139",
+      "Psalm 23",
+      "Psalm 51",
+      "Psalm 32"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What is the primary theme of Psalm 119?",
+    "source": "Psalm 119",
+    "options": [
+      "The military victories of David",
+      "The temple worship",
+      "The creation of the world",
+      "Praise for the Word (Law) of God"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Psalm begins with: 'He who dwells in the shelter of the Most High will rest in the shadow of the Almighty'?",
+    "source": "Psalm 91:1",
+    "options": [
+      "Psalm 46",
+      "Psalm 91",
+      "Psalm 121",
+      "Psalm 23"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Psalm is known as the 'Traveler's Psalm', beginning with: 'I lift up my eyes to the hills—where does my help come from?'?",
+    "source": "Psalm 121:1",
+    "options": [
+      "Psalm 121",
+      "Psalm 46",
+      "Psalm 91",
+      "Psalm 23"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who wrote the majority of the Book of Proverbs?",
+    "source": "Proverbs 1:1",
+    "options": [
+      "Agur",
+      "Solomon",
+      "David",
+      "Lemuel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which chapter of Proverbs describes the 'virtuous wife' or woman of noble character?",
+    "source": "Proverbs 31",
+    "options": [
+      "Proverbs 3",
+      "Proverbs 1",
+      "Proverbs 31",
+      "Proverbs 10"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What does the author of Ecclesiastes call himself?",
+    "source": "Ecclesiastes 1:1",
+    "options": [
+      "The Visionary",
+      "The Prophet",
+      "The Preacher",
+      "The Wise Man"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book of the Old Testament is a collection of love poems between a bride and groom?",
+    "source": "Song of Solomon 1:1",
+    "options": [
+      "Book of Ruth",
+      "Ecclesiastes",
+      "Song of Solomon",
+      "Book of Proverbs"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which prophet is known as the 'weeping prophet' because of his sorrow over the fall of Jerusalem?",
+    "source": "Jeremiah Introductions",
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Ezekiel",
+      "Isaiah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the Bible contains the prophecy of the 'Suffering Servant' in chapter 53?",
+    "source": "Isaiah 53",
+    "options": [
+      "Daniel",
+      "Isaiah",
+      "Ezekiel",
+      "Jeremiah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which prophet was Ezekiel's contemporary who interpreted dreams in Babylon?",
+    "source": "Daniel 1-2, Ezekiel 14:14",
+    "options": [
+      "Daniel",
+      "Isaiah",
+      "Hosea",
+      "Jeremiah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet predicted that the Messiah would be born in Bethlehem?",
+    "source": "Micah 5:2",
+    "options": [
+      "Hosea",
+      "Malachi",
+      "Micah",
+      "Joel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet contains the famous verse: 'He has shown you, O man, what is good; and what does the Lord require of you but to do justly, to love mercy, and to walk humbly with your God'?",
+    "source": "Micah 6:8",
+    "options": [
+      "Micah",
+      "Amos",
+      "Joel",
+      "Hosea"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet is a dialogue between the prophet and God questioning why God allows violence and why he uses the Babylonians to punish Judah?",
+    "source": "Habakkuk 1-3",
+    "options": [
+      "Haggai",
+      "Habakkuk",
+      "Zephaniah",
+      "Zechariah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which minor prophet contains only one chapter and is a prophecy against the nation of Edom?",
+    "source": "Obadiah 1",
+    "options": [
+      "Nahum",
+      "Joel",
+      "Obadiah",
+      "Micah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is a prophecy against the city of Nineveh, describing its fall, written years after Jonah's preaching?",
+    "source": "Nahum 1-3",
+    "options": [
+      "Jonah",
+      "Habakkuk",
+      "Nahum",
+      "Zephaniah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet urged the returned exiles to rebuild the Temple, saying 'Is it a time for you yourselves to be living in your paneled houses, while this house remains a ruin?'",
+    "source": "Haggai 1:4",
+    "options": [
+      "Haggai",
+      "Zechariah",
+      "Malachi",
+      "Ezra"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet saw visions of a flying scroll, a woman in a basket, and four chariots?",
+    "source": "Zechariah 5-6",
+    "options": [
+      "Zechariah",
+      "Joel",
+      "Malachi",
+      "Haggai"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which book of the Old Testament is the last book, predicting the coming of Elijah before the great and dreadful day of the Lord?",
+    "source": "Malachi 4:5",
+    "options": [
+      "Joel",
+      "Haggai",
+      "Zechariah",
+      "Malachi"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many years of silence are there between the end of the Old Testament and the beginning of the New Testament?",
+    "source": "Intertestamental Period",
+    "options": [
+      "1000 years",
+      "70 years",
+      "100 years",
+      "400 years"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the ruler of Judea who ordered the slaughter of all baby boys in Bethlehem in an attempt to kill the newborn King?",
+    "source": "Matthew 2:16",
+    "options": [
+      "Herod the Great",
+      "Pontius Pilate",
+      "Herod Antipas",
+      "Herod Agrippa I"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the angel tell Joseph in a dream to do to escape Herod the Great's decree?",
+    "source": "Matthew 2:13",
+    "options": [
+      "Fight the soldiers sent by the local Roman ruler",
+      "Go to Nazareth and live with his extended family",
+      "Hide in a deep cave near the hills of Bethlehem",
+      "Take the child and his mother and flee to Egypt"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did Herod the Great discover where the Messiah was to be born?",
+    "source": "Matthew 2:4-6",
+    "options": [
+      "By receiving an official military message from the authorities in Rome",
+      "By asking the chief priests and scribes, who quoted Micah's prophecy",
+      "By following a bright star that shone constantly in the eastern sky",
+      "By interpreting a vivid dream that was sent to him in the night"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where was John the Baptist preaching when he called the Pharisees a 'brood of vipers'?",
+    "source": "Matthew 3:1-7",
+    "options": [
+      "The Wilderness of Judea",
+      "The temple courts",
+      "The city of Samaria",
+      "The shores of Galilee"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did John the Baptist say he baptized with, and what did he say the one coming after him would baptize with?",
+    "source": "Matthew 3:11",
+    "options": [
+      "With water / With oil and ointments",
+      "With Holy Spirit / With water only",
+      "With oil / With water from the river",
+      "With water / With Holy Spirit and fire"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What happened immediately after Jesus was baptized by John?",
+    "source": "Matthew 3:16-17",
+    "options": [
+      "A great earthquake occurred and shook the riverbanks of the Jordan River",
+      "The heavens opened, the Spirit descended, and a voice spoke from above",
+      "The river dried up completely allowing them to walk across on dry land",
+      "A brilliant light shone from the temple court and was seen by all"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did the Spirit lead Jesus immediately after his baptism?",
+    "source": "Matthew 4:1",
+    "options": [
+      "To Jerusalem to preach in the temple court",
+      "Into the wilderness to be tempted by the devil",
+      "To Galilee to call his first four disciples",
+      "To Nazareth to visit his mother and brothers"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the first temptation the devil presented to Jesus in the wilderness?",
+    "source": "Matthew 4:3",
+    "options": [
+      "To command stones to become bread",
+      "To bow down and worship the devil",
+      "To throw himself from the temple",
+      "To turn water into wine"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus use to answer each of the devil's temptations in the wilderness?",
+    "source": "Matthew 4:4-10",
+    "options": [
+      "His authority as Son of God",
+      "A prayer to the Father",
+      "A word of power",
+      "Scripture (quoting Deuteronomy)"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the name of the lake where Jesus called his first disciples?",
+    "source": "Matthew 4:18, Luke 5:1",
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Mediterranean",
+      "The Sea of Galilee"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus say he would make the disciples if they followed him?",
+    "source": "Matthew 4:19",
+    "options": [
+      "Rulers of nations",
+      "Fishers of men",
+      "Teachers of the law",
+      "Shepherds of sheep"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the father of Simon Peter and Andrew?",
+    "source": "John 1:42, 21:15",
+    "options": [
+      "Zebedee",
+      "John",
+      "Alpheus",
+      "Jonah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the name of the mountain sermon Jesus gave outlining the beatitudes?",
+    "source": "Matthew 5:1",
+    "options": [
+      "Mount Sinai Sermon",
+      "Mount of Olives Sermon",
+      "Sermon on the Mount",
+      "Sermon on the Plain"
+    ],
+    "answer": 2
+  }
+]

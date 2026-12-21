@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "Which prophet was called by God in the year King Uzziah died, seeing the Lord on a throne with seraphim?",
+    "source": "Isaiah 6:1-3",
+    "options": [
+      "Ezekiel",
+      "Jeremiah",
+      "Daniel",
+      "Isaiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was Daniel's Babylonian name given by the chief official?",
+    "source": "Daniel 1:7",
+    "options": [
+      "Shadrach",
+      "Meshach",
+      "Abednego",
+      "Belteshazzar"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the husband of Queen Esther?",
+    "source": "Esther 2:16-17",
+    "options": [
+      "Artaxerxes",
+      "Cyrus",
+      "Ahasuerus",
+      "Darius"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the mother of John the Baptist?",
+    "source": "Luke 1:13",
+    "options": [
+      "Mary",
+      "Martha",
+      "Elizabeth",
+      "Anna"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the angel who announced the births of John the Baptist and Jesus?",
+    "source": "Luke 1:19, 26",
+    "options": [
+      "Michael",
+      "Gabriel",
+      "Raphael",
+      "Uriel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the tetrarch of Galilee who had John the Baptist beheaded?",
+    "source": "Luke 3:1, Matthew 14:1-10",
+    "options": [
+      "Pontius Pilate",
+      "Herod Antipas",
+      "Herod the Great",
+      "Herod Agrippa I"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why was John the Baptist beheaded?",
+    "source": "Matthew 14:3-4",
+    "options": [
+      "Because he repeatedly refused to pay the Roman taxes to the tetrarch",
+      "Because he led a large armed rebellion against the local government",
+      "Because he condemned Herod Antipas for marrying his brother's wife Herodias",
+      "Because he publicly claimed to be the promised Messiah and King of the Jews"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who danced before Herod Antipas and requested the head of John the Baptist on a platter?",
+    "source": "Matthew 14:6-8",
+    "options": [
+      "Drusilla, wife of Felix",
+      "Jezebel, queen of Israel",
+      "The daughter of Herodias",
+      "Bernice, sister of Agrippa"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the Pharisee who came to Jesus by night to ask about being born again?",
+    "source": "John 3:1-2",
+    "options": [
+      "Joseph of Arimathea",
+      "Gamaliel",
+      "Saul",
+      "Nicodemus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus tell Nicodemus a person must do to see the kingdom of God?",
+    "source": "John 3:3-5",
+    "options": [
+      "Be baptized by John in the river",
+      "Sell all of their earthly goods",
+      "Be born again of water and Spirit",
+      "Keep all the laws given by Moses"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Where did Jesus meet the Samaritan woman and ask her for a drink of water?",
+    "source": "John 4:5-7",
+    "options": [
+      "The River Jordan",
+      "The Sea of Galilee",
+      "The Pool of Bethesda",
+      "Jacob's Well"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus offer to give the Samaritan woman?",
+    "source": "John 4:10",
+    "options": [
+      "Healing oil",
+      "Eternal bread",
+      "Heavenly wine",
+      "Living water"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did the Samaritan woman know Jesus was a prophet?",
+    "source": "John 4:16-19",
+    "options": [
+      "He spoke to her in a ancient foreign language that she had never heard",
+      "He miraculously turned her stone water jar into a vessel of fine wine",
+      "He showed her a glorious vision of angels ascending and descending",
+      "He told her everything she had ever done, including her past husbands"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the name of the pool in Jerusalem where Jesus healed a man who had been invalid for 38 years?",
+    "source": "John 5:2-9",
+    "options": [
+      "Jordan",
+      "Siloam",
+      "Gihon",
+      "Bethesda"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why were the Jewish leaders angry when Jesus healed the invalid man at the pool of Bethesda?",
+    "source": "John 5:10-16",
+    "options": [
+      "Because he demanded a large sum of money for performing the miracle",
+      "Because the invalid man was a Gentile and was not allowed in the pool",
+      "Because he healed him on the Sabbath and told him to carry his mat",
+      "Because he did not use the consecrated oil prescribed by the law"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the pool where Jesus sent a blind man to wash after putting clay on his eyes?",
+    "source": "John 9:7",
+    "options": [
+      "Bethesda",
+      "Siloam",
+      "Jordan",
+      "Gihon"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many baskets of leftovers did the disciples collect after Jesus fed the four thousand?",
+    "source": "Matthew 15:37",
+    "options": [
+      "Twelve baskets",
+      "Three baskets",
+      "Five baskets",
+      "Seven baskets"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus do when his disciples were in a boat struggling against a storm on the Sea of Galilee?",
+    "source": "Matthew 14:24-27",
+    "options": [
+      "He slept peacefully in the stern of the boat on a cushion",
+      "He sent a powerful angel of the Lord to deliver them safely",
+      "He walked on the water to them and calmed the blowing wind",
+      "He stood on the shore and shouted instructions to the crew"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which disciple walked on the water toward Jesus but began to sink when he saw the wind?",
+    "source": "Matthew 14:28-31",
+    "options": [
+      "John",
+      "Andrew",
+      "Peter",
+      "Thomas"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the sister of Lazarus who sat at Jesus' feet listening to him, while her sister worked?",
+    "source": "Luke 10:38-42",
+    "options": [
+      "Elizabeth",
+      "Mary Magdalene",
+      "Mary",
+      "Martha"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the sister of Lazarus who complained to Jesus that her sister was not helping with the serving?",
+    "source": "Luke 10:40",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Martha",
+      "Salome"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus shout when he raised Lazarus from the dead?",
+    "source": "John 11:43",
+    "options": [
+      "Talitha koum!",
+      "Ephphatha!",
+      "Arise and walk!",
+      "Lazarus, come out!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the high priest who said it was better for one man to die for the people than for the nation to perish?",
+    "source": "John 11:49-50",
+    "options": [
+      "Annas",
+      "Eli",
+      "Zechariah",
+      "Caiaphas"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which woman anointed Jesus' feet with expensive perfume and wiped them with her hair in Bethany?",
+    "source": "John 12:3",
+    "options": [
+      "Martha of Bethany",
+      "Mary Magdalene",
+      "Mary of Bethany",
+      "The Samaritan woman"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which disciple objected to the anointing of Jesus with expensive perfume, saying it should have been sold to help the poor?",
+    "source": "John 12:4-5",
+    "options": [
+      "Simon Peter",
+      "Judas Iscariot",
+      "Apostle John",
+      "Apostle Thomas"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What animal did Jesus ride into Jerusalem on Palm Sunday?",
+    "source": "Matthew 21:2-7",
+    "options": [
+      "A chariot",
+      "A white horse",
+      "A camel",
+      "A donkey's colt"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the crowds spread on the road as Jesus entered Jerusalem?",
+    "source": "Matthew 21:8",
+    "options": [
+      "Red woven carpets and linens",
+      "Fresh flowers and olive leaves",
+      "Their cloaks and palm branches",
+      "Bundles of dry straw and hay"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus do when he entered the Temple in Jerusalem during his final week?",
+    "source": "Matthew 21:12",
+    "options": [
+      "He healed the high priest and spoke with the Roman centurion in the court",
+      "He offered a bull sacrifice to consecrate the temple for the feast day",
+      "He taught the chief priests and elders about the coming kingdom of God",
+      "He drove out the money changers and animal sellers, overturning their tables"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Jewish sect did not believe in the resurrection of the dead?",
+    "source": "Matthew 22:23",
+    "options": [
+      "Pharisees",
+      "Essenes",
+      "Zealots",
+      "Sadducees"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Jewish sect was known for strict adherence to the oral law and traditions?",
+    "source": "Matthew 23",
+    "options": [
+      "Pharisees",
+      "Herodians",
+      "Essenes",
+      "Sadducees"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What sign did Judas use to identify Jesus to the soldiers in the Garden of Gethsemane?",
+    "source": "Matthew 26:48-49",
+    "options": [
+      "Pointing his finger",
+      "Handing him a branch",
+      "A kiss",
+      "A handshake"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which disciple drew a sword and cut off the ear of Malchus, the high priest's servant?",
+    "source": "John 18:10",
+    "options": [
+      "Apostle James",
+      "Simon Peter",
+      "Judas Iscariot",
+      "Apostle John"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Jesus heal the servant's ear that had been cut off by Peter?",
+    "source": "Luke 22:51",
+    "options": [
+      "He touched the ear and healed it immediately",
+      "He put clay on the wound and told him to wash",
+      "He spoke a word of power that restored the ear",
+      "He did not heal the ear and rebuked the servant"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of the prisoner the crowd chose to release instead of Jesus?",
+    "source": "Matthew 27:15-21",
+    "options": [
+      "Simon",
+      "Barabbas",
+      "Elymas",
+      "Barnabas"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What crown did the Roman soldiers place on Jesus' head to mock him?",
+    "source": "Matthew 27:29",
+    "options": [
+      "A golden diadem",
+      "A crown of laurel leaves",
+      "A crown of thorns",
+      "A crown of olive branches"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the sign above Jesus' cross say, and in what languages was it written?",
+    "source": "John 19:19-20",
+    "options": [
+      "Jesus of Nazareth, King of the Jews (Aramaic, Latin, and Greek)",
+      "Jesus of Nazareth, King of Israel (Aramaic, Latin, and Greek)",
+      "Jesus of Nazareth, Savior of the World (Aramaic, Latin, and Greek)",
+      "Jesus of Nazareth, the Son of God (Aramaic, Latin, and Greek)"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who asked Pilate for the body of Jesus so he could bury it in his own tomb?",
+    "source": "Matthew 27:57-58",
+    "options": [
+      "John the Beloved",
+      "Nicodemus the ruler",
+      "Simon Peter the Apostle",
+      "Joseph of Arimathea"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who helped Joseph of Arimathea wrap the body of Jesus with spices for burial?",
+    "source": "John 19:39-40",
+    "options": [
+      "John",
+      "Simon Peter",
+      "Mary Magdalene",
+      "Nicodemus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the chief priests do to secure the tomb of Jesus?",
+    "source": "Matthew 27:62-66",
+    "options": [
+      "They sealed the stone and placed a guard of soldiers",
+      "They built a temporary stone wall around the entrance",
+      "They locked the tomb's outer gate using heavy chains",
+      "They hid the entrance of the tomb using local brush"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who rolled back the stone from the entrance of Jesus' tomb on Easter morning?",
+    "source": "Matthew 28:2",
+    "options": [
+      "An angel of the Lord",
+      "A rushing wind",
+      "The Roman guards",
+      "The disciples"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What happened to the Roman guards when the angel rolled back the stone?",
+    "source": "Matthew 28:4",
+    "options": [
+      "They fought the angel but were instantly blinded",
+      "They fell asleep and slept through the resurrection",
+      "They shook with fear and became like dead men",
+      "They ran away in panic to report to the chief priests"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "On the road to which village did the risen Jesus walk and talk with two disciples who did not recognize him at first?",
+    "source": "Luke 24:13-16",
+    "options": [
+      "Damascus",
+      "Jericho",
+      "Bethlehem",
+      "Emmaus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "When did the two disciples on the road to Emmaus finally recognize Jesus?",
+    "source": "Luke 24:30-31",
+    "options": [
+      "When he took bread, gave thanks, broke it, and gave it to them",
+      "When he explained the scriptures about the Christ along the road",
+      "When he called them both by their names and blessed their journey",
+      "When he showed them his pierced hands and side at the dinner table"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of one of the two disciples on the road to Emmaus?",
+    "source": "Luke 24:18",
+    "options": [
+      "Silas",
+      "Stephen",
+      "Philip",
+      "Cleopas"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus eat in the presence of his disciples after his resurrection to prove he was not a ghost?",
+    "source": "Luke 24:42-43",
+    "options": [
+      "A portion of wild honey",
+      "A piece of broiled fish",
+      "Some barley bread and wine",
+      "A sweet pressed fig cake"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Jesus' ascension to heaven take place?",
+    "source": "Acts 1:12, Luke 24:50",
+    "options": [
+      "The Temple Mount in Jerusalem",
+      "Mount Sinai in the desert land",
+      "The Mount of Olives near Bethany",
+      "Mount Hermon in the far north"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many people were gathered in the upper room praying when the Holy Spirit descended on Pentecost?",
+    "source": "Acts 1:15",
+    "options": [
+      "3000",
+      "About 120",
+      "500",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the mockers say about the disciples when they spoke in tongues on Pentecost?",
+    "source": "Acts 2:13",
+    "options": [
+      "They have had too much wine",
+      "They are mad",
+      "They are prophets",
+      "They are speaking blasphemy"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of the gate of the Temple where Peter and John healed a lame beggar?",
+    "source": "Acts 3:2",
+    "options": [
+      "East Gate",
+      "Golden Gate",
+      "Sheep Gate",
+      "Beautiful Gate"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why were Ananias and Sapphira struck dead?",
+    "source": "Acts 5:1-10",
+    "options": [
+      "They lied to the Holy Spirit by keeping back part of the money from their land sale",
+      "They refused to worship God and publicly blasphemed the name of the Lord Jesus",
+      "They stole from the poor box and refused to share their possessions in common",
+      "They betrayed the apostles to the Roman guards in exchange for thirty silver coins"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the respected Pharisee and teacher of the law who advised the Sanhedrin to leave the apostles alone?",
+    "source": "Acts 5:34-39",
+    "options": [
+      "Nicodemus",
+      "Gamaliel",
+      "Caiaphas",
+      "Saul"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why did the apostles choose seven men to be deacons in the early church?",
+    "source": "Acts 6:1-4",
+    "options": [
+      "To oversee the distribution of food to widows so the apostles could focus on prayer and preaching",
+      "To collect tithes and donations from the wealthy believers to fund new missionary journeys",
+      "To write down the teachings of the apostles and preserve them for the future generations",
+      "To lead the worship services and administer the Lord's Supper in the various house churches"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Stephen see in heaven just before he was stoned to death?",
+    "source": "Acts 7:55",
+    "options": [
+      "The glory of God, and Jesus standing at the right hand of God",
+      "A glorious vision of a chariot of fire pulling Elijah up",
+      "The angel Gabriel holding a golden bowl of incense before God",
+      "The gates of the New Jerusalem descending from the heavens"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who stood by, approving of the stoning of Stephen, and held the coats of those who killed him?",
+    "source": "Acts 7:58, 8:1",
+    "options": [
+      "Gamaliel",
+      "Saul (Paul)",
+      "Barnabas",
+      "Pilate"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Philip explain to the Ethiopian eunuch, using a passage from Isaiah?",
+    "source": "Acts 8:35",
+    "options": [
+      "The building of the temple",
+      "The law of circumcision",
+      "The good news about Jesus",
+      "The history of Israel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How was Saul let out of Damascus to escape the Jewish plot to kill him?",
+    "source": "Acts 9:25",
+    "options": [
+      "In a basket lowered through an opening in the city wall",
+      "Dressed as a Roman soldier patrolling the gates at night",
+      "Through a secret underground tunnel leading to the desert",
+      "Guided by Ananias along a dark path hidden from the guards"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the woman in Joppa, also known as Dorcas, whom Peter raised from the dead?",
+    "source": "Acts 9:36-40",
+    "options": [
+      "Phoebe",
+      "Tabitha",
+      "Lydia",
+      "Priscilla"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was Tabitha (Dorcas) known for in her community?",
+    "source": "Acts 9:36, 39",
+    "options": [
+      "She was a wealthy business woman selling purple linens to the royal court",
+      "She was a prophetess who predicted a great famine throughout the empire",
+      "She was always doing good and helping the poor, making robes and clothing",
+      "She was a prominent teacher of the scriptures to young children in Joppa"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What vision did the Roman centurion Cornelius see that led him to send for Peter?",
+    "source": "Acts 10:3-4",
+    "options": [
+      "A bright star in the eastern sky guiding him to a house in Joppa where the apostle was",
+      "An angel of God telling him his prayers and gifts had come up as a memorial before God",
+      "A large sheet lowered from the heavens filled with all kinds of clean and unclean beasts",
+      "A burning bush on a mountain that was not consumed but spoke a message of salvation"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What vision did Peter see on the roof in Joppa that showed him Gentiles were no longer to be considered unclean?",
+    "source": "Acts 10:11-12",
+    "options": [
+      "A great ladder reaching to heaven with angels ascending and descending before him",
+      "An angel of the Lord holding a drawn sword and directing him to go to Caesarea",
+      "A voice speaking from a thick cloud warning him to keep the commands of the law",
+      "A large sheet lowered from heaven containing all kinds of clean and unclean animals"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What happened when Peter preached the gospel to Cornelius and his household?",
+    "source": "Acts 10:44",
+    "options": [
+      "The Holy Spirit fell on all who heard the word, just as on Pentecost",
+      "They were all struck dumb and could not speak for three full days",
+      "Cornelius was instantly healed of his leprosy and fell at Peter's feet",
+      "The room shook violently and tongues of fire appeared on their heads"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How did Peter escape from prison when Herod Agrippa I locked him up?",
+    "source": "Acts 12:7-10",
+    "options": [
+      "The guards fell asleep after drinking wine brought by a servant of the church",
+      "Silas helped him break out of the prison by bribing the Roman gatekeepers",
+      "An angel woke him, his chains fell off, and the iron gate opened by itself",
+      "A sudden and powerful earthquake shook the foundations and broke the walls"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened to King Herod Agrippa I when he accepted the praise of the people who called him a god?",
+    "source": "Acts 12:23",
+    "options": [
+      "He fell into a deep pool and drowned in the sea",
+      "He was struck with blindness and cast from the throne",
+      "He was struck down by an angel and eaten by worms",
+      "He lost his royal kingdom and was exiled to Rome"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the sorcerer and false prophet on Cyprus whom Paul blinded for trying to turn the proconsul from the faith?",
+    "source": "Acts 13:6-11",
+    "options": [
+      "Elymas",
+      "Hymenaeus",
+      "Philetus",
+      "Simon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why did Paul and Barnabas separate before their second missionary journey?",
+    "source": "Acts 15:37-39",
+    "options": [
+      "Over which cities to visit and who would lead the meetings in each place",
+      "Because Barnabas wanted to return to Cyprus and stay there with his family",
+      "Over whether to take John Mark with them, since he had left them on the first journey",
+      "Over a major theological dispute about the circumcision of Gentile converts"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who did Paul choose to travel with him on his second missionary journey after separating from Barnabas?",
+    "source": "Acts 15:40",
+    "options": [
+      "John Mark",
+      "Silas",
+      "Luke",
+      "Timothy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Paul meet Timothy and invite him to join his missionary team?",
+    "source": "Acts 16:1-3",
+    "options": [
+      "Iconium",
+      "Lystra",
+      "Derbe",
+      "Antioch"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What vision led Paul to cross over into Europe (Macedonia) during his second journey?",
+    "source": "Acts 16:9",
+    "options": [
+      "A voice speaking from a thick cloud instructing him to travel west",
+      "A sheet lowered from heaven filled with all kinds of clean beasts",
+      "A man of Macedonia begging him, 'Come over to Macedonia and help us'",
+      "An angel of the Lord appearing in a dream with a message of hope"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the wealthy businesswoman, a dealer in purple cloth, who became the first convert in Philippi?",
+    "source": "Acts 16:14",
+    "options": [
+      "Lydia",
+      "Damaris",
+      "Priscilla",
+      "Phoebe"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why were Paul and Silas thrown into prison in Philippi?",
+    "source": "Acts 16:16-24",
+    "options": [
+      "Because they were accused of starting a massive riot in the city marketplace",
+      "Because they cast out a spirit of divination from a slave girl, ruining her owners' business",
+      "Because they refused to pay the temple tax and spoke against the local authorities",
+      "Because they preached that Jesus was a king, which was seen as treason against Caesar"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What were Paul and Silas doing at midnight in the Philippian prison when an earthquake shook the foundations?",
+    "source": "Acts 16:25-26",
+    "options": [
+      "Praying and singing hymns to God",
+      "Talking to the other prisoners",
+      "Sleeping",
+      "Planning an escape"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the jailer ask Paul and Silas after the earthquake opened the doors?",
+    "source": "Acts 16:30",
+    "options": [
+      "How did you escape the chains?",
+      "Sirs, what must I do to be saved?",
+      "Are you Roman citizens by birth?",
+      "Who is the leader of your sect?"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which group of people in Acts were described as being of 'more noble character than those in Thessalonica' because they examined the Scriptures daily to see if what Paul said was true?",
+    "source": "Acts 17:11",
+    "options": [
+      "Corinthians",
+      "Ephesians",
+      "Bereans",
+      "Athenians"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Where in Athens did Paul deliver his famous sermon about the 'Unknown God'?",
+    "source": "Acts 17:19-22",
+    "options": [
+      "The Roman Forum square",
+      "The Temple of Athena",
+      "The Areopagus (Mars' Hill)",
+      "The ancient Agora market"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the goddess whose temple was in Ephesus, leading to a great riot against Paul's preaching?",
+    "source": "Acts 19:24-28",
+    "options": [
+      "Hera",
+      "Athena",
+      "Aphrodite",
+      "Artemis"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the Jewish exorcists, the seven sons of Sceva, try to do, resulting in the demon-possessed man overpowering them?",
+    "source": "Acts 19:13-16",
+    "options": [
+      "Build a stone altar to the Unknown God in the marketplace",
+      "Cast out spirits in the name of the Jesus whom Paul preaches",
+      "Steal the valuable treasury from the temple of Artemis",
+      "Arrest Paul and bring him before the Roman city authorities"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the prophet Agabus do to show Paul what would happen to him in Jerusalem?",
+    "source": "Acts 21:10-11",
+    "options": [
+      "He tied his own hands and feet with Paul's belt",
+      "He broke a large wooden jar in front of the elders",
+      "He wore sackcloth and put cold ashes on his head",
+      "He drew a sharp sword and struck a stone altar"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How did Paul assert his rights when the Roman commander in Jerusalem ordered him to be flogged?",
+    "source": "Acts 22:25-28",
+    "options": [
+      "By demanding to see Caesar immediately in Rome",
+      "By appealing to the High Priest of the Sanhedrin",
+      "By revealing he was a Roman citizen by birth",
+      "By showing his credentials as a Pharisee scholar"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "To which Roman governor in Caesarea did the commander send Paul to protect him from a Jewish plot?",
+    "source": "Acts 23:23-24",
+    "options": [
+      "Pilate",
+      "Festus",
+      "Felix",
+      "Gallio"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who succeeded Felix as governor and heard Paul's appeal to Caesar?",
+    "source": "Acts 24:27 - 25:12",
+    "options": [
+      "Felix",
+      "Agrippa",
+      "Gallio",
+      "Festus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Jewish king, along with his sister Bernice, heard Paul defend his ministry in Caesarea?",
+    "source": "Acts 25:13-23",
+    "options": [
+      "Herod Agrippa II",
+      "Herod the Great",
+      "Herod Antipas",
+      "Herod Agrippa I"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What happened to Paul on the island of Malta that made the islanders think he was a god?",
+    "source": "Acts 28:3-6",
+    "options": [
+      "He survived the violent shipwreck completely alone",
+      "A viper bit his hand, but he suffered no ill effects",
+      "He healed the governor's father of a deadly fever",
+      "He walked on the stormy waters of the Malta shore"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Paul live during his first two years of house arrest in Rome?",
+    "source": "Acts 28:30-31",
+    "options": [
+      "In a dark underground dungeon chained to two Roman soldiers",
+      "Working daily in the salt mines under heavy guard of the empire",
+      "In Caesar's palace as a high-ranking political prisoner of state",
+      "In his own rented house, welcoming all and preaching with boldness"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Romans 3:23, what is the universal state of humanity?",
+    "source": "Romans 3:23",
+    "options": [
+      "All have sinned and fall short of the glory of God",
+      "All are condemned to eternal separation from the Lord",
+      "All are born naturally good and have no need of law",
+      "Some are righteous by keeping the commands of Moses"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Romans 5:8, how did God demonstrate his love for us?",
+    "source": "Romans 5:8",
+    "options": [
+      "By making us rulers of the earth and giving us life",
+      "By giving us the law through Moses at Mount Sinai",
+      "By sending Manna from heaven in the vast wilderness",
+      "While we were still sinners, Christ died for us"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which chapter of 1 Corinthians is famous for its description of love?",
+    "source": "1 Corinthians 13",
+    "options": [
+      "Chapter 15",
+      "Chapter 11",
+      "Chapter 12",
+      "Chapter 13"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What major theological event does Paul defend in 1 Corinthians 15, calling it the foundation of the Christian faith?",
+    "source": "1 Corinthians 15:12-19",
+    "options": [
+      "The practice of the Lord's Supper",
+      "The resurrection of Christ and believers",
+      "The necessity of water baptism",
+      "The performance of circumcision"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which letter of Paul is known for its joy and encouragement despite being written from prison?",
+    "source": "Philippians 1:12-14, 4:4",
+    "options": [
+      "Philemon",
+      "Philippians",
+      "Galatians",
+      "Colossians"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the minister of the church in Colossae who visited Paul in prison?",
+    "source": "Colossians 1:7, 4:12",
+    "options": [
+      "Philemon",
+      "Timothy",
+      "Onesimus",
+      "Epaphras"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 2 Timothy 3:16, what is the source and purpose of all Scripture?",
+    "source": "2 Timothy 3:16",
+    "options": [
+      "It is written by wise men of old to provide moral guidance to the community",
+      "It is breathed out by God and profitable for teaching, reproof, and training",
+      "It is a historical record of the early church and the journeys of apostles",
+      "It is a set of laws given by angels to guide the temple worship services"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the New Testament was written to a young pastor on the island of Crete?",
+    "source": "Titus 1:5",
+    "options": [
+      "Hebrews",
+      "Titus",
+      "Philemon",
+      "Timothy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the runaway slave whom Paul sent back to his master Philemon as a brother in Christ?",
+    "source": "Philemon 10-12",
+    "options": [
+      "Epaphras",
+      "Philetus",
+      "Tychicus",
+      "Onesimus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the New Testament compares Jesus to the Old Testament system of priests and sacrifices, showing him to be superior?",
+    "source": "Hebrews 8-10",
+    "options": [
+      "Revelation",
+      "Galatians",
+      "Hebrews",
+      "Romans"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who is the great high priest after the order of Melchizedek described in Hebrews?",
+    "source": "Hebrews 5:5-6, 6:20",
+    "options": [
+      "Aaron",
+      "Samuel",
+      "Melchizedek",
+      "Jesus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What common title is often given to the chapter containing the list of faithful Old Testament characters found in Hebrews 11?",
+    "source": "Hebrews 11",
+    "options": [
+      "The Hall of Faith (or heroes of faith)",
+      "The list of the genealogies of Jesus",
+      "The record of the kings of Judah",
+      "The history of the Jewish high priests"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to James 1:19, what should every person be quick to do, slow to do, and slow to become?",
+    "source": "James 1:19",
+    "options": [
+      "Quick to hear, slow to speak, slow to anger",
+      "Quick to give, slow to take, slow to judge",
+      "Quick to pray, slow to boast, slow to sin",
+      "Quick to love, slow to hate, slow to judge"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to 1 Peter 5:8, how is the devil described as he prowls around?",
+    "source": "1 Peter 5:8",
+    "options": [
+      "An angel of light disguised to deceive all people",
+      "A wolf in sheep's clothing seeking to harm the flock",
+      "A roaring lion, looking for someone to devour",
+      "A clever serpent waiting to bite the heels of travelers"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to 2 Peter 3:8, what is the Lord's perspective on time?",
+    "source": "2 Paper 3:8",
+    "options": [
+      "The Creator exists outside of human time and does not count the passing days",
+      "With the Lord a day is like a thousand years, and a thousand years are like a day",
+      "Time is an illusion created for mortal men and has no meaning in the heavens",
+      "Time is running out quickly and the end of all things is drawing very near"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to 1 John 1:9, what does God promise to do if we confess our sins?",
+    "source": "1 John 1:9",
+    "options": [
+      "Remind us of our past faults and demand repentance",
+      "Require us to confess them before the church elders",
+      "Make us pay a severe penalty to receive his favor",
+      "Forgive our sins and cleanse us from all unrighteousness"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which short epistle was written to warn against false teachers and ends with a famous doxology starting with 'To him who is able to keep you from falling'?",
+    "source": "Jude 24",
+    "options": [
+      "Jude",
+      "3 John",
+      "Philemon",
+      "Titus"
+    ],
+    "answer": 0
+  }
+]

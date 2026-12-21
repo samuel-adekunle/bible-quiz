@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "Which king of Judah was known for sending Levites and priests throughout the land with the Book of the Law to teach the people?",
+    "source": "2 Chronicles 17:7-9",
+    "options": [
+      "Jehoshaphat",
+      "Asa",
+      "Josiah",
+      "Hezekiah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which king of Judah made a marriage alliance with Ahab, marrying his son Jehoram to Ahab's daughter Athaliah?",
+    "source": "2 Chronicles 18:1, 21:6",
+    "options": [
+      "Josiah",
+      "Asa",
+      "Jehoshaphat",
+      "Hezekiah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the prophet who predicted the defeat of Ahab and Jehoshaphat at Ramoth-gilead, saying he saw Israel scattered like sheep without a shepherd?",
+    "source": "2 Chronicles 18:12-16",
+    "options": [
+      "Elisha",
+      "Micaiah",
+      "Elijah",
+      "Nathan"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Ahab do to the prophet Micaiah for prophesying his defeat?",
+    "source": "2 Chronicles 18:25-26",
+    "options": [
+      "He ignored his warnings and banished him to the land of Moab",
+      "He had him stoned to death outside the gates of Samaria",
+      "He ordered him to be put in prison and fed on bread and water until his return",
+      "He sent him to the king of Damascus to be kept in chains"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which prophet wrote a letter to King Jehoram of Judah predicting he would die of a painful disease of the bowels because of his wickedness?",
+    "source": "2 Chronicles 21:12-15",
+    "options": [
+      "Elisha",
+      "Isaiah",
+      "Elijah",
+      "Micah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the captain of the Babylonian bodyguard who supervised the destruction of Jerusalem?",
+    "source": "2 Kings 25:8",
+    "options": [
+      "Belshazzar",
+      "Ashpenaz",
+      "Nebuchadnezzar",
+      "Nebuzaradan"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the governor appointed by Nebuchadnezzar over the remaining people of Judah, who was later assassinated?",
+    "source": "2 Kings 25:22",
+    "options": [
+      "Ishmael",
+      "Johanan",
+      "Gedaliah",
+      "Baruch"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the son of Nethaniah who assassinated the governor Gedaliah?",
+    "source": "2 Kings 25:25",
+    "options": [
+      "Gedaliah",
+      "Ishmael",
+      "Baruch",
+      "Johanan"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was Jeremiah's scribe and assistant who wrote down his prophecies?",
+    "source": "Jeremiah 36:4",
+    "options": [
+      "Nehemiah",
+      "Seraiah",
+      "Baruch",
+      "Ezra"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the priest of Bethel who tried to stop the prophet Amos from preaching against King Jeroboam II?",
+    "source": "Amos 7:10",
+    "options": [
+      "Amaziah the king",
+      "Hilkiah",
+      "Amaziah",
+      "Jehoiada"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet saw a basket of summer fruit, representing the end that had come upon Israel?",
+    "source": "Amos 8:1-2",
+    "options": [
+      "Amos",
+      "Micah",
+      "Joel",
+      "Hosea"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet spoke of a famine of hearing the words of the Lord?",
+    "source": "Amos 8:11",
+    "options": [
+      "Amos",
+      "Joel",
+      "Malachi",
+      "Hosea"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet represents Nineveh's fall as a pool of water whose waters are draining away?",
+    "source": "Nahum 2:8",
+    "options": [
+      "Nahum",
+      "Habakkuk",
+      "Zephaniah",
+      "Jonah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet predicted that God would pour out his Spirit on all flesh, which Peter quoted on Pentecost?",
+    "source": "Joel 2:28",
+    "options": [
+      "Joel",
+      "Amos",
+      "Hosea",
+      "Micah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet contains the verse: 'The righteous shall live by his faith'?",
+    "source": "Habakkuk 2:4",
+    "options": [
+      "Habakkuk",
+      "Zechariah",
+      "Haggai",
+      "Zephaniah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet urged the people to reconstruct the Temple, saying 'Consider your ways!'?",
+    "source": "Haggai 1:5-7",
+    "options": [
+      "Haggai",
+      "Zechariah",
+      "Joel",
+      "Malachi"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet predicted that the Messiah would enter Jerusalem riding on a donkey?",
+    "source": "Zechariah 9:9",
+    "options": [
+      "Haggai",
+      "Zechariah",
+      "Malachi",
+      "Micah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Zechariah say would happen to the shepherd of God, and what would happen to the sheep?",
+    "source": "Zechariah 13:7",
+    "options": [
+      "The sheep will protect the shepherd and guide him safely",
+      "The shepherd will feed the sheep and lead them by water",
+      "Strike the shepherd, and the sheep will be scattered",
+      "Follow the shepherd, and the sheep will find green fields"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet contains the prophecy of the Messiah being betrayed for thirty pieces of silver?",
+    "source": "Zechariah 11:12-13",
+    "options": [
+      "Haggai",
+      "Micah",
+      "Malachi",
+      "Zechariah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the father of the prophet Zechariah?",
+    "source": "Zechariah 1:1",
+    "options": [
+      "Berechiah",
+      "Hilkiah",
+      "Zechariah",
+      "Iddo"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the king of Persia when Haggai and Zechariah prophesied to the returned exiles?",
+    "source": "Ezra 5:1, Haggai 1:1",
+    "options": [
+      "Darius the Great",
+      "Cyrus the Great",
+      "Artaxerxes the Great",
+      "Xerxes the Great"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the governor of Jerusalem who returned with Jeshua the high priest to rebuild the Temple?",
+    "source": "Ezra 3:2",
+    "options": [
+      "Zerubbabel",
+      "Nehemiah",
+      "Ezra",
+      "Mordecai"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which prophet saw a vision of a golden lampstand and two olive trees representing the two anointed ones?",
+    "source": "Zechariah 4:1-3",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Haggai",
+      "Zechariah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the dimensions of the flying scroll seen by Zechariah?",
+    "source": "Zechariah 5:2",
+    "options": [
+      "Thirty cubits long and fifteen cubits wide",
+      "Twenty cubits long and ten cubits wide",
+      "Forty cubits long and twenty cubits wide",
+      "Ten cubits long and five cubits wide"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of the basket in which the woman sat in Zechariah's vision?",
+    "source": "Zechariah 5:5-8",
+    "options": [
+      "An ephah basket",
+      "A wooden chest",
+      "A golden bowl",
+      "A papyrus basket"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What is the first book of the Minor Prophets in the Old Testament?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Amos",
+      "Obadiah",
+      "Hosea",
+      "Joel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the shortest book in the Old Testament, containing only 21 verses?",
+    "source": "Obadiah 1",
+    "options": [
+      "Haggai",
+      "Jonah",
+      "Obadiah",
+      "Nahum"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the father of the prophet Jonah?",
+    "source": "Jonah 1:1",
+    "options": [
+      "Iddo",
+      "Amittai",
+      "Berechiah",
+      "Hilkiah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which king of Nineveh repented at Jonah's preaching?",
+    "source": "Jonah 3:6",
+    "options": [
+      "Not named in the Bible (referred to as the King of Nineveh)",
+      "Sennacherib the emperor who ruled over Assyria and Babylon",
+      "Shalmaneser who reigned in the days of the northern kingdom",
+      "Sargon the king who conquered Samaria and carried Israel away"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the silversmith in Ephesus who started a riot against Paul?",
+    "source": "Acts 19:24",
+    "options": [
+      "Gallio",
+      "Demetrius",
+      "Sosthenes",
+      "Alexander"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was put forward by the Jews during the riot in Ephesus to make a defense but was shouted down by the mob?",
+    "source": "Acts 19:33-34",
+    "options": [
+      "Gaius",
+      "Alexander",
+      "Demetrius",
+      "Sosthenes"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which two companions of Paul were dragged into the theater during the riot in Ephesus?",
+    "source": "Acts 19:29",
+    "options": [
+      "Barnabas and Silas",
+      "Silas and Timothy",
+      "Gaius and Aristarchus",
+      "Luke and Titus"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did Paul heal Eutychus after he was picked up dead?",
+    "source": "Acts 20:9-10",
+    "options": [
+      "He spoke a word of power from the upper window and commanded him to rise up",
+      "He fell on him, embraced him, and said, 'Do not be alarmed, for his life is in him'",
+      "He anointed him with olive oil and called upon the name of the Lord Jesus",
+      "He prayed over him with laying on of hands and wept aloud in the room"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How long did Paul and his companions stay on the island of Malta?",
+    "source": "Acts 28:11",
+    "options": [
+      "One month",
+      "Three months",
+      "Two years",
+      "Seven days"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the islanders of Malta put on board Paul's ship when they departed?",
+    "source": "Acts 28:10",
+    "options": [
+      "Magic scrolls and books of their native gods",
+      "Everything they needed for their journey",
+      "Chains and bonds to hand them over to Rome",
+      "Gold and silver as a gift from the governor"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which city was Paul's destination when he traveled along the Appian Way under guard?",
+    "source": "Acts 28:14-16",
+    "options": [
+      "Rome",
+      "Antioch",
+      "Ephesus",
+      "Jerusalem"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Where did the local Jewish leaders in Rome meet Paul to hear about his faith?",
+    "source": "Acts 28:17, 23",
+    "options": [
+      "In the Colosseum before the public assembly",
+      "At his lodging (or rented house)",
+      "In the Roman forum before the magistrates",
+      "In the synagogue of the city of Rome"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which prophet did Paul quote to the Jewish leaders in Rome who refused to believe, about hearing but not understanding?",
+    "source": "Acts 28:25-27",
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Isaiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Paul continue to do during his house arrest in Rome?",
+    "source": "Acts 28:31",
+    "options": [
+      "Write his Gospel of salvation and send letters to all the churches in Galatia and Ephesus",
+      "Plan his escape from the city with the assistance of the believers who came to visit him",
+      "Appeal to the Roman governor and the emperor to declare his innocence and release him",
+      "Preach the kingdom of God and teach about the Lord Jesus Christ with all boldness and without hindrance"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Romans 1:16, what is Paul not ashamed of, because it is the power of God for salvation?",
+    "source": "Romans 1:16",
+    "options": [
+      "The Gospel of Christ",
+      "The law of Moses",
+      "His weak speech",
+      "His chains"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Romans 8:31, what is the ultimate encouragement for believers?",
+    "source": "Romans 8:31",
+    "options": [
+      "No one will suffer in the present age",
+      "All will be saved without any judgment",
+      "We are the rulers of the whole earth",
+      "If God is for us, who can be against us?"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Romans 8:38-39, what is unable to separate us from the love of God in Christ Jesus?",
+    "source": "Romans 8:38-39",
+    "options": [
+      "Anything in all creation (neither death nor life, angels nor rulers, things present nor things to come, etc.)",
+      "The Roman government and all its soldiers, governors, and laws that persecute the early church",
+      "The devil and all the spiritual forces of evil in the heavenly places that wage war on saints",
+      "Our past sins and transgressions that we committed before we knew the grace of our Lord Jesus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Romans 10:9, what must a person do to be saved?",
+    "source": "Romans 10:9",
+    "options": [
+      "Confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead",
+      "Be baptized in water by an apostle and join the assembly of the saints in the city of Jerusalem",
+      "Offer a sacrifice of unblemished animals in the temple and pay all the required tithes to priests",
+      "Keep all the commandments of Moses and follow the traditions of the elders without any fail"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Romans 10:17, how does faith come?",
+    "source": "Romans 10:17",
+    "options": [
+      "Faith is a gift from birth given to the chosen children of Abraham",
+      "Faith comes through dreams and visions of the angels of the Lord",
+      "Faith comes by sight and performing mighty miracles before the crowd",
+      "Faith comes from hearing, and hearing through the word of Christ"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Romans 13:8, what is the only debt we should owe to one another?",
+    "source": "Romans 13:8",
+    "options": [
+      "The debt to love one another",
+      "The debt of gold and silver",
+      "The debt of honor and respect",
+      "The debt of submission and fear"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "In 1 Corinthians 1:12, what divisions were forming in the church, with people saying they followed different leaders?",
+    "source": "1 Corinthians 1:12",
+    "options": [
+      "I follow Jesus / I follow John the Baptist / I follow Moses / I follow Elijah",
+      "I follow Moses / I follow Elijah / I follow David / I follow Samuel",
+      "I follow Peter / I follow Barnabas / I follow James / I follow Jude",
+      "I follow Paul / I follow Apollos / I follow Cephas / I follow Christ"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What does Paul call the message of the cross to those who are perishing, and to those who are being saved?",
+    "source": "1 Corinthians 1:18",
+    "options": [
+      "A heavy law to those who are perishing, but a free grace to those who are being saved",
+      "Folly to those who are perishing, but the power of God to those who are being saved",
+      "A hidden secret to those who are perishing, but a shining light to those who are saved",
+      "A human wisdom to those who are perishing, but a spiritual folly to those who are saved"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "In 1 Corinthians 3:6, what roles did Paul and Apollos have in the faith of the Corinthians?",
+    "source": "1 Corinthians 3:6",
+    "options": [
+      "Paul built, Apollos decorated, but God blessed",
+      "Paul worked, Apollos rested, but God rewarded",
+      "Paul taught, Apollos baptized, but Jesus saved",
+      "Paul planted, Apollos watered, but God gave the growth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 1 Corinthians 6:19, what is the believer's body described as?",
+    "source": "1 Corinthians 6:19",
+    "options": [
+      "A temporary tent of wood and animal skins",
+      "A temple of the Holy Spirit",
+      "A physical house of gold and precious stones",
+      "A fragile vessel of clay for common use"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to 2 Corinthians 5:17, what is anyone who is in Christ?",
+    "source": "2 Corinthians 5:17",
+    "options": [
+      "A clean vessel prepared for every good work in the house",
+      "A new creation; the old has passed away; behold, the new has come",
+      "A child of Abraham who walks in the steps of his faith",
+      "An heir of the promise according to the eternal covenant"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to 2 Corinthians 5:21, what did God do to Christ for our sake?",
+    "source": "2 Corinthians 5:21",
+    "options": [
+      "He made him the king of the earth to rule over all the nations with a rod of iron",
+      "He punished him for his own sins and transgressions according to the law of Moses",
+      "He made him to be sin who knew no sin, so that in him we might become the righteousness of God",
+      "He took him to heaven immediately in a cloud of glory to escape the suffering"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "In 2 Corinthians 12:7, what did Paul have to keep him from becoming conceited because of the surpassing greatness of the revelations?",
+    "source": "2 Corinthians 12:7",
+    "options": [
+      "A thorn in the flesh, a messenger of Satan to harass him",
+      "A heavy chain around his neck while in the prison of Rome",
+      "A decree of exile from the synagogue by the high priests",
+      "A severe sickness of the eyes that made him weak in speech"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many times did Paul plead with the Lord to take away his thorn in the flesh?",
+    "source": "2 Corinthians 12:8",
+    "options": [
+      "One time",
+      "Twelve times",
+      "Seven times",
+      "Three times"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What are the fruits of the Spirit listed in Galatians 5:22-23?",
+    "source": "Galatians 5:22-23",
+    "options": [
+      "Joy, peace, mercy, justice, truth, holiness, purity, humility, grace",
+      "Faith, hope, love, self-control, patience, understanding, strength, peace",
+      "Love, faith, hope, wisdom, knowledge, prophecy, miracles, tongues, healing",
+      "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Galatians 6:7, what is the universal law of sowing and reaping?",
+    "source": "Galatians 6:7",
+    "options": [
+      "Do not fear: the harvest is plenty and the laborers are few in the field",
+      "Do not complain: you will reap what others sow and inherit their labor",
+      "Do not worry: you will always reap double what you planted in the ground",
+      "Do not be deceived: God is not mocked, for whatever one sows, that will he also reap."
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Ephesians 2:10, what are believers described as in relation to God's workmanship?",
+    "source": "Ephesians 2:10",
+    "options": [
+      "We are his workmanship, created in Christ Jesus for good works",
+      "We are his children, created to rule over the earth and the sky",
+      "We are his sheep, created to follow the shepherd and offer wool",
+      "We are his servants, created to build the temple of the Lord"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Ephesians 4:5, what are the three 'ones' Paul lists regarding faith?",
+    "source": "Ephesians 4:5",
+    "options": [
+      "One Lord, one faith, one baptism",
+      "One God, one Savior, one Spirit",
+      "One church, one law, one hope",
+      "One cross, one crown, one grace"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Ephesians 6:12, who is our real struggle against?",
+    "source": "Ephesians 6:12",
+    "options": [
+      "Not against flesh and blood, but against the rulers, authorities, and cosmic powers of darkness",
+      "Against our neighbors and the people who persecute us for preaching the name of Jesus Christ",
+      "Against the Roman Empire and the emperors who command us to worship the statues of their gods",
+      "Against the high priests and the Pharisees who seek to put us in prison for our testimony"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which piece of armor in Ephesians 6 is the shield, and what does it extinguish?",
+    "source": "Ephesians 6:16",
+    "options": [
+      "The shield of peace, to calm the storms of life and guard our hearts",
+      "The shield of salvation, to protect the chest from the arrows of the enemy",
+      "The shield of faith, to extinguish all the flaming darts of the evil one",
+      "The shield of truth, to block all the swords of those who speak lies"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which piece of armor in Ephesians 6 is the helmet?",
+    "source": "Ephesians 6:17",
+    "options": [
+      "The helmet of truth",
+      "The helmet of peace",
+      "The helmet of salvation",
+      "The helmet of faith"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which piece of armor in Ephesians 6 is the breastplate?",
+    "source": "Ephesians 6:14",
+    "options": [
+      "The breastplate of righteousness",
+      "The breastplate of truth",
+      "The breastplate of faith",
+      "The breastplate of salvation"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which piece of armor in Ephesians 6 is the belt?",
+    "source": "Ephesians 6:14",
+    "options": [
+      "The belt of peace",
+      "The belt of truth",
+      "The belt of righteousness",
+      "The belt of faith"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which piece of armor in Ephesians 6 covers the feet?",
+    "source": "Ephesians 6:15",
+    "options": [
+      "The shoes of truth and righteousness",
+      "The sandals of faith and salvation",
+      "The boots of righteousness and strength",
+      "The readiness given by the gospel of peace"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is the only offensive weapon mentioned in the armor of God in Ephesians 6?",
+    "source": "Ephesians 6:17",
+    "options": [
+      "The shield of righteousness to block the enemy",
+      "The sword of the Spirit, which is the word of God",
+      "The spear of faith to pierce the host of darkness",
+      "The bow of truth to shoot the words of the Lord"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to Philippians 1:21, what was Paul's philosophy of life and death?",
+    "source": "Philippians 1:21",
+    "options": [
+      "For to me to live is to work, and to die is to rest",
+      "For to me to live is Christ, and to die is gain.",
+      "For to me to live is grace, and to die is glory",
+      "For to me to live is good, and to die is bad"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to Philippians 2:10-11, what will happen at the name of Jesus?",
+    "source": "Philippians 2:10-11",
+    "options": [
+      "Every knee should bow and every tongue confess that Jesus Christ is Lord",
+      "All enemies will flee away and hide in the caves of the earth in fear",
+      "The angels will blow the golden trumpets and gather the chosen ones",
+      "The temple of Jerusalem will be rebuilt in glory for all nations"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Philippians 4:6, what should we do instead of being anxious?",
+    "source": "Philippians 4:6",
+    "options": [
+      "Consult the elders of the church and ask them to pray for your needs in the assembly",
+      "Work harder to earn your bread and do not dwell on the troubles of the coming days",
+      "Sleep in peace and rest your weary body without worrying about the tomorrow",
+      "In everything by prayer and supplication with thanksgiving let your requests be made known to God"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Philippians 4:7, what will guard our hearts and minds in Christ Jesus?",
+    "source": "Philippians 4:7",
+    "options": [
+      "The angels of the Lord who encamp around those who fear him",
+      "The shield of faith that blocks all the darts of the evil",
+      "The wisdom of the elders who guide the assembly in truth",
+      "The peace of God, which surpasses all understanding"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Philippians 4:8, what things should we think about?",
+    "source": "Philippians 4:8",
+    "options": [
+      "The prophecies of old and the warnings that were written in the books of prophets",
+      "The laws of Moses and all the commandments that were given to our fathers on Sinai",
+      "Whatever is true, honorable, just, pure, lovely, commendable, excellent, and worthy of praise",
+      "Our successes and wealth that we have gathered through our hard work in the world"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to Colossians 1:15, who is Jesus in relation to the invisible God?",
+    "source": "Colossians 1:15",
+    "options": [
+      "He is a messenger sent to warn the nations of the coming judgment",
+      "He is the first prophet who spoke the words of the Father in truth",
+      "He is the image of the invisible God, the firstborn of all creation",
+      "He is a son of David who will sit on the physical throne in Zion"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to Colossians 3:23, how should we do our work?",
+    "source": "Colossians 3:23",
+    "options": [
+      "Work quietly, to avoid trouble",
+      "Work hard, to be praised by the elders",
+      "Work quickly, to earn gold",
+      "Work heartily, as for the Lord and not for men"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 1 Thessalonians 4:16-17, how will the Lord descend from heaven at the second coming?",
+    "source": "1 Thessalonians 4:16",
+    "options": [
+      "With a cry of command, with the voice of an archangel, and with the sound of the trumpet of God",
+      "Guided by a bright star that will lead all the nations of the earth to his presence",
+      "Quietly in the night like a thief so that no one in the world will know he has come",
+      "In a cloud of glory with Moses and Elijah standing on the mount in the sight of all"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to 1 Thessalonians 4:16-17, who will rise first at the second coming?",
+    "source": "1 Thessalonians 4:16",
+    "options": [
+      "The dead in Christ will rise first",
+      "The apostles who preached the gospel",
+      "The Old Testament prophets of old",
+      "The living believers in the church"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to 1 Thessalonians 5:16-18, what are the three short instructions for daily living?",
+    "source": "1 Thessalonians 5:16-18",
+    "options": [
+      "Love one another, obey the elders of the church, and keep the Sabbath holy always",
+      "Work hard in the fields, avoid all kinds of sin, and give your tithes to the temple",
+      "Read the scriptures daily, fast twice a week in secret, and offer your sacrifices",
+      "Rejoice always, pray without ceasing, give thanks in all circumstances"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 1 Timothy 2:5, how many mediators are there between God and men?",
+    "source": "1 Timothy 2:5",
+    "options": [
+      "Two mediators (Moses and Jesus)",
+      "Three mediators (the Father, Son, and Spirit)",
+      "One mediator, the man Christ Jesus",
+      "Many mediators (the saints and angels)"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to 1 Timothy 3, what are the qualifications for a bishop (overseer)?",
+    "source": "1 Timothy 3:1-7",
+    "options": [
+      "He must be a chosen apostle who has performed mighty miracles in public, traveled to many foreign lands, and is advanced in years and wisdom",
+      "He must be a wealthy leader of the city, wise in the customs of the nations, and have a high degree of respect and authority among the elders",
+      "He must be above reproach, the husband of one wife, sober-minded, self-controlled, respectable, hospitable, able to teach, not a drunkard",
+      "He must be unmarried, fast three times a week in the sanctuary, and live a life of complete isolation from the business of the world"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to 2 Timothy 1:7, what spirit did God give us?",
+    "source": "2 Timothy 1:7",
+    "options": [
+      "A spirit of peace and joy in the Holy Spirit for all the nations",
+      "A spirit of wisdom and understanding in the knowledge of the law",
+      "A spirit not of fear but of power and love and self-control",
+      "A spirit of prophecy and tongues to speak the deep things of God"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to 2 Timothy 2:15, what should a worker do to present himself approved to God?",
+    "source": "2 Timothy 2:15",
+    "options": [
+      "Speak in tongues in the public assembly and interpret the secret prophecies of the Spirit for the benefit of the elders of the church",
+      "Travel as a missionary to the far lands of the gentiles and build new congregations of believers in the name of the Lord Jesus Christ",
+      "Offer sacrifices and burnt offerings daily at the altar and keep all the washings and ceremonial laws of the tabernacle of Moses",
+      "Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, rightly handling the word of truth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 2 Timothy 4:2, what did Paul charge Timothy to do in season and out of season?",
+    "source": "2 Timothy 4:2",
+    "options": [
+      "Preach the word; be ready in season and out of season; reprove, rebuke, and exhort",
+      "Baptize the new converts, build churches in every city, and collect the weekly tithes",
+      "Avoid the false teachers of the law, study the scriptures daily, and fast in secret",
+      "Write letters to the churches, offer spiritual sacrifices of praise, and pray always"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Titus 3:5, how did God save us?",
+    "source": "Titus 3:5",
+    "options": [
+      "By our water baptism in the Jordan River, our membership in the local assembly, and our regular participation in the breaking of bread",
+      "By our strict obedience to all the laws of Moses, the traditions of the elders, and the ceremonial cleansings performed in the temple",
+      "By our faith and good works that we performed in the sight of all the people, showing our righteousness before the congregation",
+      "Not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Hebrews 1:1-2, how did God speak to our fathers in the past, and how has he spoken to us in these last days?",
+    "source": "Hebrews 1:1-2",
+    "options": [
+      "By the prophets in the past, and by his Son in these last days",
+      "By dreams and visions in the past, and by the church today",
+      "By the angels in the past, and by the scriptures today",
+      "By the law of Moses in the past, and by the grace of God today"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Hebrews 4:12, how is the word of God described?",
+    "source": "Hebrews 4:12",
+    "options": [
+      "Living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit",
+      "A book of laws to guide our footsteps, a path of peace for our souls, and a shield of faith for the battle",
+      "A sweet honey that brings joy to the mouth, a guiding light in the dark, and a heavy hammer that breaks stone",
+      "A voice of thunder that shakes the mountains, a pillar of fire in the night, and a cloud of glory on the tent"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Hebrews 9:27, what is appointed for man once, and what comes after?",
+    "source": "Hebrews 9:27",
+    "options": [
+      "To suffer once in this mortal body, and after that comes eternal rest",
+      "To be born once of flesh and blood, and after that comes spiritual life",
+      "It is appointed for man to die once, and after that comes judgment",
+      "To sin once against the commandments, and after that comes the free grace"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to Hebrews 12:29, how is our God described?",
+    "source": "Hebrews 12:29",
+    "options": [
+      "A shield of gold",
+      "A loving father",
+      "A gentle shepherd",
+      "A consuming fire"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Hebrews 13:8, how is Jesus Christ described in relation to time?",
+    "source": "Hebrews 13:8",
+    "options": [
+      "Jesus Christ changes with the seasons and the ages of the world",
+      "Jesus Christ is the same yesterday and today and forever",
+      "Jesus Christ was only a prophet in the past for the Jews",
+      "Jesus Christ is only a king in the future who will return"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to James 1:2-3, how should we react when we meet trials of various kinds?",
+    "source": "James 1:2-3",
+    "options": [
+      "Count it all joy, knowing that the testing of your faith produces steadfastness",
+      "Be sorrowful and weep in sackcloth and ashes before the altar of the temple",
+      "Ask why God is punishing you and search for the hidden sins in your heart",
+      "Flee from the trials and seek a quiet place where there is no persecution"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to James 4:14, how is our life described in relation to its duration?",
+    "source": "James 4:14",
+    "options": [
+      "A mist (or vapor) that appears for a little time and then vanishes",
+      "A flower that blooms in the morning and fades away under the hot sun",
+      "A river that flows swiftly to the sea and never returns to its source",
+      "A shadow that stretches across the field and goes away when night comes"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to 1 Peter 2:9, what are believers described as in relation to their royal identity?",
+    "source": "1 Peter 2:9",
+    "options": [
+      "A holy temple for the Spirit, a clean vessel for the master, a sacrifice",
+      "The sheep of his pasture, the heirs of the earth, the servants of the temple",
+      "The kings of the earth, the sons of Abraham, the keepers of the law of Moses",
+      "A chosen race, a royal priesthood, a holy nation, a people for his own possession"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 1 Peter 5:7, what should we do with our anxieties?",
+    "source": "1 Peter 5:7",
+    "options": [
+      "Cast all your anxieties on him, because he cares for you",
+      "Keep them in your heart and pray for strength to endure the trial",
+      "Share them with the elders of the assembly to obtain their counsel",
+      "Write them in a book of prayers to offer them up before the altar"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to 1 John 1:8, what happens if we say we have no sin?",
+    "source": "1 John 1:8",
+    "options": [
+      "We are praised by the elders of the congregation for our holiness",
+      "We are perfect in the eyes of all the people and have no fault",
+      "We deceive ourselves, and the truth is not in us",
+      "We are clean from any past iniquities and stand without blame"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to 1 John 4:19, why do we love?",
+    "source": "1 John 4:19",
+    "options": [
+      "We love to earn eternal life",
+      "We love because the law commands it",
+      "We love because he first loved us",
+      "We love to be praised by others"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Joel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Hosea",
+      "Obadiah",
+      "Amos",
+      "Jonah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Amos?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Hosea",
+      "Obadiah",
+      "Joel",
+      "Jonah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Obadiah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Micah",
+      "Joel",
+      "Jonah",
+      "Amos"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Jonah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Amos",
+      "Micah",
+      "Obadiah",
+      "Nahum"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Micah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Obadiah",
+      "Habakkuk",
+      "Jonah",
+      "Nahum"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Nahum?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Micah",
+      "Jonah",
+      "Zephaniah",
+      "Habakkuk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Habakkuk?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Zephaniah",
+      "Micah",
+      "Nahum",
+      "Haggai"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Zephaniah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Zechariah",
+      "Habakkuk",
+      "Haggai",
+      "Nahum"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which minor prophet is the book of the Bible that precedes the Book of Haggai?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Habakkuk",
+      "Zechariah",
+      "Zephaniah",
+      "Malachi"
+    ],
+    "answer": 2
+  }
+]

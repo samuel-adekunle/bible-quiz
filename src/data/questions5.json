@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What was the name of the disciple in Damascus who baptized Saul after his conversion?",
+    "source": "Acts 9:10-18",
+    "options": [
+      "Barnabas",
+      "Timothy",
+      "Ananias",
+      "Silas"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which companion did Paul travel with on his first missionary journey?",
+    "source": "Acts 13:2-4",
+    "options": [
+      "Barnabas",
+      "Timothy",
+      "Luke",
+      "Silas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the young helper whom Paul wrote two letters to, advising him not to let anyone look down on his youth?",
+    "source": "1 Timothy 4:12",
+    "options": [
+      "Titus",
+      "Philemon",
+      "Timothy",
+      "Silas"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What is the final book of the New Testament?",
+    "source": "New Testament Canon",
+    "options": [
+      "Jude",
+      "Revelation",
+      "Hebrews",
+      "3 John"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who is the author of the Book of Revelation?",
+    "source": "Revelation 1:1-4",
+    "options": [
+      "John",
+      "Paul",
+      "Peter",
+      "Luke"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the first human created by God?",
+    "source": "Genesis 2:7",
+    "options": [
+      "Eve",
+      "Abel",
+      "Adam",
+      "Cain"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the first woman created by God?",
+    "source": "Genesis 2:22",
+    "options": [
+      "Rachel",
+      "Rebekah",
+      "Eve",
+      "Sarah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did God use to make the first woman, Eve?",
+    "source": "Genesis 2:21-22",
+    "options": [
+      "Dust of the ground",
+      "A river stone",
+      "A branch from the Tree of Life",
+      "One of Adam's ribs"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which creature tempted Eve in the Garden of Eden?",
+    "source": "Genesis 3:1-4",
+    "options": [
+      "A lion",
+      "The serpent",
+      "A goat",
+      "A raven"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was Cain's occupation?",
+    "source": "Genesis 4:2",
+    "options": [
+      "A maker of tents",
+      "A tiller of the ground",
+      "A keeper of sheep",
+      "A worker of wood"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was Abel's occupation?",
+    "source": "Genesis 4:2",
+    "options": [
+      "A catcher of fish",
+      "A tiller of soil",
+      "A builder of cities",
+      "A keeper of sheep"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why did Cain kill his brother Abel?",
+    "source": "Genesis 4:3-5",
+    "options": [
+      "Because they argued over who would inherit their father's fields",
+      "Because he believed that Abel had secretly stolen from his flock",
+      "Because he was jealous that Abel was favored by their mother Eve",
+      "Because God looked with favor on Abel's offering but not on Cain's"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was Cain's punishment for killing Abel?",
+    "source": "Genesis 4:11-12",
+    "options": [
+      "He was sentenced to labor as a slave for all his days",
+      "He was struck with a severe illness and cast out alone",
+      "He was blinded so he could never farm the fields again",
+      "He was cursed to be a restless wanderer on the earth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many of each kind of clean animal did God command Noah to take on the ark?",
+    "source": "Genesis 7:2",
+    "options": [
+      "One pair",
+      "Twelve pairs",
+      "Two pairs",
+      "Seven pairs"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many of each kind of unclean animal did God command Noah to take on the ark?",
+    "source": "Genesis 7:2",
+    "options": [
+      "Ten pairs",
+      "One pair",
+      "Seven pairs",
+      "Two pairs"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How long did it rain during the great flood?",
+    "source": "Genesis 7:12",
+    "options": [
+      "Twelve days and twelve nights",
+      "Seven days and seven nights",
+      "One hundred and fifty days",
+      "Forty days and forty nights"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What bird did Noah send out first to see if the waters had receded?",
+    "source": "Genesis 8:7",
+    "options": [
+      "An eagle",
+      "A dove",
+      "A sparrow",
+      "A raven"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What bird did Noah send out next, which returned with an olive leaf?",
+    "source": "Genesis 8:8-11",
+    "options": [
+      "A raven",
+      "A dove",
+      "A swallow",
+      "A pigeon"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the people of the earth try to build to reach heaven, leading God to confuse their languages?",
+    "source": "Genesis 11:1-9",
+    "options": [
+      "The Tower of Babel",
+      "The Pyramids of Giza",
+      "The Walls of Babylon",
+      "The Temple of Solomon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the wife of Abraham?",
+    "source": "Genesis 11:29",
+    "options": [
+      "Leah",
+      "Sarah",
+      "Rachel",
+      "Rebekah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was Sarah's Egyptian maidservant who bore Abraham's first son?",
+    "source": "Genesis 16:1",
+    "options": [
+      "Hagar",
+      "Zilpah",
+      "Bilhah",
+      "Keturah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of Sarah's son, born when she was ninety years old?",
+    "source": "Genesis 21:1-3",
+    "options": [
+      "Ishmael",
+      "Esau",
+      "Jacob",
+      "Isaac"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What does the name Isaac mean?",
+    "source": "Genesis 21:6",
+    "options": [
+      "Father of nations",
+      "God hears",
+      "Laughter",
+      "He who wrestles"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which two cities did God destroy because of their great wickedness?",
+    "source": "Genesis 19:24-25",
+    "options": [
+      "Jericho and Ai",
+      "Damascus and Tyre",
+      "Nineveh and Babylon",
+      "Sodom and Gomorrah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was Lot's uncle?",
+    "source": "Genesis 12:5",
+    "options": [
+      "Terah",
+      "Isaac",
+      "Nahor",
+      "Abraham"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did Abraham send his servant to find a wife for Isaac?",
+    "source": "Genesis 24:2-4",
+    "options": [
+      "The southern land of Egypt",
+      "His homeland of Mesopotamia",
+      "The wealthy city of Sodom",
+      "The desert region of Sinai"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Rebekah do that showed Abraham's servant she was the chosen wife for Isaac?",
+    "source": "Genesis 24:15-20",
+    "options": [
+      "She prepared a meal of fresh bread and roasted meat",
+      "She bowed down before him and welcomed him to her home",
+      "She presented a golden ring and bracelets as a greeting",
+      "She offered to draw water for him and all his camels"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who were the twin sons of Isaac and Rebekah?",
+    "source": "Genesis 25:24-26",
+    "options": [
+      "Cain and Abel",
+      "Pharez and Zarah",
+      "Esau and Jacob",
+      "Ephraim and Manasseh"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which twin was born first, described as red and hairy?",
+    "source": "Genesis 25:25",
+    "options": [
+      "Benjamin",
+      "Esau",
+      "Joseph",
+      "Jacob"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Jacob do to trick his blind father Isaac into giving him Esau's blessing?",
+    "source": "Genesis 27:15-16",
+    "options": [
+      "He disguised his voice and wore Esau's heavy leather hunting armor",
+      "He wore Esau's clothes and covered his hands and neck with goat skins",
+      "He produced a document proving Esau had sold him the birthright",
+      "He wore a mask made of goat hair and spoke with a very deep voice"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Jacob see in his dream at Bethel?",
+    "source": "Genesis 28:12",
+    "options": [
+      "A ladder reaching to heaven with angels ascending and descending",
+      "Seven fat cows by the river being devoured by seven thin cows",
+      "The sun, the moon, and eleven stars bowing down before him",
+      "A burning bush on a mountain that was not being consumed"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which of Laban's daughters did Jacob want to marry first?",
+    "source": "Genesis 29:18",
+    "options": [
+      "Rachel",
+      "Zilpah",
+      "Bilhah",
+      "Leah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which daughter did Laban trick Jacob into marrying first?",
+    "source": "Genesis 29:23-25",
+    "options": [
+      "Rachel",
+      "Zilpah",
+      "Bilhah",
+      "Leah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why did Laban trick Jacob into marrying Leah?",
+    "source": "Genesis 29:26",
+    "options": [
+      "Because Leah was the elder daughter and possessed a larger inheritance",
+      "Because it was not the custom to marry the younger before the firstborn",
+      "Because Rachel had fallen seriously ill right before the wedding day",
+      "Because Leah was a much more skilled worker and wanted to remain home"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who were the two maids given to Jacob as wives?",
+    "source": "Genesis 30:3-9",
+    "options": [
+      "Martha and Mary",
+      "Bilhah and Zilpah",
+      "Hagar and Keturah",
+      "Orpah and Ruth"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many sons did Jacob have in total?",
+    "source": "Genesis 35:22",
+    "options": [
+      "12",
+      "7",
+      "3",
+      "10"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of Jacob's only daughter mentioned in Genesis?",
+    "source": "Genesis 30:21",
+    "options": [
+      "Dinah",
+      "Deborah",
+      "Tamar",
+      "Miriam"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jacob give to Joseph that made his brothers jealous?",
+    "source": "Genesis 37:3",
+    "options": [
+      "A ring of pure gold",
+      "A cup of solid silver",
+      "A flock of fine sheep",
+      "A robe of many colors"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Joseph's brothers do with him after throwing him in a pit?",
+    "source": "Genesis 37:28",
+    "options": [
+      "Sold him to Midianite merchants for twenty pieces of silver",
+      "Sent him away to live with their relatives in the land of Haran",
+      "Pushed him deeper down a well so he could not climb out himself",
+      "Left him alone in the wilderness to die of hunger and thirst"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who bought Joseph in Egypt?",
+    "source": "Genesis 37:36",
+    "options": [
+      "Pharaoh, the ruler of Egypt",
+      "The chief baker of the court",
+      "A wealthy merchant from Midian",
+      "Potiphar, an officer of Pharaoh"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why was Joseph thrown into prison in Egypt?",
+    "source": "Genesis 39:19-20",
+    "options": [
+      "He was accused of plotting a rebellion against the Pharaoh",
+      "Potiphar's wife falsely accused him of attempting to rape her",
+      "He was caught stealing gold and silver from Potiphar's house",
+      "He was found helping an Egyptian prisoner escape from the guard"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Joseph predict for Egypt by interpreting Pharaoh's dreams?",
+    "source": "Genesis 41:29-30",
+    "options": [
+      "Seven years of devastating floods followed by a long period of disease",
+      "A sudden war with the Assyrian Empire that would ruin the country",
+      "Seven years of great abundance followed by seven years of severe famine",
+      "A massive invasion of locusts that would destroy all local agriculture"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of Joseph's two sons born in Egypt?",
+    "source": "Genesis 41:50-52",
+    "options": [
+      "Manasseh and Ephraim",
+      "Hophni and Phinehas",
+      "Nadab and Abihu",
+      "Pharez and Zarah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Joseph hide in Benjamin's sack to test his brothers when they came to buy grain?",
+    "source": "Genesis 44:1-2",
+    "options": [
+      "A message of peace",
+      "A bag of wheat",
+      "A golden coin",
+      "His silver cup"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did baby Moses' mother hide him when Pharaoh ordered all Hebrew baby boys to be killed?",
+    "source": "Exodus 2:3",
+    "options": [
+      "In a basket among the reeds of the Nile River",
+      "In a hidden cave in the distant land of Midian",
+      "In the innermost sanctuary of a temple in Goshen",
+      "Under the wooden floorboards of her family house"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who found baby Moses in the Nile River?",
+    "source": "Exodus 2:5",
+    "options": [
+      "A Hebrew mid-wife",
+      "Pharaoh's daughter",
+      "A servant of Potiphar",
+      "Moses' sister Miriam"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who did Pharaoh's daughter hire to nurse baby Moses?",
+    "source": "Exodus 2:7-9",
+    "options": [
+      "A woman from Midian",
+      "Miriam, Moses' sister",
+      "Moses' own mother",
+      "An Egyptian princess"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Why did Moses flee Egypt?",
+    "source": "Exodus 2:11-15",
+    "options": [
+      "Because he was accused of plotting a rebellion against the throne",
+      "Because Pharaoh discovered he was helping the Hebrews to escape",
+      "Because he killed an Egyptian who was beating a Hebrew worker",
+      "Because he chose to live as a humble shepherd in the wilderness"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did God speak to Moses through in the desert of Midian?",
+    "source": "Exodus 3:2",
+    "options": [
+      "A voice speaking from a thick cloud",
+      "A rushing wind that shook the earth",
+      "A burning bush that was not consumed",
+      "An angel standing on a mountain peak"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did God tell Moses to do because he was standing on holy ground?",
+    "source": "Exodus 3:5",
+    "options": [
+      "Take off his sandals",
+      "Bow down his face",
+      "Build a stone altar",
+      "Wash his hands clean"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who did God appoint to help Moses speak to Pharaoh?",
+    "source": "Exodus 4:14-16",
+    "options": [
+      "Joshua",
+      "His wife Zipporah",
+      "His brother Aaron",
+      "His father-in-law Jethro"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Aaron's rod do to the rods of Pharaoh's magicians after they also turned into snakes?",
+    "source": "Exodus 7:12",
+    "options": [
+      "It turned into a dragon",
+      "It swallowed them up",
+      "It turned them back into wood",
+      "It bit them"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the first plague God sent upon Egypt?",
+    "source": "Exodus 7:20",
+    "options": [
+      "Swarms of frogs covered the land",
+      "Thick darkness for three full days",
+      "The Nile River turned into blood",
+      "Insects and gnats infested the soil"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the giant whom David killed?",
+    "source": "1 Samuel 17:4",
+    "options": [
+      "Og",
+      "Goliath",
+      "Sihon",
+      "Ishbi-benob"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which plague finally convinced Pharaoh to let the Israelites go?",
+    "source": "Exodus 12:29-31",
+    "options": [
+      "The death of the firstborn of Egypt",
+      "A devastating plague of many locusts",
+      "Thick darkness covering all the land",
+      "A severe storm of hot hail and fire"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How did the Israelites cross the Red Sea?",
+    "source": "Exodus 14:21-22",
+    "options": [
+      "They crossed the sea in boats left behind by the fleeing Egyptians",
+      "They waded through shallow marshes at the southern edge of the sea",
+      "The waters parted when Moses stretched out his hand, creating a dry path",
+      "They built large wooden rafts using trees from the surrounding shore"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened to Pharaoh's army when they tried to follow the Israelites through the Red Sea?",
+    "source": "Exodus 14:26-28",
+    "options": [
+      "Their chariot wheels fell off and they got stuck in the mud",
+      "A sudden fire came down from heaven and consumed them all",
+      "They panicked and turned back in fear before reaching the path",
+      "The waters collapsed back over them, drowning the entire army"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did God guide the Israelites through the wilderness day and night?",
+    "source": "Exodus 13:21-22",
+    "options": [
+      "A bright guiding star that moved slowly across the sky",
+      "A pillar of cloud by day and a pillar of fire by night",
+      "An angel of the Lord that walked constantly before them",
+      "A detailed map of the Sinai route given directly to Moses"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Moses get water for the Israelites when they were thirsty at Rephidim?",
+    "source": "Exodus 17:6",
+    "options": [
+      "He threw a piece of wood into the bitter waters to make them sweet",
+      "He commanded the Hebrew elders to dig a deep well in the sand",
+      "He prayed to the Lord for a sudden rainstorm to fill their jars",
+      "He struck a rock with his staff at Horeb, and water gushed out"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "For how many days did Moses stay on Mount Sinai receiving the Ten Commandments?",
+    "source": "Exodus 24:18",
+    "options": [
+      "Forty days and forty nights",
+      "Twelve days and twelve nights",
+      "Ten days and ten nights",
+      "Seven days and seven nights"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Moses do when he saw the Israelites worshiping the golden calf?",
+    "source": "Exodus 32:19",
+    "options": [
+      "He ordered the Levites to construct a new altar to replace the golden calf",
+      "He immediately ran back up the mountain to seek guidance from the Lord",
+      "He threw down the stone tablets, breaking them at the foot of the mountain",
+      "He fell on his face and prayed for God to spare the lives of the people"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the sacred chest built by the Israelites to hold the Ten Commandments?",
+    "source": "Exodus 25:10-22",
+    "options": [
+      "The Ark of the Covenant",
+      "The Mercy Seat",
+      "The Table of Showbread",
+      "The Golden Altar"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was Moses' mother?",
+    "source": "Exodus 6:20",
+    "options": [
+      "Leah",
+      "Miriam",
+      "Zipporah",
+      "Jochebed"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was Moses' father?",
+    "source": "Exodus 6:20",
+    "options": [
+      "Amram",
+      "Kohath",
+      "Eleazar",
+      "Aaron"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of the portable sanctuary built by the Israelites in the wilderness?",
+    "source": "Exodus 25-27",
+    "options": [
+      "The Tabernacle",
+      "The Synagogue",
+      "The Altar of Incense",
+      "The Temple"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which spy was from the tribe of Judah and stood with Joshua in believing God would help them conquer Canaan?",
+    "source": "Numbers 13:6, 14:6",
+    "options": [
+      "Balaam",
+      "Ehud",
+      "Othniel",
+      "Caleb"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What happened to the Israelites because they refused to enter the Promised Land out of fear?",
+    "source": "Numbers 14:28-35",
+    "options": [
+      "They were defeated in battle by the Canaanites and forced to retreat to Egypt",
+      "They were attacked by the Egyptian army and taken back to a life of slavery",
+      "They were struck down by a sudden plague that consumed the entire camp at once",
+      "They were condemned to wander in the wilderness for forty years until they died"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which prophet was hired by Balak, King of Moab, to curse the Israelites?",
+    "source": "Numbers 22:2-6",
+    "options": [
+      "Elijah",
+      "Nathan",
+      "Balaam",
+      "Samuel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Balaam's donkey do when it saw the angel of the Lord blocking the path?",
+    "source": "Numbers 22:27-30",
+    "options": [
+      "It turned off the path into a field and lay down under him",
+      "It ran away into the hills and refused to follow his path",
+      "It kicked Balaam against the wall, crushing his foot on it",
+      "It spoke to Balaam after he beat the animal three times"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Why was Moses not allowed to enter the Promised Land?",
+    "source": "Numbers 20:11-12",
+    "options": [
+      "Because he disobeyed God by striking the rock twice instead of speaking to it",
+      "Because he rebelled against God's command to lead the people through the desert",
+      "Because he had slain an Egyptian worker in his youth and fled the royal court",
+      "Because he had reached a very advanced age and was too weak to guide the camp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Where did Moses die and was buried by God?",
+    "source": "Deuteronomy 34:1-6",
+    "options": [
+      "Mount Ararat in the north",
+      "Mount Nebo in the land of Moab",
+      "Mount Horeb in the wilderness",
+      "Mount Sinai in the desert peak"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the woman in Jericho who hid the two Hebrew spies?",
+    "source": "Joshua 2:1",
+    "options": [
+      "Ruth",
+      "Delilah",
+      "Rahab",
+      "Jael"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What sign did Rahab use so the Israelites would spare her house when Jericho fell?",
+    "source": "Joshua 2:18",
+    "options": [
+      "A golden symbol on her gate",
+      "A scarlet cord in her window",
+      "A white linen flag on her roof",
+      "A mark of blood on her doorpost"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did the walls of Jericho fall?",
+    "source": "Joshua 6:20",
+    "options": [
+      "A sudden and powerful earthquake shook the foundations of the city until they cracked",
+      "A mysterious fire broke out and consumed the heavy wooden gates and outer defenses",
+      "The Hebrew soldiers battered the gates down using heavy rams built from local wood",
+      "The Israelites marched around the city, blew trumpets, shouted, and the walls fell"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many times did Israel march around Jericho on the seventh day?",
+    "source": "Joshua 6:15",
+    "options": [
+      "7 times",
+      "1 time",
+      "12 times",
+      "3 times"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Gideon use to test God's call, asking for it to be wet with dew while the ground remained dry?",
+    "source": "Judges 6:36-38",
+    "options": [
+      "A sheepskin",
+      "A wooden bowl",
+      "A piece of bread",
+      "A fleece of wool"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did Gideon select his final 300 men from the thousands of soldiers?",
+    "source": "Judges 7:5-7",
+    "options": [
+      "By choosing only the youngest and most energetic soldiers from the tribes",
+      "By testing their physical endurance through a series of difficult drills",
+      "By casting lots before the altar to let God decide the final selection",
+      "By choosing those who lapped water like a dog instead of kneeling to drink"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did Samson get his great strength from?",
+    "source": "Judges 13:5, 16:17",
+    "options": [
+      "Eating wild honey from the carcass of the lion he killed",
+      "A magic belt and breastplate given to him by his parents",
+      "Many years of hard physical labor working in the fields",
+      "The Holy Spirit, linked to his hair under the Nazirite vow"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the high priest at Shiloh who raised Samuel in the temple?",
+    "source": "1 Samuel 1:9, 2:11",
+    "options": [
+      "Aaron",
+      "Eleazar",
+      "Samuel",
+      "Eli"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who were Eli's wicked sons who abused their positions as priests?",
+    "source": "1 Samuel 1:3, 2:12",
+    "options": [
+      "Eleazar and Ithamar",
+      "Nadab and Abihu",
+      "Joel and Abijah",
+      "Hophni and Phinehas"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did God call young Samuel in the temple?",
+    "source": "1 Samuel 3:3-10",
+    "options": [
+      "Through a voice speaking from a burning flame in the sanctuary",
+      "By calling his name in the night, which Samuel thought was Eli",
+      "In a vivid dream of eleven stars bowing down before his altar",
+      "Through an older prophet sent by God to deliver a warning message"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Eli die after hearing the Ark of the Covenant was captured and his sons were killed?",
+    "source": "1 Samuel 4:18",
+    "options": [
+      "He fell backward off his chair, broke his neck, and died",
+      "He fell upon his own sword to avoid being taken prisoner",
+      "He fell sick with a sudden fever and died in the temple",
+      "He was struck down by Philistine soldiers in the battle"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was Saul's main physical characteristic described when he was chosen king?",
+    "source": "1 Samuel 9:2",
+    "options": [
+      "He was completely bald from his youth",
+      "He had red hair and a ruddy complexion",
+      "He was a head taller than all the others",
+      "He had exceptionally long and thick hair"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Why did God reject Saul as king?",
+    "source": "1 Samuel 13:13-14, 15:22-23",
+    "options": [
+      "Because he lost a decisive battle to the Philistine army and fled the field",
+      "Because he repeatedly tried to kill David and persecuted the Lord's priests",
+      "Because he disobeyed by offering a sacrifice and sparing the Amalekites",
+      "Because he was too old and weak to lead the tribes of Israel into battle"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the youngest son of Jesse whom Samuel anointed king of Israel?",
+    "source": "1 Samuel 16:11-13",
+    "options": [
+      "Abinadab",
+      "Eliab",
+      "David",
+      "Shammah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many stones did David select from the stream before fighting Goliath?",
+    "source": "1 Samuel 17:40",
+    "options": [
+      "Seven stones",
+      "One stone",
+      "Five smooth stones",
+      "Three stones"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did David do when Saul was chasing him in the cave of En-Gedi, proving he could have killed Saul but spared him?",
+    "source": "1 Samuel 24:4",
+    "options": [
+      "He secretly bound Saul's hands and feet",
+      "He quietly took Saul's crown and scepter",
+      "He stole Saul's spear and water jug",
+      "He cut off a corner of Saul's robe"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did Saul go to consult a medium before his final battle, seeking to contact the deceased Samuel?",
+    "source": "1 Samuel 28:7",
+    "options": [
+      "Gilgal",
+      "Jerusalem",
+      "Endor",
+      "Shiloh"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did David do when the Ark of the Covenant was brought into Jerusalem?",
+    "source": "2 Samuel 6:14",
+    "options": [
+      "He sat on his golden royal throne and played a harp for all the people",
+      "He wrote a psalm of thanksgiving and sang it before the whole assembly",
+      "He danced before the Lord with all his might, wearing a linen ephod",
+      "He offered a thousand bulls and sheep as sacrifices outside the tent"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was David's wife who despised him for dancing before the Lord?",
+    "source": "2 Samuel 6:16",
+    "options": [
+      "Abigail",
+      "Bathsheba",
+      "Michal",
+      "Tamar"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did David want to build for God, which God said his son Solomon would build instead?",
+    "source": "2 Samuel 7:1-13",
+    "options": [
+      "A house (Temple) for God",
+      "The walls of Jerusalem",
+      "A golden altar",
+      "A palace"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Solomon build for the Lord in Jerusalem?",
+    "source": "1 Kings 6:1",
+    "options": [
+      "The Temple",
+      "The Gates of Zion",
+      "The Tabernacle",
+      "The Palace of Lebanon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which king of Israel is famous for his wisdom, wealth, and writing many proverbs?",
+    "source": "1 Kings 4:29-32",
+    "options": [
+      "Hezekiah",
+      "Saul",
+      "David",
+      "Solomon"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who succeeded Solomon as king, whose harsh rule caused the ten northern tribes to rebel?",
+    "source": "1 Kings 12:1-17",
+    "options": [
+      "Ahab",
+      "Jehu",
+      "Rehoboam",
+      "Jeroboam"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the capital of the northern kingdom of Israel?",
+    "source": "1 Kings 16:24",
+    "options": [
+      "Samaria",
+      "Bethel",
+      "Jericho",
+      "Jerusalem"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the capital of the southern kingdom of Judah?",
+    "source": "1 Kings 12:21",
+    "options": [
+      "Bethlehem",
+      "Samaria",
+      "Jerusalem",
+      "Hebron"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which queen of Israel sought to kill Elijah after he defeated the prophets of Baal?",
+    "source": "1 Kings 19:1-2",
+    "options": [
+      "Athaliah",
+      "Vashti",
+      "Jezebel",
+      "Esther"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Elisha ask Elijah for before Elijah was taken up?",
+    "source": "2 Kings 2:9",
+    "options": [
+      "His final blessing of wisdom",
+      "His miraculous staff of power",
+      "His prophetic mantle of authority",
+      "A double portion of his spirit"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which king of Israel destroyed the house of Ahab and the worshipers of Baal?",
+    "source": "2 Kings 10:18-28",
+    "options": [
+      "Jeroboam",
+      "Hoshea",
+      "Jehu",
+      "Ahab"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which wicked queen usurped the throne of Judah and tried to destroy the entire royal family?",
+    "source": "2 Kings 11:1-3",
+    "options": [
+      "Jezebel",
+      "Esther",
+      "Athaliah",
+      "Vashti"
+    ],
+    "answer": 2
+  }
+]

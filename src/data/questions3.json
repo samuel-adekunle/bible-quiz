@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What were the names of the three sons of Noah in the order the Bible lists them in?",
+    "options": [
+      "Ham, Shem and Japheth",
+      "Shem, Japheth and Ham",
+      "Shem, Ham and Japheth",
+      "Japheth, Shem and Ham"
+    ],
+    "answer": 2,
+    "source": "Genesis 9:18-19, 1 Chronicles 1:4"
+  },
+  {
+    "question": "Who was Nimrod’s father?",
+    "options": [
+      "Ham",
+      "Mizraim",
+      "Asshur",
+      "Cush"
+    ],
+    "answer": 3,
+    "source": "1 Chronicles 1:10"
+  },
+  {
+    "question": "What were the names of Abraham’s first two sons (in order of birth)?",
+    "options": [
+      "Ishmael and Isaac",
+      "Isaac and Ishmael",
+      "Jacob and Esau",
+      "Isaac and Midian"
+    ],
+    "answer": 0,
+    "source": "Genesis 16:1-16, 21:1-7, 1 Chronicles 1:28"
+  },
+  {
+    "question": "The Lord changed Abraham’s name to Abraham when he was ninety-nine years old, what was his name before that?",
+    "options": [
+      "Abimelech",
+      "Abram",
+      "Abiram",
+      "Abner"
+    ],
+    "answer": 1,
+    "source": "Genesis 17:1-5"
+  },
+  {
+    "question": "How old was Abraham when Isaac was born?",
+    "options": [
+      "99",
+      "75",
+      "100",
+      "120"
+    ],
+    "answer": 2,
+    "source": "Genesis 21:5"
+  },
+  {
+    "question": "In the beginning, God created the heavens and the earth. In which verse is this recorded?",
+    "source": "Genesis 1:1",
+    "options": [
+      "Genesis 1:1",
+      "Genesis 2:1",
+      "Genesis 1:2",
+      "John 1:1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many decks did Noah's ark have?",
+    "source": "Genesis 6:16",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "Five"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was the name of Abraham's home country before he moved to Canaan?",
+    "source": "Genesis 11:31",
+    "options": [
+      "Egypt",
+      "Haran",
+      "Ur",
+      "Babylon"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which of Abraham's relatives was taken captive during the battle of the kings?",
+    "source": "Genesis 14:12",
+    "options": [
+      "Ishmael",
+      "Lot",
+      "Sarah",
+      "Isaac"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to tradition based on Genesis 15:2, what was the name of Abraham's chief servant who went to find a wife for Isaac?",
+    "source": "Genesis 24:2",
+    "options": [
+      "Abimelech",
+      "Ishmael",
+      "Eliezer",
+      "Lot"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Esau sell his birthright to Jacob for?",
+    "source": "Genesis 25:34",
+    "options": [
+      "A flock of sheep",
+      "A change of clothes",
+      "Ten pieces of silver",
+      "A bowl of lentil stew"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jacob rename the place where he wrestled with an angel?",
+    "source": "Genesis 32:30",
+    "options": [
+      "Peniel",
+      "Shechem",
+      "Bethel",
+      "Hebron"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which of Jacob's wives died giving birth to Benjamin?",
+    "source": "Genesis 35:18",
+    "options": [
+      "Rachel",
+      "Leah",
+      "Zilpah",
+      "Bilhah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was Joseph's youngest brother?",
+    "source": "Genesis 35:24",
+    "options": [
+      "Benjamin",
+      "Reuben",
+      "Judah",
+      "Levi"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Pharaoh's dream of seven fat and seven thin cows represent?",
+    "source": "Genesis 41:29-30",
+    "options": [
+      "Seven years of plenty followed by seven years of famine",
+      "Seven sons and seven daughters",
+      "Seven plagues on Egypt",
+      "Seven years of peace followed by seven years of war"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "In what basket was baby Moses placed when his mother hid him in the Nile?",
+    "source": "Exodus 2:3",
+    "options": [
+      "A wooden chest sealed with clay",
+      "A reed cage lined with linens",
+      "A leather bag bound with cords",
+      "A papyrus basket coated with pitch"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Aaron's rod turn into when he threw it down before Pharaoh?",
+    "source": "Exodus 7:10",
+    "options": [
+      "A snake",
+      "A river of blood",
+      "A scorpion",
+      "A branch of almond blossoms"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "In which wilderness did the Israelites camp when Moses received the Ten Commandments?",
+    "source": "Exodus 19:1-2",
+    "options": [
+      "The Wilderness of Judea",
+      "The Wilderness of Sinai",
+      "The Sahara Desert",
+      "The Negev"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of Moses' wife?",
+    "source": "Exodus 2:21",
+    "options": [
+      "Zipporah",
+      "Deborah",
+      "Miriam",
+      "Rachel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "On which mountain did Moses receive the Ten Commandments?",
+    "source": "Exodus 19:20",
+    "options": [
+      "Mount Carmel",
+      "Mount Nebo",
+      "Mount Sinai",
+      "Mount Ararat"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the first of the Ten Commandments?",
+    "source": "Exodus 20:3",
+    "options": [
+      "Remember the Sabbath day",
+      "You shall not murder",
+      "You shall have no other gods before me",
+      "Honor your father and mother"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What idol did the Israelites make while Moses was on Mount Sinai?",
+    "source": "Exodus 32:4",
+    "options": [
+      "A bronze serpent",
+      "A stone pillar",
+      "A silver lamb",
+      "A golden calf"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who were Aaron's two sons who were consumed by fire for offering unauthorized fire before the Lord?",
+    "source": "Leviticus 10:1-2",
+    "options": [
+      "Nadab and Abihu",
+      "Eleazar and Ithamar",
+      "Joel and Abijah",
+      "Hophni and Phinehas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many spies did Moses send to explore the land of Canaan?",
+    "source": "Numbers 13:2",
+    "options": [
+      "2",
+      "7",
+      "12",
+      "10"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which two spies brought back a good report of the Promised Land, believing God would give it to them?",
+    "source": "Numbers 14:6-8",
+    "options": [
+      "Nadab and Abihu",
+      "Eldad and Medad",
+      "Joshua and Caleb",
+      "Moses and Aaron"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What object did Moses lift up in the wilderness to heal the Israelites from snake bites?",
+    "source": "Numbers 21:9",
+    "options": [
+      "A golden calf",
+      "A bronze serpent",
+      "The Ark of the Covenant",
+      "A wooden staff"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which city did Joshua and the Israelites capture first after crossing the Jordan?",
+    "source": "Joshua 6:20",
+    "options": [
+      "Jerusalem",
+      "Gibeon",
+      "Jericho",
+      "Ai"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who stole devoted things from Jericho, bringing defeat upon Israel at Ai?",
+    "source": "Joshua 7:1",
+    "options": [
+      "Caleb",
+      "Balaam",
+      "Korah",
+      "Achan"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the left-handed judge who killed Eglon, King of Moab?",
+    "source": "Judges 3:15",
+    "options": [
+      "Othniel",
+      "Ehud",
+      "Gideon",
+      "Shamgar"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What weapon did Shamgar use to kill 600 Philistines?",
+    "source": "Judges 3:31",
+    "options": [
+      "An oxgoad",
+      "A sling",
+      "A bronze sword",
+      "A jawbone of a donkey"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the mother of Solomon?",
+    "source": "2 Samuel 12:24",
+    "options": [
+      "Abigail",
+      "Tamar",
+      "Michal",
+      "Bathsheba"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who killed Sisera by driving a tent peg through his temple?",
+    "source": "Judges 4:21",
+    "options": [
+      "Jael",
+      "Deborah",
+      "Michal",
+      "Delilah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "With how many men did Gideon defeat the Midianite army?",
+    "source": "Judges 7:7",
+    "options": [
+      "22000",
+      "300",
+      "1000",
+      "10000"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Gideon's men carry in their hands when they surrounded the Midianite camp?",
+    "source": "Judges 7:16",
+    "options": [
+      "Bows and arrows",
+      "Slings and stones",
+      "Swords, shields, and spears",
+      "Trumpets, empty jars, and torches"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What vow did Samson have that forbade him from cutting his hair?",
+    "source": "Judges 13:5",
+    "options": [
+      "Levite vow",
+      "Covenant of Abraham",
+      "Nazirite vow",
+      "Passover vow"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the woman who betrayed Samson to the Philistines by having his hair cut off?",
+    "source": "Judges 16:18-19",
+    "options": [
+      "Athaliah",
+      "Delilah",
+      "Orpah",
+      "Jezebel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Ruth come from before moving to Bethlehem with Naomi?",
+    "source": "Ruth 1:22",
+    "options": [
+      "Edom",
+      "Moab",
+      "Midian",
+      "Egypt"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Whose fields did Ruth glean in when she arrived in Bethlehem?",
+    "source": "Ruth 2:1-3",
+    "options": [
+      "Obed",
+      "Elimelech",
+      "Jesse",
+      "Boaz"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was Ruth's great-grandson, who became King of Israel?",
+    "source": "Ruth 4:21-22",
+    "options": [
+      "David",
+      "Saul",
+      "Samuel",
+      "Solomon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was Samuel's mother, who prayed fervently at the tabernacle for a child?",
+    "source": "1 Samuel 1:20",
+    "options": [
+      "Elizabeth",
+      "Sarah",
+      "Peninnah",
+      "Hannah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which god's statue repeatedly fell and broke before the Ark of the Covenant when the Philistines captured it?",
+    "source": "1 Samuel 5:3-4",
+    "options": [
+      "Molech",
+      "Baal",
+      "Dagon",
+      "Asherah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which of Saul's sons was David's closest friend?",
+    "source": "1 Samuel 18:1",
+    "options": [
+      "Malchishua",
+      "Ishbosheth",
+      "Abinadab",
+      "Jonathan"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What instrument did David play to soothe King Saul when an evil spirit troubled him?",
+    "source": "1 Samuel 16:23",
+    "options": [
+      "Flute",
+      "Trumpet",
+      "Harp (Lyre)",
+      "Tambourine"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did Saul die at the Battle of Mount Gilboa?",
+    "source": "1 Samuel 31:4",
+    "options": [
+      "He fell on his own sword",
+      "He was slain by David",
+      "He was hit by a stray arrow",
+      "He was hung from a tree"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was struck dead by God for touching the Ark of the Covenant to steady it?",
+    "source": "2 Samuel 6:6-7",
+    "options": [
+      "Uzzah",
+      "Abinadab",
+      "Ahio",
+      "Obed-edom"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "With which woman did King David commit adultery?",
+    "source": "2 Samuel 11:3-4",
+    "options": [
+      "Tamar",
+      "Abigail",
+      "Michal",
+      "Bathsheba"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which prophet confronted King David about his sin with Bathsheba using a parable of a rich man and a poor man's lamb?",
+    "source": "2 Samuel 12:1-7",
+    "options": [
+      "Nathan",
+      "Gad",
+      "Samuel",
+      "Elijah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which son of David rebelled against him and got his head caught in an oak tree before being killed?",
+    "source": "2 Samuel 18:9-14",
+    "options": [
+      "Solomon",
+      "Absalom",
+      "Amnon",
+      "Adonijah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "For what did Solomon ask God when God told him to ask for whatever he wanted?",
+    "source": "1 Kings 3:9",
+    "options": [
+      "Long life",
+      "Victory over his enemies",
+      "Wisdom to govern the people",
+      "Riches and honor"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which foreign queen visited Solomon to test him with hard questions and see his wealth?",
+    "source": "1 Kings 10:1",
+    "options": [
+      "The Queen of Sheba",
+      "Queen Jezebel",
+      "The Queen of Egypt",
+      "Queen Esther"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who became the king of the northern kingdom of Israel when the kingdom split after Solomon's death?",
+    "source": "1 Kings 12:20",
+    "options": [
+      "Ahab",
+      "Rehoboam",
+      "Jehu",
+      "Jeroboam"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the wicked king of Israel who married Jezebel and promoted the worship of Baal?",
+    "source": "1 Kings 16:30-31",
+    "options": [
+      "Jehu",
+      "Manasseh",
+      "Ahab",
+      "Jeroboam"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which prophet predicted a three-year drought in Israel and was fed by ravens near the Kerith Ravine?",
+    "source": "1 Kings 17:1-6",
+    "options": [
+      "Jeremiah",
+      "Isaiah",
+      "Elisha",
+      "Elijah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "On which mountain did Elijah challenge the 450 prophets of Baal to a contest of fire?",
+    "source": "1 Kings 18:19-20",
+    "options": [
+      "Mount Carmel",
+      "Mount Hermon",
+      "Mount Sinai",
+      "Mount Horeb"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Whose vineyard did King Ahab seize after Jezebel had the owner falsely accused and stoned to death?",
+    "source": "1 Kings 21:1-16",
+    "options": [
+      "Obadiah",
+      "Naboth",
+      "Gehazi",
+      "Uriah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How was Elijah taken up to heaven?",
+    "source": "2 Kings 2:11",
+    "options": [
+      "In a cloud",
+      "In a whirlwind with a chariot of fire",
+      "By angels carrying him",
+      "He fell asleep and never woke up"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "From which Philistine city did the giant Goliath come?",
+    "source": "1 Samuel 17:4",
+    "options": [
+      "Ashdod",
+      "Gaza",
+      "Ekron",
+      "Gath"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Elisha throw into the water to make a sunken iron axe head float?",
+    "source": "2 Kings 6:6",
+    "options": [
+      "A stick of wood",
+      "A stone",
+      "His mantle",
+      "A handful of salt"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the commander of the Syrian army who was healed of leprosy by dipping in the Jordan River?",
+    "source": "2 Kings 5:1",
+    "options": [
+      "Nebuchadnezzar",
+      "Ben-hadad",
+      "Naaman",
+      "Sennacherib"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of Elisha's greedy servant who was struck with Naaman's leprosy?",
+    "source": "2 Kings 5:20-27",
+    "options": [
+      "Hazael",
+      "Obadiah",
+      "Gehazi",
+      "Jehu"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the youngest king in the Bible, who began reigning over Judah at age 7?",
+    "source": "2 Kings 11:21",
+    "options": [
+      "Hezekiah",
+      "Manasseh",
+      "Josiah",
+      "Joash (Jehoash)"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which king of Judah cleaned out the temple, destroyed the bronze serpent Moses had made, and successfully resisted the Assyrian siege of Jerusalem?",
+    "source": "2 Kings 18:1-7",
+    "options": [
+      "David",
+      "Josiah",
+      "Solomon",
+      "Hezekiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did King Josiah's high priest find in the temple during repairs that led to a great spiritual reform?",
+    "source": "2 Kings 22:8",
+    "options": [
+      "Aaron's rod",
+      "The Book of the Law",
+      "The Ark of the Covenant",
+      "The Ten Commandments"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Babylonian king destroyed Jerusalem and carried the people of Judah into exile?",
+    "source": "2 Kings 25:8-11",
+    "options": [
+      "Cyrus",
+      "Nebuchadnezzar",
+      "Darius",
+      "Belshazzar"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the Persian king who issued a decree allowing the Jews to return to Jerusalem and rebuild the temple?",
+    "source": "Ezra 1:1-3",
+    "options": [
+      "Darius",
+      "Artaxerxes",
+      "Cyrus the Great",
+      "Xerxes"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the cupbearer to Artaxerxes who led the rebuilding of the walls of Jerusalem?",
+    "source": "Nehemiah 1:11 - 2:1",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Mordecai",
+      "Zerubbabel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was Esther's cousin who raised her and uncovered a plot to assassinate the Persian king?",
+    "source": "Esther 2:7, 21-22",
+    "options": [
+      "Memucan",
+      "Mordecai",
+      "Haman",
+      "Hegai"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What Jewish festival was established to commemorate the deliverance of the Jews from Haman's plot?",
+    "source": "Esther 9:26",
+    "options": [
+      "Passover",
+      "Feast of Booths",
+      "Hanukkah",
+      "Purim"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Bible consists of 150 sacred songs, prayers, and poems?",
+    "source": "Psalms",
+    "options": [
+      "Ecclesiastes",
+      "Song of Solomon",
+      "Proverbs",
+      "Psalms"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Bible is known for its opening theme, 'Meaningless! Meaningless! Says the Teacher'?",
+    "source": "Ecclesiastes 1:2",
+    "options": [
+      "Proverbs",
+      "Job",
+      "Lamentations",
+      "Ecclesiastes"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which prophet was thrown into a muddy cistern for preaching surrender to the Babylonians?",
+    "source": "Jeremiah 38:6",
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Isaiah",
+      "Daniel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which prophet saw a vision of a valley of dry bones coming to life?",
+    "source": "Ezekiel 37:1-10",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Daniel",
+      "Ezekiel"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What were the Hebrew names of Daniel's three friends who were thrown into the fiery furnace?",
+    "source": "Daniel 1:7",
+    "options": [
+      "Nadab, Abihu, and Eleazar",
+      "Hananiah, Mishael, and Azariah",
+      "Hophni, Phinehas, and Ichabod",
+      "Shadrach, Meshach, and Abednego"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which prophet was swallowed by a great fish after fleeing from God's command to go to Nineveh?",
+    "source": "Jonah 1:17",
+    "options": [
+      "Nahum",
+      "Jonah",
+      "Micah",
+      "Habakkuk"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Joseph and Mary flee to protect the baby Jesus from King Herod's slaughter?",
+    "source": "Matthew 2:13-14",
+    "options": [
+      "Rome",
+      "Nazareth",
+      "Egypt",
+      "Damascus"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What gifts did the Magi (wise men) present to the young Jesus?",
+    "source": "Matthew 2:11",
+    "options": [
+      "Gold, frankincense, and myrrh",
+      "Robes, perfume, and spices",
+      "Silver, gold, and precious stones",
+      "Gold, wheat, and oil"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which gospel is believed to have been written first and is the shortest of the four?",
+    "source": "Gospel Introductions",
+    "options": [
+      "John",
+      "Luke",
+      "Matthew",
+      "Mark"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "To which Roman official was Jesus delivered to be tried and crucified?",
+    "source": "Matthew 27:2",
+    "options": [
+      "Herod Antipas",
+      "Pontius Pilate",
+      "Felix",
+      "Caesar Augustus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of the garden where Jesus prayed in agony before his arrest?",
+    "source": "Matthew 26:36",
+    "options": [
+      "Gethsemane",
+      "Kidron",
+      "Eden",
+      "Olives"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which disciple was also known as 'the doubter' because he refused to believe Jesus rose until he saw the wounds?",
+    "source": "John 20:24-25",
+    "options": [
+      "Jude",
+      "Thomas",
+      "Peter",
+      "Philip"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "For how many days did Jesus appear to his disciples after his resurrection before ascending to heaven?",
+    "source": "Acts 1:3",
+    "options": [
+      "7 days",
+      "3 days",
+      "50 days",
+      "40 days"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who wrote the Acts of the Apostles?",
+    "source": "Acts 1:1",
+    "options": [
+      "Paul",
+      "John",
+      "Luke",
+      "Peter"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which couple was struck dead for lying to the Holy Spirit about the price of land they sold?",
+    "source": "Acts 5:1-10",
+    "options": [
+      "Ananias and Sapphira",
+      "Elkanah and Hannah",
+      "Aquila and Priscilla",
+      "Felix and Drusilla"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the first Christian martyr, stoned to death while praying for his executioners?",
+    "source": "Acts 7:59-60",
+    "options": [
+      "Paul",
+      "Stephen",
+      "James",
+      "Philip"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "On what road was Saul when he saw a blinding light and heard the voice of Jesus?",
+    "source": "Acts 9:3",
+    "options": [
+      "The Road to Emmaus",
+      "The Road to Jericho",
+      "The Road to Jerusalem",
+      "The Road to Damascus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the Roman centurion whose family was the first group of Gentiles to receive the Holy Spirit?",
+    "source": "Acts 10:1-2",
+    "options": [
+      "Lysias",
+      "Julius",
+      "Longinus",
+      "Cornelius"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which husband and wife team of tentmakers worked with Paul in Corinth and Ephesus?",
+    "source": "Acts 18:2-3",
+    "options": [
+      "Ananias and Sapphira",
+      "Philemon and Apphia",
+      "Aquila and Priscilla",
+      "Zacharias and Elizabeth"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who fell asleep during one of Paul's long sermons, fell out of a third-story window, and was raised from the dead?",
+    "source": "Acts 20:9-10",
+    "options": [
+      "Silas",
+      "Eutychus",
+      "Barnabas",
+      "Timothy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where was Paul shipwrecked on his way to stand trial in Rome?",
+    "source": "Acts 28:1",
+    "options": [
+      "Cyprus",
+      "Malta",
+      "Crete",
+      "Sicily"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to Romans 6:23, what is the wages of sin?",
+    "source": "Romans 6:23",
+    "options": [
+      "Separation",
+      "Judgement",
+      "Death",
+      "Pain"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What are the three theological virtues Paul highlights at the end of 1 Corinthians 13?",
+    "source": "1 Corinthians 13:13",
+    "options": [
+      "Mercy, grace, and truth",
+      "Wisdom, knowledge, and faith",
+      "Faith, hope, and love",
+      "Love, joy, and peace"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book of the New Testament deals heavily with the fruit of the Spirit?",
+    "source": "Galatians 5:22-23",
+    "options": [
+      "Ephesians",
+      "Romans",
+      "Philippians",
+      "Galatians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Ephesians 6, what is the sword of the Spirit?",
+    "source": "Ephesians 6:17",
+    "options": [
+      "Truth",
+      "Righteousness",
+      "Faith",
+      "The Word of God"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which epistle has only one chapter and was written to a slave owner about his runaway slave, Onesimus?",
+    "source": "Philemon",
+    "options": [
+      "Jude",
+      "2 John",
+      "Philemon",
+      "Titus"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to Hebrews 11:1, what is the definition of faith?",
+    "source": "Hebrews 11:1",
+    "options": [
+      "The belief in one God, the maker of heaven and earth",
+      "The performance of righteous deeds before all nations",
+      "The absolute trust in the promises of the Almighty",
+      "The assurance of things hoped for, the conviction of things not seen"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book is known for saying that 'faith without works is dead'?",
+    "source": "James 2:26",
+    "options": [
+      "Romans",
+      "Galatians",
+      "1 Peter",
+      "James"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to 1 John 4:8, what is the ultimate definition of God's character?",
+    "source": "1 John 4:8",
+    "options": [
+      "God is love",
+      "God is holy",
+      "God is just",
+      "God is light"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "To how many churches in Asia Minor did Jesus write letters in the beginning of Revelation?",
+    "source": "Revelation 1:4",
+    "options": [
+      "12",
+      "10",
+      "3",
+      "7"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "On which island was John exiled when he wrote the Book of Revelation?",
+    "source": "Revelation 1:9",
+    "options": [
+      "Malta",
+      "Patmos",
+      "Crete",
+      "Cyprus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book tells the story of a man whose wealth, family, and health were destroyed but who remained faithful to God?",
+    "source": "Job 1",
+    "options": [
+      "Job",
+      "Lamentations",
+      "Ecclesiastes",
+      "Psalms"
+    ],
+    "answer": 0
+  }
+]

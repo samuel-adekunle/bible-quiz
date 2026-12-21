@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What did the disciples in the boat do when Jesus and Peter got in and the wind died down?",
+    "source": "Matthew 14:32-33",
+    "options": [
+      "They asked him how he was able to walk upon the water",
+      "They immediately rowed the boat to the nearest shore",
+      "They worshiped him, saying, 'Truly you are the Son of God'",
+      "They fell asleep on their cushions because of fatigue"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Where was Lazarus' tomb located?",
+    "source": "John 11:1, 38",
+    "options": [
+      "Capernaum",
+      "Bethany",
+      "Nazareth",
+      "Jerusalem"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Jesus react when he saw Mary and the Jews weeping for Lazarus?",
+    "source": "John 11:33-35",
+    "options": [
+      "He was deeply moved in spirit and troubled, and he wept",
+      "He told them to stop weeping because Lazarus would rise",
+      "He prayed silently to the Father for a sign of power",
+      "He entered the dark tomb immediately to see his friend"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What was Lazarus wrapped in when he came out of the tomb?",
+    "source": "John 11:44",
+    "options": [
+      "Woven woolen garments and a thick leather girdle around his waist",
+      "A purple royal robe that was placed on him by the high priests",
+      "A plain white burial sheet wrapped twice around his entire body",
+      "Strips of linen grave cloths and a face cloth bound around him"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus tell the people to do for Lazarus after he came out of the tomb?",
+    "source": "John 11:44",
+    "options": [
+      "Praise God and offer a sacrifice of thanksgiving",
+      "Take off his grave clothes and let the man go free",
+      "Give him something to eat and drink in the house",
+      "Help him to stand up and walk outside to the crowd"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Roman governor did Paul speak to about righteousness, self-control, and the judgment to come, causing the governor to be afraid?",
+    "source": "Acts 24:25",
+    "options": [
+      "Felix",
+      "Festus",
+      "Pilate",
+      "Gallio"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the High Priest when Paul stood trial in Jerusalem and ordered Paul to be struck on the mouth?",
+    "source": "Acts 23:2",
+    "options": [
+      "Annas",
+      "Caiaphas",
+      "Elkanah",
+      "Ananias"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Paul call the High Priest Ananias when Ananias ordered him to be struck?",
+    "source": "Acts 23:3",
+    "options": [
+      "A whitewashed wall",
+      "A blind guide",
+      "A brood of vipers",
+      "A son of the devil"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Where did the ship carrying Paul crash during the storm, ending up in a place where two seas met?",
+    "source": "Acts 27:41",
+    "options": [
+      "The harbor of Crete",
+      "A sandbar near Malta",
+      "The shores of Cyprus",
+      "The bay of Alexandria"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the longest book of the New Testament by word count?",
+    "source": "New Testament Statistics",
+    "options": [
+      "Luke",
+      "Acts",
+      "John",
+      "Matthew"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What is the shortest book of the New Testament by word count?",
+    "source": "New Testament Statistics",
+    "options": [
+      "Jude",
+      "2 John",
+      "Philemon",
+      "3 John"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is the shortest book of the Old Testament by word count?",
+    "source": "Old Testament Statistics",
+    "options": [
+      "Haggai",
+      "Jonah",
+      "Nahum",
+      "Obadiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the father of David's friend Jonathan?",
+    "source": "1 Samuel 14:49",
+    "options": [
+      "Samuel",
+      "Kish",
+      "Saul",
+      "Jesse"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of David's mother?",
+    "source": "1 Samuel 17",
+    "options": [
+      "Nitzevet of Judah",
+      "Ruth the Moabite",
+      "Hannah the mother of Samuel",
+      "Not mentioned in the Bible"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which son of David set himself up as king when David was old, before Solomon was crowned?",
+    "source": "1 Kings 1:5",
+    "options": [
+      "Solomon",
+      "Absalom",
+      "Amnon",
+      "Adonijah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the prophet who anointed Solomon king of Israel?",
+    "source": "1 Kings 1:34",
+    "options": [
+      "Nathan",
+      "Zadok",
+      "Elijah",
+      "Samuel"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which priest anointed Solomon king of Israel at Gihon?",
+    "source": "1 Kings 1:39",
+    "options": [
+      "Zadok",
+      "Eleazar",
+      "Abiathar",
+      "Eli"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the king of Tyre who sent cedar trees and craftsmen to help Solomon build the Temple?",
+    "source": "1 Kings 5:1",
+    "options": [
+      "Sennacherib",
+      "Ben-hadad",
+      "Hiram",
+      "Abimelech"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Solomon place inside the Holy of Holies of the Temple?",
+    "source": "1 Kings 8:6-7",
+    "options": [
+      "The Table of Showbread and all the holy vessels of the sanctuary",
+      "The Altar of Incense made of cedar wood and overlaid with pure gold",
+      "The Golden Candlestick with its seven lamps burning night and day",
+      "The Ark of the Covenant under the wings of two large cherubim"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many wives did King Solomon have?",
+    "source": "1 Kings 11:3",
+    "options": [
+      "100 wives",
+      "700 wives and 300 concubines",
+      "10 wives",
+      "500 wives and 500 concubines"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which gods did Solomon worship in his old age, turned away by his foreign wives?",
+    "source": "1 Kings 11:5-7",
+    "options": [
+      "Zeus, Hermes, and the Greek gods",
+      "Ashtoreth, Milcom, and Chemosh",
+      "Baal, Asherah, and the Canaanites",
+      "Dagon, Molech, and the Philistines"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Jeroboam set up in Bethel and Dan for the northern kingdom to worship?",
+    "source": "1 Kings 12:28-29",
+    "options": [
+      "Two bronze serpents",
+      "Two stone pillars",
+      "Two silver altars",
+      "Two golden calves"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What advice did Rehoboam follow that led to the rebellion of the ten tribes?",
+    "source": "1 Kings 12:8-14",
+    "options": [
+      "The advice of the high priest to sacrifice at the high places near Jerusalem",
+      "The advice of his mother to build temples for foreign gods in all the cities",
+      "The advice of the young men who grew up with him to make their yoke heavier",
+      "The advice of the older advisors to serve the people and speak kindly to them"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was Jezebel's father, the king of the Sidonians?",
+    "source": "1 Kings 16:31",
+    "options": [
+      "Ahab",
+      "Hiram",
+      "Ethbaal",
+      "Ben-hadad"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Elijah do to the prophets of Baal on Mount Carmel after fire fell from heaven?",
+    "source": "1 Kings 18:40",
+    "options": [
+      "He put them in a dark prison under guard of the Israelite soldiers",
+      "He sent them back to Sidon to report the miracle to Queen Jezebel",
+      "He had them brought down to the Kishon Valley and slaughtered",
+      "He commanded them to worship the God of Israel and burn sacrifices"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was Ahab's servant, a devout believer in the Lord, who hid 100 prophets of God in caves to save them from Jezebel?",
+    "source": "1 Kings 18:3-4",
+    "options": [
+      "Nathan",
+      "Obadiah",
+      "Naboth",
+      "Gehazi"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was Naboth, and why did Ahab want his property?",
+    "source": "1 Kings 21:1-2",
+    "options": [
+      "He was a chief priest who owned a sacred altar at the high place of Dan",
+      "He was a Jezreelite who owned a vineyard next to Ahab's palace",
+      "He was a wealthy merchant who imported gold and spices from the east",
+      "He was a royal general who owned a stable of fine Egyptian horses"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Jezebel get Naboth's vineyard for Ahab?",
+    "source": "1 Kings 21:8-14",
+    "options": [
+      "She seized the land by royal decree and executed all the male heirs of his family",
+      "She paid him double the market price using gold taken from the temple treasury",
+      "She had false witnesses accuse him of cursing God and the king, and he was stoned",
+      "She secretly poisoned Naboth during a royal banquet held in the city of Jezreel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did King Ahab die in battle against the Syrians?",
+    "source": "1 Kings 22:34",
+    "options": [
+      "He was captured and beheaded by the Syrian king Ben-hadad in his camp",
+      "He was challenged and killed in single combat by the Syrian general",
+      "He fell backward from his speeding chariot and broke his neck on stones",
+      "He was struck by a random arrow between the joints of his armor"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What happened to Queen Jezebel when Jehu came to Jezreel?",
+    "source": "2 Kings 9:30-37",
+    "options": [
+      "She was put in a dark prison cell and kept chained under heavy guard until her death",
+      "She was thrown out of a window by her own eunuchs, trampled, and eaten by dogs",
+      "She disguised herself as a servant, fled the city of Jezreel, and escaped to Tyre",
+      "She locked herself in her private chambers and was burned to death in her palace"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What miracle did Elisha perform for the Shunammite woman?",
+    "source": "2 Kings 4:8-37",
+    "options": [
+      "He turned her water jars into sweet wine during a marriage feast in her house",
+      "He predicted she would have a son, and later raised the boy from the dead",
+      "He multiplied her small jar of olive oil until all her empty vessels were full",
+      "He healed her of a severe case of leprosy that had afflicted her for years"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did the prophet Elisha heal the bitter water in Jericho?",
+    "source": "2 Kings 2:19-22",
+    "options": [
+      "He knelt and prayed over the water",
+      "He struck the water with his mantle",
+      "He threw salt into the spring of water",
+      "He threw a piece of wood into the pool"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened to the group of youths who mocked Elisha, calling him 'baldhead'?",
+    "source": "2 Kings 2:23-24",
+    "options": [
+      "They were struck down by lightning from heaven immediately in the road",
+      "Two female bears came out of the woods and mauled forty-two of them",
+      "They were struck with permanent blindness and wandered in the wilderness",
+      "A sudden and powerful earthquake opened up and swallowed the entire group"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was Gehazi?",
+    "source": "2 Kings 5:20-27",
+    "options": [
+      "Josiah's royal scribe who recorded the reforms and discoveries in the temple",
+      "Ahab's military commander who led the chariot forces against the Syrian army",
+      "Elijah's faithful helper who accompanied him to Mount Horeb in the desert",
+      "Elisha's servant who took silver and garments from Naaman and got leprosy"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Naaman ask to take back to Syria after being healed of leprosy?",
+    "source": "2 Kings 5:17",
+    "options": [
+      "A jar of water from the Jordan River to use for his daily cleansing rituals",
+      "Two mule-loads of earth from Israel to stand on when worshiping the Lord",
+      "Elisha's prophetic mantle as a physical token of the God of the Hebrews",
+      "Ten talents of silver and five changes of fine garments from the prophet"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which king of Israel was anointed by a prophet sent by Elisha to destroy the house of Ahab?",
+    "source": "2 Kings 9:1-6",
+    "options": [
+      "Hoshea",
+      "Jeroboam",
+      "Omri",
+      "Jehu"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the High Priest who hid young Joash in the temple for six years and crowned him king?",
+    "source": "2 Kings 11:1-12",
+    "options": [
+      "Hilkiah",
+      "Jehoiada",
+      "Eli",
+      "Zadok"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What happened to the wicked queen Athaliah when Joash was crowned?",
+    "source": "2 Kings 11:13-16",
+    "options": [
+      "She was dragged out of the temple and executed near the horse gate",
+      "She was thrown from the palace window and her blood spattered on walls",
+      "She fled in disguise to Egypt but was captured and slain on the road",
+      "She was bound in chains and imprisoned in a dark tower for her life"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which king of Judah was stricken with leprosy in his forehead because he entered the temple to burn incense, a task reserved for priests?",
+    "source": "2 Chronicles 26:16-21",
+    "options": [
+      "Uzziah",
+      "Josiah",
+      "Hezekiah",
+      "Jehoshaphat"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which king of Judah dug a famous water tunnel to bring water into Jerusalem during the Assyrian siege?",
+    "source": "2 Kings 20:20",
+    "options": [
+      "David",
+      "Josiah",
+      "Hezekiah",
+      "Uzziah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which prophet advised King Hezekiah during the Assyrian invasion?",
+    "source": "2 Kings 19:1-7",
+    "options": [
+      "Jeremiah",
+      "Hosea",
+      "Isaiah",
+      "Ezekiel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How was the Assyrian army of Sennacherib defeated at the gates of Jerusalem?",
+    "source": "2 Kings 19:35",
+    "options": [
+      "A sudden and powerful earthquake completely destroyed their army camp",
+      "A consuming fire fell from heaven and burned all their tents and gear",
+      "The Judean army marched out at night and defeated them in open battle",
+      "The angel of the Lord went out and killed 185,000 soldiers in their camp"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which king of Judah was the most wicked, rebuilding high places, sacrificing his sons in the fire, and was later captured by Assyria and repented?",
+    "source": "2 Chronicles 33:1-13",
+    "options": [
+      "Josiah",
+      "Manasseh",
+      "Hezekiah",
+      "Amon"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the High Priest who found the Book of the Law in the temple during King Josiah's reign?",
+    "source": "2 Kings 22:8",
+    "options": [
+      "Jehoiada",
+      "Hilkiah",
+      "Zadok",
+      "Eli"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did King Josiah die?",
+    "source": "2 Chronicles 35:20-24",
+    "options": [
+      "He was mortally wounded in battle against Pharaoh Necho of Egypt at Megiddo",
+      "He died peacefully of old age in his palace surrounded by all his family",
+      "He was assassinated by his own trusted servants during a temple ceremony",
+      "He was struck by a severe skin disease and died in isolation from court"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the last king of Judah, whose eyes were put out by Nebuchadnezzar before he was taken to Babylon?",
+    "source": "2 Kings 25:7",
+    "options": [
+      "Jehoiakim",
+      "Jehoahaz",
+      "Jehoiachin",
+      "Zedekiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Cyrus the Great return to the Jews when they went back to rebuild the Temple?",
+    "source": "Ezra 1:7-11",
+    "options": [
+      "The Ark of the Covenant and the golden cherubim from the inner room",
+      "Aaron's rod that budded and the golden jar of manna kept inside it",
+      "The gold and silver vessels taken from the temple by Nebuchadnezzar",
+      "The stone tablets of the law that had been hidden in the mountains"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the high priest who led the first return of exiles along with Zerubbabel to rebuild the altar in Jerusalem?",
+    "source": "Ezra 3:2",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Jeshua",
+      "Hilkiah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the priest and scribe who returned from Babylon to teach the Law of God to the returned exiles in Jerusalem?",
+    "source": "Ezra 7:1-10",
+    "options": [
+      "Ezra",
+      "Zerubbabel",
+      "Mordecai",
+      "Nehemiah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why did Nehemiah weep when he was in Susa serving the Persian king?",
+    "source": "Nehemiah 1:1-4",
+    "options": [
+      "Because the king was angry with him and threatened to remove him from his high office",
+      "Because he heard that the walls of Jerusalem were broken down and its gates burned with fire",
+      "Because his family in Judah had fallen sick and there was no one to care for them",
+      "Because the temple altar was desecrated and sacrifices were no longer being offered"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who were the three main opponents who mocked and opposed Nehemiah as he rebuilt the walls of Jerusalem?",
+    "source": "Nehemiah 2:19, 4:1-3",
+    "options": [
+      "Sihon, Og, and Balak",
+      "Haman, Tattenai, and Shethar-bozenai",
+      "Sanballat, Tobiah, and Geshem the Arab",
+      "Korah, Dathan, and Abiram"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How long did it take Nehemiah and the builders to complete the walls of Jerusalem?",
+    "source": "Nehemiah 6:15",
+    "options": [
+      "100 days",
+      "40 days",
+      "52 days",
+      "7 years"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was Haman's position in the Persian Empire under King Ahasuerus?",
+    "source": "Esther 3:1",
+    "options": [
+      "Commander of the royal army in the provinces of Babylon",
+      "Governor of the city of Susa and the surrounding regions",
+      "Prime minister, with his seat above all other royal nobles",
+      "Chief cupbearer who served wine directly to the Persian king"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Why did Haman want to destroy all the Jews in the Persian Empire?",
+    "source": "Esther 3:2-6",
+    "options": [
+      "Because they plotted to lead a rebellion against the king",
+      "Because they had become too wealthy and influential in Susa",
+      "Because Mordecai refused to bow down and pay him royal honor",
+      "Because they refused to pay the tribute taxes to the treasury"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What advice did Esther receive from Mordecai when she hesitated to go to the king without being summoned?",
+    "source": "Esther 4:14",
+    "options": [
+      "Flee to another country where the Persian decrees are not enforced by guards",
+      "God will destroy the king and his house if you do not speak on our behalf",
+      "Who knows whether you have come to the kingdom for such a time as this?",
+      "You must save yourself first and let the Lord deliver the Jews by another"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did Esther reveal Haman's plot to King Ahasuerus?",
+    "source": "Esther 5-7",
+    "options": [
+      "Through a dream that she related to the king in the royal chambers",
+      "By pointing her finger at Haman during a public gathering of nobles",
+      "During a series of two banquets she prepared for the king and Haman",
+      "By writing a detailed letter exposing the plot to the royal guard"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened to Haman after his plot was exposed by Esther?",
+    "source": "Esther 7:9-10",
+    "options": [
+      "He was put in a dark dungeon for the rest of his natural life",
+      "He was thrown into the lions' den to be devoured by the beasts",
+      "He was stripped of all wealth and exiled to the land of Babylon",
+      "He was hanged on the gallows he had prepared for Mordecai"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which book of the Old Testament contains the famous verse: 'Naked I came from my mother's womb, and naked shall I return. The Lord gave, and the Lord has taken away; blessed be the name of the Lord'?",
+    "source": "Job 1:21",
+    "options": [
+      "Psalms",
+      "Ecclesiastes",
+      "Job",
+      "Proverbs"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of Job's wife, who told him to 'curse God and die'?",
+    "source": "Job 2:9",
+    "options": [
+      "Jezebel the queen",
+      "Athaliah the ruler",
+      "Sarah the matriarch",
+      "Not named in the Bible"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who were the three friends of Job who came to comfort him but ended up accusing him of sin?",
+    "source": "Job 2:11",
+    "options": [
+      "Shadrach, Meshach, and Abednego",
+      "Nadab, Abihu, and Eleazar",
+      "Hananiah, Mishael, and Azariah",
+      "Eliphaz, Bildad, and Zophar"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the younger man who waited until the three friends had finished speaking before offering his own defense of God's justice to Job?",
+    "source": "Job 32:1-6",
+    "options": [
+      "Elihu",
+      "Bildad",
+      "Zophar",
+      "Eliphaz"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How did God answer Job after his debates with his friends?",
+    "source": "Job 38:1",
+    "options": [
+      "Out of a whirlwind",
+      "Through a prophet",
+      "Through a whisper",
+      "In a night dream"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did God do for Job at the end of the book after Job prayed for his friends?",
+    "source": "Job 42:10",
+    "options": [
+      "He made him a great ruler over all the land and blessed his lineage",
+      "He healed his painful sores but kept him in a state of deep poverty",
+      "He restored his fortunes and gave him twice as much as he had before",
+      "He took him up to heaven in a fiery chariot to escape all his pain"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Psalm begins with: 'The fool says in his heart, \"There is no God.\"'?",
+    "source": "Psalm 14:1",
+    "options": [
+      "Psalm 14",
+      "Psalm 1",
+      "Psalm 119",
+      "Psalm 23"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which book of the Old Testament consists of sayings about wisdom and contains the verse: 'Trust in the Lord with all your heart, and do not lean on your own understanding'?",
+    "source": "Proverbs 3:5",
+    "options": [
+      "Job",
+      "Psalms",
+      "Proverbs",
+      "Ecclesiastes"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which book of the Old Testament contains the famous passage: 'For everything there is a season, and a time for every matter under heaven'?",
+    "source": "Ecclesiastes 3:1",
+    "options": [
+      "Ecclesiastes",
+      "Psalms",
+      "Proverbs",
+      "Song of Solomon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which prophet saw a vision of a wheel within a wheel and four living creatures with four faces?",
+    "source": "Ezekiel 1:4-21",
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Isaiah",
+      "Ezekiel"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the name of the city Jonah fled to instead of going to Nineveh?",
+    "source": "Jonah 1:3",
+    "options": [
+      "Tarshish",
+      "Babylon",
+      "Susa",
+      "Joppa"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which prophet saw a vision of the Lord standing beside a wall with a plumb line?",
+    "source": "Amos 7:7-8",
+    "options": [
+      "Amos",
+      "Joel",
+      "Micah",
+      "Hosea"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet contains the verse: 'The Lord is slow to anger and great in power, and the Lord will by no means clear the guilty. His way is in whirlwind and storm'?",
+    "source": "Nahum 1:3",
+    "options": [
+      "Jonah",
+      "Habakkuk",
+      "Nahum",
+      "Zephaniah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet saw Joshua the high priest standing before the angel of the Lord in filthy garments, which were then replaced with clean robes?",
+    "source": "Zechariah 3:1-4",
+    "options": [
+      "Malachi",
+      "Joel",
+      "Zechariah",
+      "Haggai"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet contains the verse: 'Bring the full tithe into the storehouse, that there may be food in my house'?",
+    "source": "Malachi 3:10",
+    "options": [
+      "Joel",
+      "Haggai",
+      "Malachi",
+      "Zechariah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the father-in-law of Caiaphas, also a former high priest, who questioned Jesus first after his arrest?",
+    "source": "John 18:13",
+    "options": [
+      "Ananias",
+      "Eli",
+      "Caiaphas",
+      "Annas"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which disciples did Jesus take with him deeper into the Garden of Gethsemane, who fell asleep?",
+    "source": "Matthew 26:37",
+    "options": [
+      "Peter, James, and John",
+      "Judas, Thomas, and Jude",
+      "Bartholomew, Matthew, and Simon",
+      "Andrew, Philip, and Thomas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus pray in the Garden of Gethsemane?",
+    "source": "Matthew 26:39",
+    "options": [
+      "My Father, if it be possible, let this cup pass from me; nevertheless, not as I will, but as you will.",
+      "My Father, deliver me from the hands of my enemies and keep the disciples safe from all temptation.",
+      "My Father, show me a clear sign of victory over death and reveal your glory to the whole world.",
+      "My Father, forgive the disciples for sleeping and help them to stand firm in the trials ahead."
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus say to the disciples when he found them sleeping in Gethsemane?",
+    "source": "Matthew 26:40-41",
+    "options": [
+      "Could you not watch with me one hour? Watch and pray that you may not enter into temptation.",
+      "Get up and run away from this place immediately, for the betrayer is approaching with guards.",
+      "The soldiers and chief priests are already here with lanterns, and the hour has finally come.",
+      "Why are you sleeping when the Son of Man is about to be betrayed into the hands of sinners?"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Peter do when he realized he had denied Jesus three times just as Jesus predicted?",
+    "source": "Matthew 26:75",
+    "options": [
+      "He went out and wept bitterly",
+      "He ran away to Galilee",
+      "He fought the soldiers",
+      "He asked Judas for forgiveness"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Judas do when he saw that Jesus was condemned to death?",
+    "source": "Matthew 27:3-5",
+    "options": [
+      "He asked Pilate for royal mercy and begged him to release Jesus from the guards",
+      "He tried to join the other disciples but they refused to speak to him in fear",
+      "He was seized with remorse, returned the 30 pieces of silver, and hanged himself",
+      "He fled to Egypt immediately in order to escape the wrath of the chief priests"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the chief priests do with the 30 pieces of silver returned by Judas?",
+    "source": "Matthew 27:6-8",
+    "options": [
+      "They put it back into the temple treasury because it was the price of innocent blood",
+      "They bought the potter's field to bury strangers in, calling it the Field of Blood",
+      "They gave it all to the poor box of the temple to cleanse the money of its curse",
+      "They paid the Roman guards to watch the tomb of Jesus and prevent any body theft"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the Roman soldiers do to mock Jesus after dressing him in a scarlet robe and putting a crown of thorns on him?",
+    "source": "Matthew 27:27-30",
+    "options": [
+      "They put him in a chariot and drove him around the city walls of Jerusalem",
+      "They threw him in the deepest dungeon and left him without food or water",
+      "They bowed before him saying, 'Hail, King of the Jews!' and spat on him",
+      "They forced him to clean the barracks and carry the soldiers' heavy gear"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the two sons of Simon of Cyrene, mentioned in Mark's Gospel?",
+    "source": "Mark 15:21",
+    "options": [
+      "Alexander and Rufus",
+      "Joel and Abijah",
+      "James and John",
+      "Philetus and Hymenaeus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the soldiers do with Jesus' garments while he was on the cross?",
+    "source": "John 19:23-24",
+    "options": [
+      "They divided them among themselves and cast lots for his seamless tunic",
+      "They gave them to the poor who were gathered near the hill of Golgotha",
+      "They burned them in a small fire at the foot of the cross in mock ritual",
+      "They returned them directly to Mary his mother who stood weeping nearby"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the onlookers say to mock Jesus while he was on the cross?",
+    "source": "Matthew 27:39-40",
+    "options": [
+      "He is a false prophet who led many astray and deserves this punishment!",
+      "Pity this poor man who was deceived by his own followers and left alone",
+      "Behold your king who has no army and is now dying on a Roman wooden cross",
+      "If you are the Son of God, come down from the cross and save yourself!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to Luke 23, what did one of the criminals crucified next to Jesus ask him, and what did Jesus reply?",
+    "source": "Luke 23:39-43",
+    "options": [
+      "He asked Jesus to remember him, and Jesus replied, 'Today you will be with me in Paradise'",
+      "He asked to be taken down from his cross immediately, but Jesus refused to speak to him",
+      "He mocked Jesus saying he was a false king, and Jesus ignored his words completely",
+      "He asked for a physical miracle to save their lives, but Jesus did not heal his wounds"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What were the last words of Jesus on the cross as recorded in John's Gospel?",
+    "source": "John 19:30",
+    "options": [
+      "It is finished.",
+      "Into your hands I commit my spirit",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What happened in the temple at the moment Jesus died?",
+    "source": "Matthew 27:51",
+    "options": [
+      "The massive outer gates locked automatically in front of the crowd",
+      "The curtain of the temple was torn in two from top to bottom",
+      "The golden seven-branched lampstand fell over and was broken",
+      "The main stone altar of sacrifice was split open in the court"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the Roman centurion say when he saw the earthquake and the events of Jesus' death?",
+    "source": "Matthew 27:54",
+    "options": [
+      "This man was innocent",
+      "He was a great prophet",
+      "The gods are angry",
+      "Truly this was the Son of God!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "On which day of the week did the women find the tomb of Jesus empty?",
+    "source": "Luke 24:1",
+    "options": [
+      "On Friday evening",
+      "On Sabbath (Saturday)",
+      "On Passover day",
+      "On Sunday morning"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the angel at the empty tomb tell the women to do?",
+    "source": "Matthew 28:7",
+    "options": [
+      "Go quickly and tell his disciples that he has risen from the dead",
+      "Do not tell anyone about this vision until you see the apostles",
+      "Look for him in the city of Jerusalem near the temple courts",
+      "Stay in this place and pray to the Father for a sign of hope"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which two disciples ran to the tomb after Mary Magdalene told them it was empty?",
+    "source": "John 20:2-3",
+    "options": [
+      "James and John",
+      "Philip and Thomas",
+      "Peter and the disciple whom Jesus loved (John)",
+      "Peter and Andrew"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who reached the tomb of Jesus first, Peter or John?",
+    "source": "John 20:4",
+    "options": [
+      "Peter",
+      "John (the other disciple)",
+      "They arrived together",
+      "Mary Magdalene"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Peter do when he reached the empty tomb?",
+    "source": "John 20:5-7",
+    "options": [
+      "He fell down and wept bitterly outside the entrance of the tomb",
+      "He ran to tell the chief priests and elders about what happened",
+      "He stood outside in great fear and did not dare to go inside",
+      "He went inside and saw the linen cloths lying there folded up"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did Jesus tell his disciples to go after his resurrection, where he would meet them?",
+    "source": "Matthew 28:10",
+    "options": [
+      "Jerusalem",
+      "Damascus",
+      "Samaria",
+      "Galilee"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did the risen Jesus convince Thomas that he was truly alive?",
+    "source": "John 20:27",
+    "options": [
+      "By eating broiled fish and bread with him in the presence of others",
+      "By telling him to put his finger in the nail marks and hand in his side",
+      "By performing a new miracle of casting a net full of fish on the sea",
+      "By showing him a glorious vision of the ascension into the clouds"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was Thomas' response when he saw the wounds of the risen Jesus?",
+    "source": "John 20:28",
+    "options": [
+      "Blessed be the Lord",
+      "Truly you are alive",
+      "Forgive my doubt",
+      "My Lord and my God!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many disciples went fishing on the Sea of Galilee after the resurrection, and caught nothing until Jesus told them where to cast the net?",
+    "source": "John 21:1-3",
+    "options": [
+      "Twelve disciples",
+      "Seven disciples",
+      "Five disciples",
+      "Three disciples"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did the disciples realize the man on the shore was Jesus during their post-resurrection fishing trip?",
+    "source": "John 21:4-7",
+    "options": [
+      "When he walked on the water toward their boat and spoke to them in the storm",
+      "When they caught a massive haul of 153 fish after casting on the right side",
+      "When he called each of them by name and told them to come to the beach",
+      "When he opened their eyes after breaking the bread during their dinner"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Jesus have prepared on the shore for the disciples when they landed their boat?",
+    "source": "John 21:9",
+    "options": [
+      "Nothing prepared for them to eat",
+      "A table of fresh fruit and water",
+      "A fire of coals with fish and bread",
+      "A lamb sacrifice on a stone altar"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How many times did Jesus ask Peter, 'Do you love me?' on the shore, matching Peter's three denials?",
+    "source": "John 21:15-17",
+    "options": [
+      "Three times",
+      "Twelve times",
+      "Seven times",
+      "One time"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus command Peter to do each time Peter said, 'You know that I love you'?",
+    "source": "John 21:15-17",
+    "options": [
+      "Build his church and establish its foundations in the city of Rome",
+      "Follow him to Jerusalem and be prepared to lay down his life there",
+      "Feed his lambs, shepherd his sheep, and feed his sheep on the earth",
+      "Baptize all the nations in the name of the Father, Son, and Spirit"
+    ],
+    "answer": 2
+  }
+]

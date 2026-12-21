@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "For how many days did the disciples wait in Jerusalem for the Holy Spirit after Jesus' ascension?",
+    "source": "Acts 1:3, 2:1",
+    "options": [
+      "Ten days",
+      "Three days",
+      "Forty days",
+      "Seven days"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the disciple who proposed choosing a replacement for Judas Iscariot?",
+    "source": "Acts 1:15-22",
+    "options": [
+      "Apostle John",
+      "Simon Peter",
+      "Apostle Andrew",
+      "Apostle James"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the Aramaic name of the field bought with Judas' money, which translates to 'Field of Blood'?",
+    "source": "Acts 1:19",
+    "options": [
+      "Machpelah",
+      "Gethsemane",
+      "Akeldama",
+      "Golgotha"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened when the Holy Spirit descended on the day of Pentecost?",
+    "source": "Acts 2:2-3",
+    "options": [
+      "A loud voice spoke from heaven declaring the name of the Lord to all gathered",
+      "A blinding light shone from the sky and filled the temple with its glory",
+      "The room shook violently and all the doors and gates were opened at once",
+      "A sound like a rushing wind filled the house, and tongues of fire rested on them"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the reaction of the crowd when they heard the Galilean disciples speaking in their own native languages on Pentecost?",
+    "source": "Acts 2:7-12",
+    "options": [
+      "They thought that they were all speaking in a ancient Greek dialect",
+      "They ran away in fear thinking that a great plague had struck them",
+      "They arrested the disciples and brought them to the high priest",
+      "They were amazed and perplexed, asking 'What does this mean?'"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the Roman emperor who fiercely persecuted Christians in Rome, and under whom the apostles Peter and Paul were martyred?",
+    "source": "Acts 25:11, History",
+    "options": [
+      "Nero",
+      "Caesar Augustus",
+      "Tiberius",
+      "Claudius"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the Roman governor of Judea when Paul appealed to Caesar?",
+    "source": "Acts 24:27",
+    "options": [
+      "Porcius Festus",
+      "Gallio",
+      "Antonius Felix",
+      "Pontius Pilate"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the king of Judea who said to Paul, 'In a short time you will persuade me to become a Christian'?",
+    "source": "Acts 26:28",
+    "options": [
+      "Herod Antipas",
+      "Agrippa II",
+      "Agrippa I",
+      "Herod the Great"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of the leading officer of the island of Malta whose father Paul healed of fever and dysentery?",
+    "source": "Acts 28:7-8",
+    "options": [
+      "Cornelius",
+      "Julius",
+      "Lysias",
+      "Publius"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the Roman centurion of the Augustan Cohort who had custody of Paul during his voyage to Rome?",
+    "source": "Acts 27:1",
+    "options": [
+      "Lysias",
+      "Publius",
+      "Julius",
+      "Cornelius"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the figurehead of the Alexandrian ship that Paul sailed on from Malta to Rome?",
+    "source": "Acts 28:11",
+    "options": [
+      "The Star of Egypt and Alexandria",
+      "The Twin Gods (Castor and Pollux)",
+      "The Golden Eagle of the Emperor",
+      "The Triumph and Honor of Caesar"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the second book of the New Testament?",
+    "source": "New Testament Structure",
+    "options": [
+      "Mark",
+      "Luke",
+      "Matthew",
+      "John"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What is the third book of the New Testament?",
+    "source": "New Testament Structure",
+    "options": [
+      "Mark",
+      "Matthew",
+      "John",
+      "Luke"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is the fourth book of the New Testament?",
+    "source": "New Testament Structure",
+    "options": [
+      "Luke",
+      "Mark",
+      "Matthew",
+      "John"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What is the fifth book of the New Testament?",
+    "source": "New Testament Structure",
+    "options": [
+      "Book of Acts",
+      "Romans",
+      "Galatians",
+      "1 Corinthians"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the instruction: 'Children, obey your parents in the Lord, for this is right'?",
+    "source": "Ephesians 6:1",
+    "options": [
+      "Ephesians",
+      "Philippians",
+      "Galatians",
+      "Colossians"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the verse: 'Rejoice in the Lord always; again I will say, rejoice'?",
+    "source": "Philippians 4:4",
+    "options": [
+      "Colossians",
+      "Galatians",
+      "Ephesians",
+      "Philippians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which epistle contains the verse: 'Set your minds on things that are above, not on things that are on earth'?",
+    "source": "Colossians 3:2",
+    "options": [
+      "Philippians",
+      "Galatians",
+      "Ephesians",
+      "Colossians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which epistle contains the verse: 'For the love of money is a root of all kinds of evils'?",
+    "source": "1 Timothy 6:10",
+    "options": [
+      "1 Timothy",
+      "Philemon",
+      "2 Timothy",
+      "Titus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the verse: 'For I am already being poured out as a drink offering, and the time of my departure has come. I have fought the good fight, I have finished the race, I have kept the faith'?",
+    "source": "2 Timothy 4:6-7",
+    "options": [
+      "2 Timothy",
+      "Philemon",
+      "Titus",
+      "1 Timothy"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the description of the armor of God?",
+    "source": "Ephesians 6:10-17",
+    "options": [
+      "Ephesians",
+      "Romans",
+      "Colossians",
+      "Philippians"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the verse: 'Do not neglect to show hospitality to strangers, for thereby some have entertained angels unawares'?",
+    "source": "Hebrews 13:2",
+    "options": [
+      "1 Peter",
+      "1 John",
+      "Hebrews",
+      "James"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which epistle contains the instruction: 'Is anyone among you suffering? Let him pray. Is anyone cheerful? Let him sing praise'?",
+    "source": "James 5:13",
+    "options": [
+      "1 John",
+      "James",
+      "Jude",
+      "1 Peter"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which epistle contains the instruction: 'Humble yourselves, therefore, under the mighty hand of God so that at the proper time he may exalt you, casting all your anxieties on him'?",
+    "source": "1 Peter 5:6-7",
+    "options": [
+      "2 Peter",
+      "1 Peter",
+      "1 John",
+      "James"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which epistle contains the verse: 'God is light, and in him is no darkness at all'?",
+    "source": "1 John 1:5",
+    "options": [
+      "1 John",
+      "2 John",
+      "3 John",
+      "Jude"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which epistle contains the warning about the dragon, the beast from the sea, and the beast from the earth?",
+    "source": "Revelation 12-13",
+    "options": [
+      "Daniel",
+      "Revelation",
+      "Ezekiel",
+      "Jude"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 1 Samuel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "1 Chronicles",
+      "2 Samuel",
+      "2 Kings",
+      "1 Kings"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 2 Samuel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "1 Kings",
+      "2 Chronicles",
+      "2 Kings",
+      "1 Chronicles"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 1 Kings?",
+    "source": "Old Testament Structure",
+    "options": [
+      "2 Kings",
+      "1 Chronicles",
+      "Ezra",
+      "2 Chronicles"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 2 Kings?",
+    "source": "Old Testament Structure",
+    "options": [
+      "1 Chronicles",
+      "2 Chronicles",
+      "Nehemiah",
+      "Ezra"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 1 Chronicles?",
+    "source": "Old Testament Structure",
+    "options": [
+      "2 Chronicles",
+      "Esther",
+      "Nehemiah",
+      "Ezra"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of 2 Chronicles?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Nehemiah",
+      "Esther",
+      "Job",
+      "Ezra"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Ezra?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Nehemiah",
+      "Job",
+      "Esther",
+      "Psalms"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Nehemiah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Proverbs",
+      "Esther",
+      "Job",
+      "Psalms"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Hosea?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Amos",
+      "Obadiah",
+      "Joel",
+      "Jonah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Joel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Jonah",
+      "Micah",
+      "Obadiah",
+      "Amos"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Amos?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Obadiah",
+      "Jonah",
+      "Nahum",
+      "Micah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Obadiah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Micah",
+      "Jonah",
+      "Nahum",
+      "Habakkuk"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Jonah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Zephaniah",
+      "Micah",
+      "Nahum",
+      "Habakkuk"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Micah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Nahum",
+      "Haggai",
+      "Zephaniah",
+      "Habakkuk"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Nahum?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Haggai",
+      "Zechariah",
+      "Zephaniah",
+      "Habakkuk"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Habakkuk?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Haggai",
+      "Malachi",
+      "Zephaniah",
+      "Zechariah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Zephaniah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Malachi",
+      "Zechariah",
+      "Haggai",
+      "Matthew"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Haggai?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Matthew",
+      "Zechariah",
+      "Malachi",
+      "Mark"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Zechariah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Malachi",
+      "Matthew",
+      "Mark",
+      "Luke"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which New Testament book comes after the First Epistle to the Corinthians?",
+    "source": "New Testament Structure",
+    "options": [
+      "Galatians",
+      "Ephesians",
+      "Philippians",
+      "2 Corinthians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the First Epistle to the Thessalonians?",
+    "source": "New Testament Structure",
+    "options": [
+      "Titus",
+      "1 Timothy",
+      "2 Thessalonians",
+      "2 Timothy"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which New Testament book comes after the First Epistle to Timothy?",
+    "source": "New Testament Structure",
+    "options": [
+      "Hebrews",
+      "Philemon",
+      "2 Timothy",
+      "Titus"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the high priest's servant whose ear Peter cut off?",
+    "source": "John 18:10",
+    "options": [
+      "Caiaphas",
+      "Malchus",
+      "Annas",
+      "Cornelius"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to the Gospel of Luke, who was the governor of Syria when Jesus was born?",
+    "source": "Luke 2:1-2",
+    "options": [
+      "Quirinius",
+      "Pontius Pilate",
+      "Herod the Great",
+      "Caesar Augustus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What does the name 'Golgotha' mean?",
+    "source": "John 19:17",
+    "options": [
+      "The Place of the Cross",
+      "The Garden of Tombs",
+      "The Place of the Skull",
+      "The Mount of Olives"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to the Gospel of John, which disciple arrived at the empty tomb second but was the first to actually enter it?",
+    "source": "John 20:6",
+    "options": [
+      "Apostle John",
+      "Simon Peter",
+      "Apostle Thomas",
+      "Apostle Andrew"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the women find rolled away from the tomb when they arrived on Easter morning?",
+    "source": "Luke 24:2",
+    "options": [
+      "The official Roman seal on the tomb",
+      "The heavy iron gates of the temple",
+      "The large stone covering the entrance",
+      "The wooden door of the outer garden"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who did Mary Magdalene first think the risen Jesus was when he appeared to her near the tomb?",
+    "source": "John 20:15",
+    "options": [
+      "A Roman soldier",
+      "Peter",
+      "The gardener",
+      "John"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus say to Mary Magdalene that made her realize it was him?",
+    "source": "John 20:16",
+    "options": [
+      "He spoke saying, 'Peace be with you'",
+      "He showed her his pierced hands and side",
+      "He called her by name, saying 'Mary'",
+      "He blessed her and prayed for her soul"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Mary Magdalene reply to Jesus when she recognized him?",
+    "source": "John 20:16",
+    "options": [
+      "Messiah!",
+      "Lord!",
+      "Jesus!",
+      "Rabboni!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "To whom did Jesus say: 'Blessed are those who have not seen and yet have believed'?",
+    "source": "John 20:29",
+    "options": [
+      "John",
+      "Thomas",
+      "Peter",
+      "Nicodemus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Jesus meet the disciples after the resurrection and cook breakfast for them?",
+    "source": "John 21:1",
+    "options": [
+      "The Upper Room in Jerusalem",
+      "The shore of the Sea of Galilee",
+      "The summit of the Mount of Olives",
+      "The road to the village of Emmaus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many fish did the disciples catch in their net when Jesus told them to cast it on the right side?",
+    "source": "John 21:11",
+    "options": [
+      "100",
+      "200",
+      "120",
+      "153"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the first person to recognize Jesus on the shore during the post-resurrection fishing trip, saying 'It is the Lord!'?",
+    "source": "John 21:7",
+    "options": [
+      "Thomas",
+      "Andrew",
+      "Peter",
+      "John"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Peter do when he heard John say 'It is the Lord!' on the boat?",
+    "source": "John 21:7",
+    "options": [
+      "He wrapped his outer garment around him and jumped into the sea",
+      "He threw the heavy net over the other side of the boat",
+      "He shouted to Jesus on the shore and began to row the boat",
+      "He fell on his knees on the deck of the boat and prayed"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the disciples do with the apostles' teachings in the early church in Jerusalem?",
+    "source": "Acts 2:42",
+    "options": [
+      "They kept the teachings secret from the Roman rulers and high priests",
+      "They argued constantly about how to interpret the laws of Moses",
+      "They wrote down the sayings of Jesus in books to preserve them",
+      "They devoted themselves to it, fellowship, breaking bread, and prayers"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How was James, the brother of John, killed by King Herod Agrippa I?",
+    "source": "Acts 12:2",
+    "options": [
+      "He was stoned",
+      "He was thrown to wild beasts",
+      "He was executed with a sword",
+      "He was crucified"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What was the name of the girl who answered the door when Peter knocked after escaping from prison?",
+    "source": "Acts 12:13",
+    "options": [
+      "Lydia",
+      "Phoebe",
+      "Rhoda",
+      "Priscilla"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Why did the people at Mary's house not believe Rhoda when she said Peter was at the door?",
+    "source": "Acts 12:15",
+    "options": [
+      "They thought she was out of her mind or that it was Peter's angel",
+      "They believed Peter was already executed by the soldiers of Herod",
+      "They thought she was playing a joke and refused to open the gate",
+      "They assumed he had fled to Egypt to escape the arrest decree"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What happened to the foundations of the prison in Philippi while Paul and Silas were singing at midnight?",
+    "source": "Acts 16:26",
+    "options": [
+      "A powerful angel of the Lord broke them using a sword of fire",
+      "A violent earthquake shook them, opening the doors and chains",
+      "The stone walls collapsed and blocked the path of the guards",
+      "A sudden fire broke out and melted all the iron bars and locks"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why was the Philippian jailer going to kill himself when he woke up after the earthquake?",
+    "source": "Acts 16:27",
+    "options": [
+      "Because he was terrified of the earthquake and the collapsing temple",
+      "Because his house was destroyed and he was ruined financially in a night",
+      "Because he assumed the prisoners had escaped, which meant his execution",
+      "Because he was afflicted with a sudden and painful disease of the body"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did Paul stop the Philippian jailer from killing himself?",
+    "source": "Acts 16:28",
+    "options": [
+      "By grabbing the sword from his hand before he fell",
+      "By escaping through the open gates into the darkness",
+      "By shouting, 'Do not harm yourself, for we are all here!'",
+      "By performing a miracle that restored the prison walls"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the Philippian jailer do for Paul and Silas that night after he believed?",
+    "source": "Acts 16:33-34",
+    "options": [
+      "He took them directly to the Roman governor to appeal their case",
+      "He gave them talents of gold and silver to pay for their journey",
+      "He washed their wounds, brought them home, and set food before them",
+      "He unlocked their chains, opened the gate, and let them escape"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which group of people did Paul address in Athens, preaching to them on the Areopagus?",
+    "source": "Acts 17:18-22",
+    "options": [
+      "The priests serving in the local temple",
+      "The philosophers (Epicureans and Stoics)",
+      "The members of the Jewish Sanhedrin council",
+      "The Roman senate delegates at the assembly"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of the altar in Athens that Paul used as a starting point for his sermon?",
+    "source": "Acts 17:23",
+    "options": [
+      "To an Unknown God",
+      "To Caesar",
+      "To Apollo",
+      "To Zeus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the member of the Areopagus who believed Paul's preaching in Athens?",
+    "source": "Acts 17:34",
+    "options": [
+      "Gallio",
+      "Damaris",
+      "Dionysius",
+      "Felix"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the woman who believed Paul's preaching in Athens?",
+    "source": "Acts 17:34",
+    "options": [
+      "Priscilla",
+      "Phoebe",
+      "Lydia",
+      "Damaris"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "In which city did Paul preach for three years, leading to the burning of magic scrolls worth fifty thousand drachmas?",
+    "source": "Acts 19:10, 19",
+    "options": [
+      "Corinth",
+      "Athens",
+      "Rome",
+      "Ephesus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the people of Ephesus shout for two hours in the theater during the riot against Paul?",
+    "source": "Acts 19:34",
+    "options": [
+      "Death to the Jewish preachers!",
+      "Great is the Temple of the gods!",
+      "Great is Artemis of the Ephesians!",
+      "Caesar of Rome is the only Lord!"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "During the riot in Ephesus, who finally quieted the crowd and dismissed the assembly?",
+    "source": "Acts 19:35-41",
+    "options": [
+      "Demetrius the silversmith",
+      "The Roman governor",
+      "The town clerk",
+      "The commander of the guard"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Paul do on his way to Jerusalem that showed his deep love for the elders of the church in Ephesus?",
+    "source": "Acts 20:17-38",
+    "options": [
+      "He appointed Timothy as the bishop to oversee their work in the province",
+      "He sent them a long theological letter addressing their questions on faith",
+      "He met them at Miletus, gave a farewell speech, and they wept and embraced him",
+      "He built them a new meeting hall in the center of the city using local funds"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the believers in Caesarea do when they heard Agabus' prophecy about Paul?",
+    "source": "Acts 21:12",
+    "options": [
+      "They urged him to prepare for a physical fight with guards",
+      "They wept and begged Paul not to go to the city of Jerusalem",
+      "They quickly sent him on a ship to Rome to escape the danger",
+      "They did nothing and let him proceed on his journey in peace"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was Paul's response to the believers who begged him not to go to Jerusalem?",
+    "source": "Acts 21:13",
+    "options": [
+      "You are right, I will stay here in Caesarea and continue to preach the gospel to you.",
+      "I am ready not only to be bound but even to die in Jerusalem for the name of the Lord Jesus.",
+      "I will sail to Rome instead and appeal my case directly to the court of Caesar there.",
+      "Do not worry about my safety, for the Lord has promised to send angels to protect me."
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why did the Roman commander in Jerusalem arrest Paul?",
+    "source": "Acts 21:30-33",
+    "options": [
+      "Because he refused to pay the tribute taxes to the Roman tax collectors",
+      "To rescue him from a Jewish mob that was beating him in the temple area",
+      "Because he claimed to be a new king of the Jews in opposition to Caesar",
+      "Because he was accused of committing a murder in the city of Jerusalem"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where was Paul born, a city of Cilicia, which gave him Roman citizenship?",
+    "source": "Acts 22:3",
+    "options": [
+      "Damascus",
+      "Antioch",
+      "Ephesus",
+      "Tarsus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was Paul's theological background before his conversion?",
+    "source": "Acts 23:6",
+    "options": [
+      "He was a Sadducee of the high temple court",
+      "He was a priest serving at the altar in Susa",
+      "He was an Essene living in the desert community",
+      "He was a Pharisee, the son of many Pharisees"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did the Roman commander discover there was a plot by forty Jewish men to ambush and kill Paul?",
+    "source": "Acts 23:16-22",
+    "options": [
+      "One of the Jewish conspirators confessed the plan to a Roman centurion at the gate",
+      "Paul's nephew heard of the ambush and told the apostle and the Roman commander",
+      "The governor Felix discovered the plot through his spies and sent a letter to Jerusalem",
+      "An angel of the Lord appeared to the Roman commander in a dream and warned him of it"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many soldiers, horsemen, and spearmen did the commander send to escort Paul safely to Caesarea in the middle of the night?",
+    "source": "Acts 23:23",
+    "options": [
+      "100 soldiers and 50 horsemen from the garrison",
+      "50 soldiers in total under one Roman centurion",
+      "470 soldiers, horsemen, and spearmen in total",
+      "500 spearmen to guard the roads to Caesarea"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the lawyer who presented the high priest's case against Paul before governor Felix?",
+    "source": "Acts 24:1-2",
+    "options": [
+      "Tertullus",
+      "Festus",
+      "Simon",
+      "Elymas"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did governor Felix do with Paul for two years, hoping Paul would offer him a bribe?",
+    "source": "Acts 24:26-27",
+    "options": [
+      "He put him in a dark dungeon with chains and allowed him no visitors at all",
+      "He sent him to Rome under guard to be tried by the emperor's supreme court",
+      "He made him work as a common slave in the public construction of Caesarea",
+      "He kept him in custody but allowed some freedom and let his friends visit"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "To whom did Paul make his final appeal when governor Festus suggested sending him to stand trial in Jerusalem?",
+    "source": "Acts 25:11-12",
+    "options": [
+      "To governor Felix",
+      "To King Agrippa",
+      "To the High Priest",
+      "To Caesar"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did King Agrippa II say to Festus about Paul after hearing his defense?",
+    "source": "Acts 26:32",
+    "options": [
+      "This man could have been set free if he had not appealed to Caesar.",
+      "This man is clearly guilty of death under both Roman and Jewish law",
+      "He must be put in a maximum security prison for the rest of his life",
+      "He is completely insane and his great learning has driven him mad"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How did Paul encourage the crew during the storm when all hope of being saved was lost?",
+    "source": "Acts 27:21-26",
+    "options": [
+      "He told them he possessed the power of God to rebuke the wind and stop the tempest",
+      "He told them an angel promised that no life would be lost, though the ship would sink",
+      "He helped them throw the cargo and tackle overboard and row toward the nearest land",
+      "He knelt on the deck and prayed aloud for the immediate rescue of all the sailors"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many people were on board the ship carrying Paul when it was shipwrecked?",
+    "source": "Acts 27:37",
+    "options": [
+      "100",
+      "150",
+      "300",
+      "276"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the soldiers on Paul's ship plan to do to the prisoners when the ship ran aground, and why?",
+    "source": "Acts 27:42",
+    "options": [
+      "To tie them to the wooden rafts and pull them behind",
+      "To set them free on the shore without any supervision",
+      "To kill the prisoners so none could swim away and escape",
+      "To leave them on the broken ship to drown in the storm"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who stopped the soldiers from killing the prisoners during the shipwreck, wanting to save Paul's life?",
+    "source": "Acts 27:43",
+    "options": [
+      "The ship's captain",
+      "The centurion Julius",
+      "The apostle Paul",
+      "The island governor"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What disease was the father of Publius, the chief man of Malta, suffering from when Paul healed him?",
+    "source": "Acts 28:8",
+    "options": [
+      "A severe leprosy",
+      "A sudden paralysis",
+      "A total blindness",
+      "Fever and dysentery"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Where did the Christians from Rome meet Paul as he was traveling along the Appian Way?",
+    "source": "Acts 28:15",
+    "options": [
+      "The Forum of Appius and Three Taverns",
+      "The royal arena of the Roman Colosseum",
+      "The public square of the Forum of Caesar",
+      "The massive outer southern Gates of Rome"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "According to Romans 8:28, what does God do for those who love him?",
+    "source": "Romans 8:28",
+    "options": [
+      "God grants them all their earthly desires",
+      "God works all things together for their good",
+      "God keeps them safe from all trials and pain",
+      "God makes them wealthy and highly successful"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to Romans 12:1, how are we to present our bodies to God?",
+    "source": "Romans 12:1",
+    "options": [
+      "As a clean offering of fine grain and olive oil",
+      "As a majestic temple built of gold and precious stone",
+      "As a living sacrifice, holy and acceptable to God",
+      "As a pure and clean vessel ready for the master's use"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "According to Romans 12:21, how should we overcome evil?",
+    "source": "Romans 12:21",
+    "options": [
+      "Avoid evil",
+      "Overcome evil with good",
+      "Overcome evil with justice",
+      "Fight evil with strength"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which book of the New Testament deals heavily with divisions in the church, spiritual gifts, and the resurrection?",
+    "source": "1 Corinthians 1-16",
+    "options": [
+      "Ephesians",
+      "1 Corinthians",
+      "2 Corinthians",
+      "Galatians"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which epistle contains the verse: 'My grace is sufficient for you, for my power is made perfect in weakness'?",
+    "source": "2 Corinthians 12:9",
+    "options": [
+      "Galatians",
+      "1 Corinthians",
+      "2 Corinthians",
+      "Ephesians"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which epistle contains the verse: 'I have been crucified with Christ. It is no longer I who live, but Christ who lives in me'?",
+    "source": "Galatians 2:20",
+    "options": [
+      "Colossians",
+      "Galatians",
+      "Ephesians",
+      "Philippians"
+    ],
+    "answer": 1
+  }
+]

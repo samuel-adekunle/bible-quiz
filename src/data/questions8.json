@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What does the word 'Beatitude' mean?",
+    "source": "Dictionary Definition",
+    "options": [
+      "The sacred laws of Moses",
+      "A joyful song of praise",
+      "A solemn prayer of repentance",
+      "Supreme blessedness or happiness"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "According to the Sermon on the Mount, what are believers described as in relation to the world?",
+    "source": "Matthew 5:13-14",
+    "options": [
+      "The heirs of the kingdom and the sons of the Father",
+      "The salt of the earth and the light of the world",
+      "The sheep of the pasture and the lambs of the flock",
+      "The branches of the vine and the fruit of the tree"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "According to the Sermon on the Mount, what should we do to our enemies?",
+    "source": "Matthew 5:44",
+    "options": [
+      "Give them an eye for an eye and a tooth for a tooth",
+      "Avoid them completely and speak no words to them",
+      "Love your enemies and pray for those who persecute you",
+      "Demand full justice and bring them before the judge"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What prayer did Jesus teach his disciples in the Sermon on the Mount?",
+    "source": "Matthew 6:9-13",
+    "options": [
+      "The Lord's Prayer",
+      "The sacred Shema",
+      "The prayer of Jabez",
+      "The Psalm of David"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "In the Lord's Prayer, what do we ask God to give us day by day?",
+    "source": "Matthew 6:11",
+    "options": [
+      "Wisdom",
+      "Forgiveness",
+      "Our daily bread",
+      "Victory"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the Roman emperor during the crucifixion of Jesus?",
+    "source": "Luke 3:1",
+    "options": [
+      "Tiberius Caesar",
+      "Nero",
+      "Caesar Augustus",
+      "Claudius"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What is the first book of the New Testament?",
+    "source": "New Testament Structure",
+    "options": [
+      "Mark",
+      "Matthew",
+      "John",
+      "Luke"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the first book of the Old Testament?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Genesis",
+      "Leviticus",
+      "Psalms",
+      "Exodus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How many books are in the Catholic Old Testament (including deuterocanonical books)?",
+    "source": "Catholic Canon",
+    "options": [
+      "27",
+      "46",
+      "39",
+      "73"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which New Testament book comes after the Acts of the Apostles?",
+    "source": "New Testament Structure",
+    "options": [
+      "Galatians",
+      "1 Corinthians",
+      "Ephesians",
+      "Romans"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes before the Book of Revelation?",
+    "source": "New Testament Structure",
+    "options": [
+      "3 John",
+      "James",
+      "Hebrews",
+      "Jude"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Genesis?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Exodus",
+      "Deuteronomy",
+      "Leviticus",
+      "Numbers"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Deuteronomy?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Judges",
+      "Ruth",
+      "Samuel",
+      "Joshua"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Joshua?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Judges",
+      "Samuel",
+      "Ruth",
+      "Kings"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Judges?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Chronicles",
+      "Samuel",
+      "Kings",
+      "Ruth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Ruth?",
+    "source": "Old Testament Structure",
+    "options": [
+      "1 Samuel",
+      "Chronicles",
+      "2 Samuel",
+      "Kings"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Esther?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Proverbs",
+      "Job",
+      "Ecclesiastes",
+      "Psalms"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Job?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Song of Solomon",
+      "Proverbs",
+      "Psalms",
+      "Ecclesiastes"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Psalms?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Isaiah",
+      "Proverbs",
+      "Song of Solomon",
+      "Ecclesiastes"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Proverbs?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Isaiah",
+      "Song of Solomon",
+      "Ecclesiastes",
+      "Jeremiah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Ecclesiastes?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Jeremiah",
+      "Song of Solomon",
+      "Lamentations",
+      "Isaiah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Song of Solomon?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Lamentations",
+      "Isaiah",
+      "Ezekiel",
+      "Jeremiah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Isaiah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Daniel",
+      "Lamentations",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Jeremiah?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Lamentations",
+      "Daniel",
+      "Ezekiel",
+      "Hosea"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Lamentations?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Hosea",
+      "Ezekiel",
+      "Joel",
+      "Daniel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Ezekiel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Hosea",
+      "Daniel",
+      "Amos",
+      "Joel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which Old Testament book comes after the Book of Daniel?",
+    "source": "Old Testament Structure",
+    "options": [
+      "Joel",
+      "Obadiah",
+      "Amos",
+      "Hosea"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Romans?",
+    "source": "New Testament Structure",
+    "options": [
+      "2 Corinthians",
+      "Galatians",
+      "Ephesians",
+      "1 Corinthians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Second Epistle to the Corinthians?",
+    "source": "New Testament Structure",
+    "options": [
+      "Ephesians",
+      "Philippians",
+      "Galatians",
+      "Colossians"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Galatians?",
+    "source": "New Testament Structure",
+    "options": [
+      "Philippians",
+      "Colossians",
+      "1 Thessalonians",
+      "Ephesians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Ephesians?",
+    "source": "New Testament Structure",
+    "options": [
+      "2 Thessalonians",
+      "1 Thessalonians",
+      "Colossians",
+      "Philippians"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Philippians?",
+    "source": "New Testament Structure",
+    "options": [
+      "Colossians",
+      "2 Thessalonians",
+      "1 Timothy",
+      "1 Thessalonians"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Colossians?",
+    "source": "New Testament Structure",
+    "options": [
+      "1 Timothy",
+      "1 Thessalonians",
+      "2 Thessalonians",
+      "2 Timothy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which New Testament book comes after the Second Epistle to the Thessalonians?",
+    "source": "New Testament Structure",
+    "options": [
+      "1 Timothy",
+      "Philemon",
+      "Titus",
+      "2 Timothy"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which New Testament book comes after the Second Epistle to Timothy?",
+    "source": "New Testament Structure",
+    "options": [
+      "Philemon",
+      "James",
+      "Hebrews",
+      "Titus"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to Titus?",
+    "source": "New Testament Structure",
+    "options": [
+      "Hebrews",
+      "1 Peter",
+      "Philemon",
+      "James"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to Philemon?",
+    "source": "New Testament Structure",
+    "options": [
+      "2 Peter",
+      "Hebrews",
+      "James",
+      "1 Peter"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle to the Hebrews?",
+    "source": "New Testament Structure",
+    "options": [
+      "1 Peter",
+      "James",
+      "2 Peter",
+      "1 John"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which New Testament book comes after the Epistle of James?",
+    "source": "New Testament Structure",
+    "options": [
+      "2 John",
+      "1 John",
+      "2 Peter",
+      "1 Peter"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the First Epistle of Peter?",
+    "source": "New Testament Structure",
+    "options": [
+      "3 John",
+      "2 John",
+      "1 John",
+      "2 Peter"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the Second Epistle of Peter?",
+    "source": "New Testament Structure",
+    "options": [
+      "3 John",
+      "2 John",
+      "Jude",
+      "1 John"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which New Testament book comes after the First Epistle of John?",
+    "source": "New Testament Structure",
+    "options": [
+      "3 John",
+      "Jude",
+      "2 John",
+      "Revelation"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which New Testament book comes after the Second Epistle of John?",
+    "source": "New Testament Structure",
+    "options": [
+      "Revelation",
+      "Romans",
+      "3 John",
+      "Jude"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which New Testament book comes after the Third Epistle of John?",
+    "source": "New Testament Structure",
+    "options": [
+      "1 Corinthians",
+      "Romans",
+      "Jude",
+      "Revelation"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which major prophet wrote a book of 66 chapters, matching the number of books in the Bible?",
+    "source": "Isaiah Structure",
+    "options": [
+      "Ezekiel",
+      "Jeremiah",
+      "Daniel",
+      "Isaiah"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which prophet was called by God while he was still a youth, and told not to be afraid of their faces?",
+    "source": "Jeremiah 1:4-8",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Ezekiel eat in his vision that tasted sweet as honey?",
+    "source": "Ezekiel 3:1-3",
+    "options": [
+      "A sweet fig cake",
+      "A wild honeycomb",
+      "A piece of bread",
+      "A written scroll"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which king of Babylon threw Daniel's three friends into the fiery furnace?",
+    "source": "Daniel 3:19-20",
+    "options": [
+      "Cyrus",
+      "Nebuchadnezzar",
+      "Darius",
+      "Belshazzar"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why were Daniel's three friends thrown into the fiery furnace?",
+    "source": "Daniel 3:12-18",
+    "options": [
+      "Because they stole valuable treasures from the royal palace in Babylon",
+      "Because they refused to bow down and worship Nebuchadnezzar's golden image",
+      "Because they were caught praying to their God instead of the king's decree",
+      "Because they refused to eat the rich food and wine provided by the king"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How many men did King Nebuchadnezzar see walking in the fiery furnace, and who did the fourth look like?",
+    "source": "Daniel 3:24-25",
+    "options": [
+      "Four men, and all of them looked like mighty soldiers",
+      "Three men, and the third looked like a glorious angel",
+      "Four men, and the fourth looked like a son of the gods",
+      "Five men, and the fifth looked like the prophet Moses"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What happened to Belshazzar on the night he saw the handwriting on the wall?",
+    "source": "Daniel 5:30",
+    "options": [
+      "He was slain, and Darius the Mede took over the kingdom",
+      "He was struck with leprosy and cast out from the city",
+      "He repented of his sins and built a new temple to God",
+      "He became insane and went to live in the fields alone"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which king ordered Daniel to be thrown into the lions' den?",
+    "source": "Daniel 6:12-16",
+    "options": [
+      "Nebuchadnezzar",
+      "Darius the Mede",
+      "Artaxerxes",
+      "Cyrus"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why was Daniel thrown into the lions' den?",
+    "source": "Daniel 6:4-10",
+    "options": [
+      "Because he stole the king's seal from the private chambers",
+      "Because he refused to bow down to the great golden statue of the king",
+      "Because he violated the decree by praying to his God three times a day",
+      "Because he was accused of plotting high treason against the empire"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet is known for predicting a plague of locusts as a symbol of the Day of the Lord?",
+    "source": "Joel 1:2-4",
+    "options": [
+      "Joel",
+      "Obadiah",
+      "Hosea",
+      "Amos"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet was a shepherd and a gatherer of sycamore figs from Tekoa, who preached social justice in Israel?",
+    "source": "Amos 1:1, 7:14",
+    "options": [
+      "Amos",
+      "Joel",
+      "Hosea",
+      "Micah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which minor prophet was commanded by God to preach to the city of Nineveh, but boarded a ship to Tarshish instead?",
+    "source": "Jonah 1:1-3",
+    "options": [
+      "Jonah",
+      "Nahum",
+      "Micah",
+      "Zephaniah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the sailors do to calm the violent storm when Jonah was fleeing from God?",
+    "source": "Jonah 1:12-15",
+    "options": [
+      "They cried out and prayed to their own gods to save them",
+      "They desperately turned the ship back toward the harbor",
+      "They threw all their valuable cargo into the deep sea",
+      "They threw Jonah overboard to calm the raging tempest"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did the people of Nineveh do when they heard Jonah's message of judgment?",
+    "source": "Jonah 3:5",
+    "options": [
+      "They prepared for a long war with the surrounding nations in self-defense",
+      "They repented, declared a fast, and put on sackcloth from greatest to least",
+      "They stoned Jonah and dragged him out of their city gates, leaving him",
+      "They ignored his words completely and continued in their wicked practices"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "How did Jonah react when God spared the city of Nineveh?",
+    "source": "Jonah 4:1-3",
+    "options": [
+      "He fled to Babylon",
+      "He became angry and wished to die",
+      "He rejoiced and praised God",
+      "He stayed and became their priest"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What plant did God make grow to shade Jonah, and then send a worm to destroy, teaching Jonah about compassion?",
+    "source": "Jonah 4:6-7",
+    "options": [
+      "A mustard plant",
+      "A fig tree",
+      "A gourd (or vine)",
+      "An olive tree"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet was a contemporary of Isaiah and Hosea who spoke out against the corrupt leaders of Israel and Judah?",
+    "source": "Micah 1:1",
+    "options": [
+      "Joel",
+      "Micah",
+      "Obadiah",
+      "Amos"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which minor prophet contains the verse: 'The Lord is in his holy temple; let all the earth keep silence before him'?",
+    "source": "Habakkuk 2:20",
+    "options": [
+      "Zechariah",
+      "Haggai",
+      "Habakkuk",
+      "Zephaniah"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet predicted the rebuilding of the temple and contains the verse: 'Not by might, nor by power, but by my Spirit, says the Lord of hosts'?",
+    "source": "Zechariah 4:6",
+    "options": [
+      "Malachi",
+      "Haggai",
+      "Zechariah",
+      "Joel"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which minor prophet condemned the people for offering blind and lame animals as sacrifices to God?",
+    "source": "Malachi 1:7-8",
+    "options": [
+      "Joel",
+      "Malachi",
+      "Haggai",
+      "Zechariah"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where was Jesus baptized by John?",
+    "source": "Matthew 3:13",
+    "options": [
+      "In the Dead Sea",
+      "In the Jordan River",
+      "In the Sea of Galilee",
+      "In the Pool of Siloam"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Who was the mother of Jesus?",
+    "source": "Matthew 1:18",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Mary Magdalene",
+      "Martha"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Who was the adoptive father of Jesus, a carpenter of the line of David?",
+    "source": "Matthew 1:16, 13:55",
+    "options": [
+      "Joseph",
+      "Joachim",
+      "Cleopas",
+      "Zechariah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the angel tell Joseph in a dream regarding Mary's pregnancy?",
+    "source": "Matthew 1:20",
+    "options": [
+      "Divorce her quietly so she will not be put to open shame before the elders of the city",
+      "Do not be afraid to take Mary as your wife, because the child is of the Holy Spirit",
+      "Flee to Egypt immediately with the child and remain there until I give you word",
+      "Go to Jerusalem to see the priest and present the offering prescribed by Moses"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which town did Mary and Joseph travel from to go to Bethlehem for the census?",
+    "source": "Luke 2:4",
+    "options": [
+      "Jerusalem",
+      "Capernaum",
+      "Nazareth",
+      "Jericho"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Why was baby Jesus laid in a manger after his birth?",
+    "source": "Luke 2:7",
+    "options": [
+      "Because there was no room for them in the inn",
+      "Because the manger was cleaner",
+      "Because of a decree by Herod",
+      "Because Mary preferred it"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "To whom did the angels first announce the birth of Jesus?",
+    "source": "Luke 2:8-9",
+    "options": [
+      "King Herod",
+      "The high priest in Jerusalem",
+      "Shepherds watching their flocks by night",
+      "The Magi in the East"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "How did the Magi find the baby Jesus?",
+    "source": "Matthew 2:9-10",
+    "options": [
+      "They were guided by a holy angel of the Lord who appeared to them in a dream in the East",
+      "They consulted an ancient scroll map that was kept in the royal libraries of Babylon",
+      "They asked the shepherds in the fields who directed them to the stable in Bethlehem",
+      "They followed a star that went before them and stopped over the place where he was"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who was the righteous and devout man in Jerusalem who was promised he would not die before seeing the Messiah, and blessed baby Jesus in the temple?",
+    "source": "Luke 2:25-35",
+    "options": [
+      "Anna",
+      "Eli",
+      "Simeon",
+      "Zacharias"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Who was the elderly prophetess in the temple who praised God and spoke about baby Jesus to all who were looking for redemption?",
+    "source": "Luke 2:36-38",
+    "options": [
+      "Anna",
+      "Miriam",
+      "Deborah",
+      "Elizabeth"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "How old was Jesus when his parents lost him in Jerusalem and found him in the temple talking to the teachers?",
+    "source": "Luke 2:41-46",
+    "options": [
+      "12 years old",
+      "10 years old",
+      "30 years old",
+      "8 years old"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus say to his parents when they found him in the temple after three days?",
+    "source": "Luke 2:49",
+    "options": [
+      "Do not worry about me, for I am safe in the temple court",
+      "Did you not know that I must be in my Father's house?",
+      "Why did you search for me? Did you forget who I am?",
+      "I am learning from the teachers of the law in Jerusalem"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was John the Baptist's clothing made of?",
+    "source": "Matthew 3:4",
+    "options": [
+      "Skins of wild animals from the desert",
+      "Soft linen fabrics imported from Egypt",
+      "Woven wool sheared from the local sheep",
+      "Camel's hair, with a leather belt"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Who did John the Baptist say was coming after him, whose sandals he was not worthy to untie?",
+    "source": "John 1:27",
+    "options": [
+      "Jesus",
+      "King David",
+      "The Prophet",
+      "Elijah"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did the devil tell Jesus to do when he took him to the highest point of the temple?",
+    "source": "Matthew 4:5-6",
+    "options": [
+      "Bow down and worship me, and I will give you all this glory",
+      "Throw yourself down, for it is written that angels will catch you",
+      "Command that these hard stones be turned into loaves of bread",
+      "Command the winds to blow and show your power over all creation"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the devil show Jesus from a very high mountain, promising it to him if he would bow down and worship?",
+    "source": "Matthew 4:8-9",
+    "options": [
+      "The glorious Temple of Jerusalem and the courts",
+      "The Garden of Eden with its tree of life and rivers",
+      "All the kingdoms of the world and their glory",
+      "The Promised Land flowing with milk and sweet honey"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus tell the servants to fill the six stone jars with at the wedding in Cana?",
+    "source": "John 2:7",
+    "options": [
+      "Oil",
+      "Grain",
+      "Water",
+      "Wine"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did the master of the feast say after tasting the wine Jesus had created from water?",
+    "source": "John 2:10",
+    "options": [
+      "Where did you get this wine?",
+      "This is water",
+      "This is the finest wine of Egypt",
+      "You have saved the best wine until now"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What was the name of the disciple who brought his brother Simon Peter to meet Jesus?",
+    "source": "John 1:40-42",
+    "options": [
+      "Philip",
+      "Andrew",
+      "James",
+      "John"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What was the name of the disciple who brought Nathanael to meet Jesus?",
+    "source": "John 1:45",
+    "options": [
+      "Thomas",
+      "Philip",
+      "Matthew",
+      "Andrew"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did Jesus say about Nathanael when he saw him coming?",
+    "source": "John 1:47",
+    "options": [
+      "He is a man of great faith who will do mighty works",
+      "Here is a true Israelite, in whom there is no deceit",
+      "He will betray me to the hands of the chief priests",
+      "He is a prominent teacher of the law in the synagogue"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Where did Jesus tell Nathanael he had seen him before Philip called him?",
+    "source": "John 1:48",
+    "options": [
+      "Under the fig tree",
+      "In the temple court",
+      "At the Jordan River",
+      "By the Sea of Galilee"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus say to Nicodemus about the wind in John 3?",
+    "source": "John 3:8",
+    "options": [
+      "The wind is a sign of God's final judgment on the earth and will sweep away all those who do not believe in him",
+      "The wind will blow the mighty temple down to the ground if the people do not repent of their wicked practices",
+      "The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes",
+      "The wind obeys my voice and will cease blowing at my command when I stand before the storm on the great sea"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Where did Jesus and his disciples go after the wedding at Cana, which became his home base in Galilee?",
+    "source": "John 2:12",
+    "options": [
+      "Tiberias",
+      "Capernaum",
+      "Jerusalem",
+      "Nazareth"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the Samaritan woman leave behind at the well when she ran to tell the townspeople about Jesus?",
+    "source": "John 4:28",
+    "options": [
+      "Her water jar",
+      "Her shoes",
+      "Her cloak",
+      "Her coins"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What did Jesus tell the Samaritan woman about true worshipers?",
+    "source": "John 4:23",
+    "options": [
+      "They must worship only in the city of Jerusalem",
+      "They must offer animal sacrifices in the holy temple",
+      "They must fast and pray twice a week in the courts",
+      "They will worship the Father in spirit and truth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Which of Jesus' disciples was also known as Didymus, which means 'the twin'?",
+    "source": "John 11:16, 20:24",
+    "options": [
+      "Bartholomew",
+      "Thomas",
+      "Thaddaeus",
+      "Simon"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the invalid man at the pool of Bethesda say when Jesus asked if he wanted to be healed?",
+    "source": "John 5:7",
+    "options": [
+      "My family will help me to find a doctor in Jerusalem",
+      "Yes, heal me now so that I can walk back to my home",
+      "I have been here by the Bethesda pool for many years",
+      "Sir, I have no one to put me in when the water is stirred"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How did Jesus heal the invalid man at Bethesda?",
+    "source": "John 5:8",
+    "options": [
+      "He dipped the man into the waters of the pool",
+      "He said, 'Get up! Pick up your mat and walk'",
+      "He put consecrated oil and ointments on him",
+      "He touched his legs and prayed to the Father"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which disciple did Jesus ask, 'Where shall we buy bread for these people to eat?' to test him before feeding the 5,000?",
+    "source": "John 6:5-6",
+    "options": [
+      "John",
+      "Philip",
+      "Andrew",
+      "Peter"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which disciple pointed out the boy with five barley loaves and two fish before the feeding of the 5,000?",
+    "source": "John 6:8-9",
+    "options": [
+      "Peter",
+      "John",
+      "Andrew",
+      "Philip"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus do when the crowd wanted to force him to be king after the feeding of the 5,000?",
+    "source": "John 6:15",
+    "options": [
+      "He went to the temple in Jerusalem",
+      "He withdrew again to a mountain by himself",
+      "He rebuked them before the entire assembly",
+      "He accepted their offer and entered the city"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the disciples think when they saw Jesus walking on the water in the middle of the night?",
+    "source": "Matthew 14:26",
+    "options": [
+      "It is a dream!",
+      "It is an angel!",
+      "It is a reflection!",
+      "It is a ghost!"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "What did Jesus say to the disciples when they cried out in fear on the water?",
+    "source": "Matthew 14:27",
+    "options": [
+      "Take courage! It is I. Don't be afraid.",
+      "I am the Lord, your Savior and Guide",
+      "Peace, be still and calm your hearts",
+      "Why do you doubt the power of God?"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why did Peter begin to sink after walking on the water toward Jesus?",
+    "source": "Matthew 14:30",
+    "options": [
+      "Because Jesus did not reach out to help",
+      "Because his woolen clothes became too heavy",
+      "Because he saw the wind and became afraid",
+      "Because the water of the sea was too deep"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What did Jesus say to Peter as he reached out his hand to catch him?",
+    "source": "Matthew 14:31",
+    "options": [
+      "Get back in the boat immediately",
+      "Do not fear the water or the wind",
+      "You of little faith, why did you doubt?",
+      "You did well to try to walk on sea"
+    ],
+    "answer": 2
+  }
+]
